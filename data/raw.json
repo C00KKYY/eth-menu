@@ -41896,7 +41896,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79514",
             "energy-outdated": "160"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            },
+            {
+             "counter-monitor-no": 2
+            },
+            {
+             "counter-monitor-no": 3
+            }
+           ]
           },
           {
            "name": "grill",
@@ -41973,7 +41984,18 @@
              "desc": "ECO Score B"
             },
             "energy-outdated": "144"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            },
+            {
+             "counter-monitor-no": 5
+            },
+            {
+             "counter-monitor-no": 6
+            }
+           ]
           },
           {
            "name": "green daily",
@@ -42063,7 +42085,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79515",
             "energy-outdated": "127"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "green delight",
@@ -42106,7 +42136,15 @@
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79516",
             "energy-outdated": "0.0"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "pizza classica",
@@ -42183,7 +42221,15 @@
              "desc": "ECO Score B-"
             },
             "energy-outdated": "206"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            },
+            {
+             "counter-monitor-no": 8
+            }
+           ]
           },
           {
            "name": "pizza mamma mia",
@@ -42266,7 +42312,15 @@
              "desc": "ECO Score C+"
             },
             "energy-outdated": "193"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 11
+            },
+            {
+             "counter-monitor-no": 12
+            }
+           ]
           },
           {
            "name": "pasta classica vegi",
@@ -42348,7 +42402,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79517",
             "energy-outdated": "164"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 10
+            },
+            {
+             "counter-monitor-no": 11
+            }
+           ]
           },
           {
            "name": "pasta della nonna",
@@ -42438,7 +42500,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79518",
             "energy-outdated": "120"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
           }
          ]
         }
@@ -42558,7 +42628,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79519",
             "energy-outdated": "90"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            },
+            {
+             "counter-monitor-no": 2
+            },
+            {
+             "counter-monitor-no": 3
+            }
+           ]
           },
           {
            "name": "grill",
@@ -42648,7 +42729,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79520",
             "energy-outdated": "122"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            },
+            {
+             "counter-monitor-no": 5
+            },
+            {
+             "counter-monitor-no": 6
+            }
+           ]
           },
           {
            "name": "green daily",
@@ -42726,7 +42818,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79521",
             "energy-outdated": "115"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "green delight",
@@ -42769,7 +42869,15 @@
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79522",
             "energy-outdated": "0.0"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "pizza classica",
@@ -42846,7 +42954,15 @@
              "desc": "ECO Score B-"
             },
             "energy-outdated": "180"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            },
+            {
+             "counter-monitor-no": 8
+            }
+           ]
           },
           {
            "name": "pizza mamma mia",
@@ -42946,13 +43062,21 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79523",
             "energy-outdated": "236"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 11
+            },
+            {
+             "counter-monitor-no": 12
+            }
+           ]
           },
           {
            "name": "pasta classica",
            "meal": {
             "line-id": 82118,
-            "name": "Tagliolini verdi al prezzemolo e salsi..",
+            "name": "Tagliolini verdi al prezzemolo",
             "description": "Salsiccia | Oliven Tapenade | Cherry Tomaten | Zucchetti Würfel | Reibkäse | Salat oder Lemonade",
             "energy": "495",
             "protein": "4.8",
@@ -43060,7 +43184,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79524",
             "energy-outdated": "118"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 10
+            },
+            {
+             "counter-monitor-no": 11
+            }
+           ]
           },
           {
            "name": "pasta della nonna",
@@ -43154,7 +43286,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79525",
             "energy-outdated": "125"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
           }
          ]
         }
@@ -43256,7 +43396,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79526",
             "energy-outdated": "178"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            },
+            {
+             "counter-monitor-no": 2
+            },
+            {
+             "counter-monitor-no": 3
+            }
+           ]
           },
           {
            "name": "grill",
@@ -43376,7 +43527,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79527",
             "energy-outdated": "181"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            },
+            {
+             "counter-monitor-no": 5
+            },
+            {
+             "counter-monitor-no": 6
+            }
+           ]
           },
           {
            "name": "green daily",
@@ -43460,7 +43622,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79528",
             "energy-outdated": "171"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "green delight",
@@ -43503,7 +43673,15 @@
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79529",
             "energy-outdated": "0.0"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "pizza classica",
@@ -43580,7 +43758,15 @@
              "desc": "ECO Score B-"
             },
             "energy-outdated": "201"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            },
+            {
+             "counter-monitor-no": 8
+            }
+           ]
           },
           {
            "name": "pizza mamma mia",
@@ -43680,7 +43866,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79530",
             "energy-outdated": "236"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 11
+            },
+            {
+             "counter-monitor-no": 12
+            }
+           ]
           },
           {
            "name": "pasta classica vegi",
@@ -43752,7 +43946,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79531",
             "energy-outdated": "161"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 10
+            },
+            {
+             "counter-monitor-no": 11
+            }
+           ]
           },
           {
            "name": "pasta della nonna",
@@ -43842,7 +44044,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79532",
             "energy-outdated": "130"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
           }
          ]
         }
@@ -43944,7 +44154,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79533",
             "energy-outdated": "82"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            },
+            {
+             "counter-monitor-no": 2
+            },
+            {
+             "counter-monitor-no": 3
+            }
+           ]
           },
           {
            "name": "grill",
@@ -44044,7 +44265,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79534",
             "energy-outdated": "151"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            },
+            {
+             "counter-monitor-no": 5
+            },
+            {
+             "counter-monitor-no": 6
+            }
+           ]
           },
           {
            "name": "green daily",
@@ -44119,7 +44351,15 @@
              "desc": "ECO Score B+"
             },
             "energy-outdated": "89"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "green delight",
@@ -44162,7 +44402,15 @@
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79535",
             "energy-outdated": "0.0"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "pizza classica",
@@ -44239,7 +44487,15 @@
              "desc": "ECO Score B-"
             },
             "energy-outdated": "204"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            },
+            {
+             "counter-monitor-no": 8
+            }
+           ]
           },
           {
            "name": "pizza mamma mia",
@@ -44309,7 +44565,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79536",
             "energy-outdated": "181"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 11
+            },
+            {
+             "counter-monitor-no": 12
+            }
+           ]
           },
           {
            "name": "pasta classica",
@@ -44403,7 +44667,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79537",
             "energy-outdated": "171"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 10
+            },
+            {
+             "counter-monitor-no": 11
+            }
+           ]
           },
           {
            "name": "pasta della nonna",
@@ -44487,7 +44759,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79538",
             "energy-outdated": "52"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
           }
          ]
         }
@@ -44514,7 +44794,7 @@
            "meal": {
             "line-id": 82136,
             "name": "Japan Bowl",
-            "description": "Suketoudara Fisch | Soja-Chili Sauce | Sushi Reis | Edamame | Gurken | Furrikake | Sesam | Nori | Frühlingsz..",
+            "description": "Suketoudara Fisch | Soja-Chili Sauce | Sushi Reis | Edamame | Gurken | Furrikake | Sesam | Nori ",
             "energy": "744",
             "protein": "6.7",
             "fat": "3.7",
@@ -44607,7 +44887,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79539",
             "energy-outdated": "178"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            },
+            {
+             "counter-monitor-no": 2
+            },
+            {
+             "counter-monitor-no": 3
+            }
+           ]
           },
           {
            "name": "grill",
@@ -44700,7 +44991,18 @@
              "desc": "ECO Score D"
             },
             "energy-outdated": "117"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            },
+            {
+             "counter-monitor-no": 5
+            },
+            {
+             "counter-monitor-no": 6
+            }
+           ]
           },
           {
            "name": "green daily",
@@ -44776,7 +45078,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79540",
             "energy-outdated": "151"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "green delight",
@@ -44819,7 +45129,15 @@
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79541",
             "energy-outdated": "0.0"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 13
+            },
+            {
+             "counter-monitor-no": 14
+            }
+           ]
           },
           {
            "name": "pizza classica",
@@ -44896,7 +45214,15 @@
              "desc": "ECO Score B-"
             },
             "energy-outdated": "209"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            },
+            {
+             "counter-monitor-no": 8
+            }
+           ]
           },
           {
            "name": "pasta classica vegi",
@@ -44974,7 +45300,18 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79542",
             "energy-outdated": "137"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 10
+            },
+            {
+             "counter-monitor-no": 11
+            },
+            {
+             "counter-monitor-no": 12
+            }
+           ]
           },
           {
            "name": "pasta della nonna",
@@ -45056,7 +45393,15 @@
             },
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79543",
             "energy-outdated": "174"
-           }
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
           }
          ]
         }
