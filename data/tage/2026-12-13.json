@@ -1,6 +1,6 @@
 {
- "datum": "2026-11-21",
- "erzeugt": "2026-11-21",
+ "datum": "2026-12-13",
+ "erzeugt": "2026-11-29",
  "mensen": [
   {
    "facility_id": 19,
@@ -12,7 +12,7 @@
   {
    "facility_id": 20,
    "name": "FUSION meal (HCI)",
-   "status": "geschlossen",
+   "status": "unbekannt",
    "offen": false,
    "menues": []
   },
