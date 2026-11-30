@@ -33,29 +33,6 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "grill",
-     "menue": "Catchfree® Knusperli & Chips",
-     "beschreibung": "Kräutermayo | Country cuts | Green Smash",
-     "klasse": [
-      "Vegan"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 10.5
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 13.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 16.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
      "linie": "green daily",
      "menue": "Gemüse Erdnusscurry",
      "beschreibung": "Auberginen | Broccoli | Blumenkohl | Peperoni | Erdnusssauce | Sesam | Jasminreis | Apfel",
@@ -223,7 +200,7 @@
      "zeit": "Mittag",
      "linie": "VEGI",
      "menue": "Linguine mit Linsen-Chili",
-     "beschreibung": "Sauerrahm-Dip | Nachos",
+     "beschreibung": "Sauerrahm-Dip | Kartoffelchips",
      "klasse": [
       "Vegetarisch"
      ],
@@ -246,7 +223,7 @@
      "zeit": "Mittag",
      "linie": "VEGAN",
      "menue": "Plant-Based Balls",
-     "beschreibung": "Polenta | Erbsen | Kardamom-Jus",
+     "beschreibung": "Polenta | Erbsen | Kardamon Jus",
      "klasse": [
       "Vegan"
      ],
@@ -291,7 +268,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Nasi Goreng & Chicken",
+     "menue": "Fried Rice & Chicken",
      "beschreibung": "Wok-Gemüse",
      "klasse": [
       "Fleisch"
