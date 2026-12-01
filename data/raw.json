@@ -68368,7 +68368,7 @@
            "name": "MEATWORKS",
            "meal": {
             "line-id": 82412,
-            "name": "Rindsvoressen Burgunder Art",
+            "name": "Rindsvoressen Rotweinsauce",
             "description": "Spätzli | Karotten",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -68476,7 +68476,7 @@
            "meal": {
             "line-id": 82413,
             "name": "Ricotta-Spinat Tortellini ",
-            "description": "Pesto Sauce | Reibkäse | Salat oder Homemade-Getränk",
+            "description": "Tomatensauce | Reibkäse | Salat oder Homemade-Getränk",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -68517,6 +68517,12 @@
               "position": 10,
               "desc-short": "1",
               "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
              },
              {
               "code": 16,
@@ -68561,7 +68567,7 @@
            "meal": {
             "line-id": 82414,
             "name": "Burrito ",
-            "description": "Pflanzen-Hack | Tex-Mex Gemüse | Guacamole | Wedges-Kartoffeln",
+            "description": "Pflanzen-Hack | Tex-Mex Gemüse | Sourcream | Paprika Reis",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -68646,7 +68652,7 @@
            "meal": {
             "line-id": 82415,
             "name": "Texas-Ranch Burger",
-            "description": "Chicken-Patty | Bacon | Zwiebelringe | Salat | Cheddar-Käse | Wedges | Ranch-Dressing ",
+            "description": "Chicken-Patty | Bacon | Zwiebelringe | Salat | Cheddar-Käse | Pommes Soufflées | Ranch-Dressing ",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -68689,6 +68695,12 @@
               "desc": "Gluten"
              },
              {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
               "code": 16,
               "position": 16,
               "desc-short": "7",
@@ -68727,6 +68739,20 @@
             ],
             "meat-type-array": [
              {
+              "code": 12,
+              "position": 12,
+              "desc-short": "Schwein",
+              "desc": "Schwein",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             },
+             {
               "code": 15,
               "position": 15,
               "desc-short": "Huhn",
@@ -68752,8 +68778,8 @@
            "name": "WORLD OF ASIA",
            "meal": {
             "line-id": 82416,
-            "name": "Crispy Duck ",
-            "description": "Orangen-Erdnuss Sauce | Jasminreis | Asia Gemüse",
+            "name": "Spicy Poulet Red Curry",
+            "description": "Jasminreis | Asia Gemüse",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -68821,6 +68847,12 @@
             ],
             "allergen-array": [
              {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
               "code": 18,
               "position": 18,
               "desc-short": "9",
@@ -68831,6 +68863,12 @@
               "position": 19,
               "desc-short": "10",
               "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
              },
              {
               "code": 21,
@@ -68847,16 +68885,16 @@
             ],
             "meat-type-array": [
              {
-              "code": 17,
-              "position": 17,
-              "desc-short": "Ente",
-              "desc": "Ente",
+              "code": 15,
+              "position": 15,
+              "desc-short": "Huhn",
+              "desc": "Huhn",
               "origin-array": [
                {
-                "code": 203,
-                "position": 203,
-                "desc-short": "IRL",
-                "desc": "Irland"
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
                }
               ]
              }
@@ -69164,7 +69202,8 @@
             }
            ]
           }
-         ]
+         ],
+         "info": "Kürbis-Kokos Suppe "
         }
        ]
       }

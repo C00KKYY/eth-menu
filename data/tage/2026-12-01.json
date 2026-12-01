@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-01",
- "erzeugt": "2026-11-30",
+ "erzeugt": "2026-12-01",
  "mensen": [
   {
    "facility_id": 19,
@@ -201,7 +201,7 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Rindsvoressen Burgunder Art",
+     "menue": "Rindsvoressen Rotweinsauce",
      "beschreibung": "Spätzli | Karotten",
      "klasse": [
       "Fleisch"
@@ -225,7 +225,7 @@
      "zeit": "Mittag",
      "linie": "VEGI",
      "menue": "Ricotta-Spinat Tortellini",
-     "beschreibung": "Pesto Sauce | Reibkäse | Salat oder Homemade-Getränk",
+     "beschreibung": "Tomatensauce | Reibkäse | Salat oder Homemade-Getränk",
      "klasse": [
       "Vegetarisch"
      ],
@@ -248,7 +248,7 @@
      "zeit": "Mittag",
      "linie": "VEGAN",
      "menue": "Burrito",
-     "beschreibung": "Pflanzen-Hack | Tex-Mex Gemüse | Guacamole | Wedges-Kartoffeln",
+     "beschreibung": "Pflanzen-Hack | Tex-Mex Gemüse | Sourcream | Paprika Reis",
      "klasse": [
       "Vegan"
      ],
@@ -271,7 +271,7 @@
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
      "menue": "Texas-Ranch Burger",
-     "beschreibung": "Chicken-Patty | Bacon | Zwiebelringe | Salat | Cheddar-Käse | Wedges | Ranch-Dressing",
+     "beschreibung": "Chicken-Patty | Bacon | Zwiebelringe | Salat | Cheddar-Käse | Pommes Soufflées | Ranch-Dressing",
      "klasse": [
       "Fleisch"
      ],
@@ -293,8 +293,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Crispy Duck",
-     "beschreibung": "Orangen-Erdnuss Sauce | Jasminreis | Asia Gemüse",
+     "menue": "Spicy Poulet Red Curry",
+     "beschreibung": "Jasminreis | Asia Gemüse",
      "klasse": [
       "Fleisch"
      ],
