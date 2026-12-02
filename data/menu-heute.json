@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-01",
- "erzeugt": "2026-12-01",
+ "datum": "2026-12-02",
+ "erzeugt": "2026-12-02",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,8 +11,8 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Geschmorte Schweins Haxe",
-     "beschreibung": "Kräuterjus | Polenta | Broccoli mit Mandeln",
+     "menue": "Pouletschenkel Hot & Smoky",
+     "beschreibung": "BBQ-Whiskey Sauce | Western Reis | Rote Bohnen | Mais | Zucchetti | Chimichurri",
      "klasse": [
       "Fleisch"
      ],
@@ -34,33 +34,33 @@
     {
      "zeit": "Mittagessen",
      "linie": "grill",
-     "menue": "Dumplings",
-     "beschreibung": "Rote Currysauce | Süsskartoffeln | Karotten | Chinakohl | Lattich | Limetten | Koriander | Sojasprossen",
+     "menue": "The Deluxe Burger",
+     "beschreibung": "Rindsburger  | Bun | BBQ Sauce | Cheddar | Speck | Eisberg | Tomaten | Gurken | Pommes Frites",
      "klasse": [
-      "Vegan"
+      "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 10.5
+       "preis": 12.5
       },
       {
        "gruppe": "Interne",
-       "preis": 13.5
+       "preis": 15.5
       },
       {
        "gruppe": "Extern",
-       "preis": 16.5
+       "preis": 18.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Golden Nuggets Bowl",
-     "beschreibung": "Schnittlauch Dip | Kartoffel Roller | Erbsenstampf | Fenchel | Dill | Kümmel",
+     "menue": "Falafel Bowl",
+     "beschreibung": "Falafel | Randen Couscous | Hummus | Kurkuma Blumenkohl | Jung Spinat | Geröstete Mandeln",
      "klasse": [
-      "Vegetarisch"
+      "Vegan"
      ],
      "preise": [
       {
@@ -146,47 +146,47 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "pasta classica",
-     "menue": "Tagliolini verdi al prezzemolo",
-     "beschreibung": "Salsiccia | Oliven Tapenade | Cherry Tomaten | Zucchetti Würfel | Reibkäse | Salat oder Lemonade",
+     "linie": "pasta classica vegi",
+     "menue": "Penne con pomodori e olive",
+     "beschreibung": "Tomatensauce | Oliven | Zwiebeln | Oliven | Reibkäse | Salat oder Lemonade",
      "klasse": [
-      "Fleisch"
+      "Vegan"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 8.5
+       "preis": 7.0
       },
       {
        "gruppe": "Interne",
-       "preis": 12.5
+       "preis": 11.5
       },
       {
        "gruppe": "Extern",
-       "preis": 15.5
+       "preis": 14.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Spaghetti & Spicy Meatballs",
-     "beschreibung": "Rindshackbällchen | Scharfe Tomatensauce | Spaghetti | Reibkäse | Salat oder Lemonade",
+     "menue": "Tagliatelle mit gebratenen Steinpilzen",
+     "beschreibung": "Rahmsauce | Reibkäse | Salat oder Lemonade",
      "klasse": [
-      "Fleisch"
+      "Vegetarisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 10.5
+       "preis": 9.5
       },
       {
        "gruppe": "Interne",
-       "preis": 14.5
+       "preis": 13.5
       },
       {
        "gruppe": "Extern",
-       "preis": 17.5
+       "preis": 16.5
       }
      ]
     }
@@ -201,8 +201,8 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Rindsvoressen Rotweinsauce",
-     "beschreibung": "Spätzli | Karotten",
+     "menue": "Kalbsbratwurst",
+     "beschreibung": "Zwiebelsauce | Rösti | Salat oder Homemade-Getränk",
      "klasse": [
       "Fleisch"
      ],
@@ -224,8 +224,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Ricotta-Spinat Tortellini",
-     "beschreibung": "Tomatensauce | Reibkäse | Salat oder Homemade-Getränk",
+     "menue": "Spätzli mit Weisswein-Kräutersauce",
+     "beschreibung": "Grünkohl-Balls | Salat oder Homemade-Getränk",
      "klasse": [
       "Vegetarisch"
      ],
@@ -247,8 +247,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Burrito",
-     "beschreibung": "Pflanzen-Hack | Tex-Mex Gemüse | Sourcream | Paprika Reis",
+     "menue": "Gyros Burger",
+     "beschreibung": "Sesam-Bun | Tzatziki | Eisberg | Zwiebeln | Pommes Artisanales",
      "klasse": [
       "Vegan"
      ],
@@ -270,31 +270,31 @@
     {
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
-     "menue": "Texas-Ranch Burger",
-     "beschreibung": "Chicken-Patty | Bacon | Zwiebelringe | Salat | Cheddar-Käse | Pommes Soufflées | Ranch-Dressing",
+     "menue": "Rindsschmorbraten & Lebkuchen-Jus",
+     "beschreibung": "Butter-Polenta | Broccoli",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 11.5
+       "preis": 12.5
       },
       {
        "gruppe": "Interne",
-       "preis": 14.5
+       "preis": 15.5
       },
       {
        "gruppe": "Extern",
-       "preis": 17.5
+       "preis": 18.5
       }
      ]
     },
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Spicy Poulet Red Curry",
-     "beschreibung": "Jasminreis | Asia Gemüse",
+     "menue": "Schweinsgeschnetzeltes Hoisin Sauce",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Fleisch"
      ],
@@ -316,8 +316,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Fried Noodles mit Gyoza",
-     "beschreibung": "Asia Gemüse",
+     "menue": "Palak Paneer",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"
      ],

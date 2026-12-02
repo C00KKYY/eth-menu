@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-02",
- "erzeugt": "2026-12-01",
+ "erzeugt": "2026-12-02",
  "mensen": [
   {
    "facility_id": 19,
@@ -247,8 +247,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Küstenburger",
-     "beschreibung": "Sesam-Bun | Krautsalat | Tartarsauce | Eisberg | Zwiebeln | Pommes Artisanales",
+     "menue": "Gyros Burger",
+     "beschreibung": "Sesam-Bun | Tzatziki | Eisberg | Zwiebeln | Pommes Artisanales",
      "klasse": [
       "Vegan"
      ],
@@ -271,7 +271,7 @@
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
      "menue": "Rindsschmorbraten & Lebkuchen-Jus",
-     "beschreibung": "Butter-Polenta | Rotkraut",
+     "beschreibung": "Butter-Polenta | Broccoli",
      "klasse": [
       "Fleisch"
      ],
@@ -293,7 +293,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Spicy Katsu-Chicken",
+     "menue": "Schweinsgeschnetzeltes Hoisin Sauce",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Fleisch"
