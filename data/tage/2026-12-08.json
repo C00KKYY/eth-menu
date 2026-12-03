@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-08",
- "erzeugt": "2026-12-02",
+ "erzeugt": "2026-12-03",
  "mensen": [
   {
    "facility_id": 19,
@@ -264,6 +264,75 @@
       {
        "gruppe": "Extern",
        "preis": 16.9
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "SOUL FOOD",
+     "menue": "Cheeseburger",
+     "beschreibung": "Sesam-Bun | Rindfleisch | Käse | Eisberg | Essiggurken | Ketchup | Pommes Frites",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 14.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 17.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "WORLD OF ASIA",
+     "menue": "Lamm-Rogan Josh",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 10.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 12.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "WORLD OF ASIA VEGI",
+     "menue": "Bibimbap & Tofu",
+     "beschreibung": "Spiegelei | Karotten | Rettich | Baby-Spinat | Jasminreis",
+     "klasse": [
+      "Vegetarisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 10.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 12.5
       }
      ]
     },

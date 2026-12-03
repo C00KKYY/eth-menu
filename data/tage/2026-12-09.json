@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-09",
- "erzeugt": "2026-12-02",
+ "erzeugt": "2026-12-03",
  "mensen": [
   {
    "facility_id": 19,
@@ -198,6 +198,144 @@
    "status": "offen",
    "offen": true,
    "menues": [
+    {
+     "zeit": "Mittag",
+     "linie": "MEATWORKS",
+     "menue": "Schweinsplätzli Cafe de Paris Sauce",
+     "beschreibung": "Teigwaren | Karotten",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 12.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 15.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "VEGI",
+     "menue": "Winterteller",
+     "beschreibung": "Spätzli | Rosenkohl | Maroni | Rotkohl | Wacholderbeere Sauce",
+     "klasse": [
+      "Vegetarisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 7.0
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "VEGAN",
+     "menue": "Crispy Burger",
+     "beschreibung": "Red Bun | Eisberg | Tomaten | Gurken | Limetten-Mayo | Pommes Artisanales",
+     "klasse": [
+      "Vegan"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.9
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 12.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 16.9
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "SOUL FOOD",
+     "menue": "Poulet Oberschenkel Wiener Art",
+     "beschreibung": "Gemüse | Pommes Frites | Ketchup",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 12.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 15.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 18.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "WORLD OF ASIA",
+     "menue": "Truten Sha-Cha",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 10.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 12.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "WORLD OF ASIA VEGI",
+     "menue": "Massaman-Paneer Curry",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
+     "klasse": [
+      "Vegetarisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 10.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 12.5
+      }
+     ]
+    },
     {
      "zeit": "Mittag",
      "linie": "FRESH ISLAND",

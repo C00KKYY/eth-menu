@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-02",
- "erzeugt": "2026-12-02",
+ "datum": "2026-12-03",
+ "erzeugt": "2026-12-03",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,8 +11,8 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Pouletschenkel Hot & Smoky",
-     "beschreibung": "BBQ-Whiskey Sauce | Western Reis | Rote Bohnen | Mais | Zucchetti | Chimichurri",
+     "menue": "Truthahnbrust",
+     "beschreibung": "Kräuterjus | Frühlingskartoffeln | Saison Gemüse",
      "klasse": [
       "Fleisch"
      ],
@@ -34,34 +34,32 @@
     {
      "zeit": "Mittagessen",
      "linie": "grill",
-     "menue": "The Deluxe Burger",
-     "beschreibung": "Rindsburger  | Bun | BBQ Sauce | Cheddar | Speck | Eisberg | Tomaten | Gurken | Pommes Frites",
+     "menue": "Chicken Nuggets Bowl",
+     "beschreibung": "Umami BBQ Sauce | Karotten Krautsalat | Sushireis Sesam | Schnittlauch",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 12.5
+       "preis": 11.5
       },
       {
        "gruppe": "Interne",
-       "preis": 15.5
+       "preis": 14.5
       },
       {
        "gruppe": "Extern",
-       "preis": 18.5
+       "preis": 17.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Falafel Bowl",
-     "beschreibung": "Falafel | Randen Couscous | Hummus | Kurkuma Blumenkohl | Jung Spinat | Geröstete Mandeln",
-     "klasse": [
-      "Vegan"
-     ],
+     "menue": "Gnocchi Burratella",
+     "beschreibung": "Tomaten Sauce | Cherry Tomaten | Zucchetti | Peperoni | Burrata Stracciatella | Basilikum Pesto",
+     "klasse": [],
      "preise": [
       {
        "gruppe": "Studierende",
@@ -124,56 +122,54 @@
     {
      "zeit": "Mittagessen",
      "linie": "pizza mamma mia",
-     "menue": "Flammkuchen nach Elsässer Art",
-     "beschreibung": "Creme Fraiche | Speck | Zwiebeln | Salat oder Lemonade",
+     "menue": "Pizza Capri",
+     "beschreibung": "Tomatensauce | Mozzarella | Rucola | Kirschtomaten | Salat oder Lemonade",
+     "klasse": [],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 10.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 13.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 16.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "pasta classica",
+     "menue": "Fusilli al mascarpone e rosato",
+     "beschreibung": "Tomatensugo | Mascarpone | Speck | Basilikum | Zucchetti | Salat oder Lemonade",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 11.5
+       "preis": 8.5
       },
       {
        "gruppe": "Interne",
-       "preis": 14.5
+       "preis": 12.5
       },
       {
        "gruppe": "Extern",
-       "preis": 17.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
-     "linie": "pasta classica vegi",
-     "menue": "Penne con pomodori e olive",
-     "beschreibung": "Tomatensauce | Oliven | Zwiebeln | Oliven | Reibkäse | Salat oder Lemonade",
-     "klasse": [
-      "Vegan"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 7.0
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 11.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 14.5
+       "preis": 15.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Tagliatelle mit gebratenen Steinpilzen",
-     "beschreibung": "Rahmsauce | Reibkäse | Salat oder Lemonade",
+     "menue": "Kimchi Noodle Soup & Dumplings",
+     "beschreibung": "Shiitake-Pilze | Pak choi | Chinakohl | Sesam",
      "klasse": [
-      "Vegetarisch"
+      "Vegan"
      ],
      "preise": [
       {
@@ -201,8 +197,8 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Kalbsbratwurst",
-     "beschreibung": "Zwiebelsauce | Rösti | Salat oder Homemade-Getränk",
+     "menue": "Schweinsgeschnetzeltes an Pilzrahmsauce",
+     "beschreibung": "Pasta | Salat oder Homemade-Getränk",
      "klasse": [
       "Fleisch"
      ],
@@ -224,8 +220,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Spätzli mit Weisswein-Kräutersauce",
-     "beschreibung": "Grünkohl-Balls | Salat oder Homemade-Getränk",
+     "menue": "Marokkanisches Gemüse-Tajine",
+     "beschreibung": "Kichererbsen | Süsskartoffeln | Couscous | Dörrfrüchte",
      "klasse": [
       "Vegetarisch"
      ],
@@ -247,8 +243,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Gyros Burger",
-     "beschreibung": "Sesam-Bun | Tzatziki | Eisberg | Zwiebeln | Pommes Artisanales",
+     "menue": "Winterliches-Wurzelgemüse Gulasch",
+     "beschreibung": "Zimt-Reis | Soja Flocken",
      "klasse": [
       "Vegan"
      ],
@@ -270,8 +266,8 @@
     {
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
-     "menue": "Rindsschmorbraten & Lebkuchen-Jus",
-     "beschreibung": "Butter-Polenta | Broccoli",
+     "menue": "Big-Mountain Schnitzel",
+     "beschreibung": "Karotten | Pommes Frites | Ketchup",
      "klasse": [
       "Fleisch"
      ],
@@ -293,8 +289,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Schweinsgeschnetzeltes Hoisin Sauce",
-     "beschreibung": "Jasminreis | Wok-Gemüse",
+     "menue": "Panang Beef",
+     "beschreibung": "Jasminreis | Asia Gemüse",
      "klasse": [
       "Fleisch"
      ],
@@ -316,8 +312,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Palak Paneer",
-     "beschreibung": "Jasminreis | Wok-Gemüse",
+     "menue": "Fried Rice mit Samosa",
+     "beschreibung": "Asia Gemüse",
      "klasse": [
       "Vegetarisch"
      ],

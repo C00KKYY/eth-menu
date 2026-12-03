@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-03",
- "erzeugt": "2026-12-02",
+ "erzeugt": "2026-12-03",
  "mensen": [
   {
    "facility_id": 19,
@@ -34,8 +34,8 @@
     {
      "zeit": "Mittagessen",
      "linie": "grill",
-     "menue": "Chicken Crispy Bowl",
-     "beschreibung": "Pouletschenkelsteak in Pankopanade | Umami BBQ Sauce | Karotten Krautsalat | Sushireis Sesam | Schnittlauch",
+     "menue": "Chicken Nuggets Bowl",
+     "beschreibung": "Umami BBQ Sauce | Karotten Krautsalat | Sushireis Sesam | Schnittlauch",
      "klasse": [
       "Fleisch"
      ],
@@ -57,7 +57,7 @@
     {
      "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Rösti Burratella",
+     "menue": "Gnocchi Burratella",
      "beschreibung": "Tomaten Sauce | Cherry Tomaten | Zucchetti | Peperoni | Burrata Stracciatella | Basilikum Pesto",
      "klasse": [],
      "preise": [
@@ -313,7 +313,7 @@
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
      "menue": "Fried Rice mit Samosa",
-     "beschreibung": "Spiegelei",
+     "beschreibung": "Asia Gemüse",
      "klasse": [
       "Vegetarisch"
      ],
