@@ -1,13 +1,196 @@
 {
  "datum": "2026-12-15",
- "erzeugt": "2026-12-03",
+ "erzeugt": "2026-12-04",
  "mensen": [
   {
    "facility_id": 19,
    "name": "food market (HPR)",
-   "status": "unbekannt",
-   "offen": false,
-   "menues": []
+   "status": "offen",
+   "offen": true,
+   "menues": [
+    {
+     "zeit": "Mittagessen",
+     "linie": "fire",
+     "menue": "Szegediner Gulasch",
+     "beschreibung": "Schweinsvoressen | Sauerkraut | Paprikarahmsauce |  Spätzli",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 12.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 15.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "grill",
+     "menue": "Poulet Frühlingsrollen",
+     "beschreibung": "Sweet-Chili Sauce | Gebratener Reis",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 14.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 17.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "green daily",
+     "menue": "Rösti mit Spiegelei",
+     "beschreibung": "Rösti | Spiegelei | Champignons | Grill Tomate | BBQ- Bohnen",
+     "klasse": [
+      "Vegetarisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 7.0
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "green delight",
+     "menue": "Choose 5",
+     "beschreibung": "Wähle 5 Komponenten heiss oder kalt",
+     "klasse": [],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 9.9
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 13.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 16.9
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "pizza classica",
+     "menue": "Pizza Margherita",
+     "beschreibung": "Salat oder Lemonade",
+     "klasse": [
+      "Vegetarisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 7.0
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "pizza mamma mia",
+     "menue": "Pizza Prosciutto e Salami",
+     "beschreibung": "Tomatensauce | Mozzarella | Prosciutto | Salami | Salat oder Lemonade",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 14.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 17.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "pasta classica vegi",
+     "menue": "Penne al pesto rosso",
+     "beschreibung": "Tomatenpesto | Liscio | Vegane Parmesan | Salat oder Lemonade",
+     "klasse": [
+      "Vegan"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 7.0
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "pasta della nonna",
+     "menue": "Risotto caprese con bufala",
+     "beschreibung": "Oliven | Datterini Tomaten | Buffalo Stracciatella | Basilikum | Salat oder Lemonade",
+     "klasse": [
+      "Vegetarisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 9.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 13.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 16.5
+      }
+     ]
+    }
+   ]
   },
   {
    "facility_id": 20,
