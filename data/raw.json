@@ -25970,7 +25970,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79919"
            }
           },
           {
@@ -26025,7 +26026,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79920"
            }
           },
           {
@@ -26102,7 +26104,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79921"
            }
           },
           {
@@ -26307,7 +26310,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79922"
            }
           },
           {
@@ -26362,7 +26366,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79923"
            }
           },
           {
@@ -26439,7 +26444,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79924"
            }
           },
           {
@@ -31282,7 +31288,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79943"
            }
           },
           {
@@ -31442,7 +31449,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79944"
            }
           },
           {
@@ -31484,7 +31492,8 @@
               "desc-short": "Salat",
               "desc": "Salat"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79937"
            }
           }
          ]
@@ -37689,6 +37698,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79938",
             "energy-outdated": "164"
            }
           },
@@ -37773,6 +37783,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79939",
             "energy-outdated": "118"
            }
           },
@@ -37829,6 +37840,7 @@
               "desc": "Sulfite"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79940",
             "energy-outdated": "80"
            }
           }
@@ -41488,7 +41500,7 @@
               "desc": "Sulfite"
              }
             ],
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79474",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79945",
             "energy-outdated": "105"
            }
           },
@@ -41571,7 +41583,7 @@
            "name": "HOME",
            "meal": {
             "line-id": 82007,
-            "name": "Hokifilet à la Mer",
+            "name": "Hokifilet a la Mer oder Calamaresringli",
             "description": "Zitronenpfeffer Sauce | Salzkartoffeln | Blattspinat",
             "energy": "452",
             "protein": "5.5",
@@ -41650,6 +41662,12 @@
               "position": 21,
               "desc-short": "12",
               "desc": "Sulfite"
+             },
+             {
+              "code": 23,
+              "position": 23,
+              "desc-short": "14",
+              "desc": "Weichtiere"
              }
             ],
             "fishing-method-array": [
@@ -41660,15 +41678,21 @@
               "desc": "Wildfang",
               "origin-array": [
                {
-                "code": 24,
-                "position": 24,
-                "desc-short": "Atl. SW.",
-                "desc": "Atlantik, Südwest"
+                "code": 31,
+                "position": 31,
+                "desc-short": "Pazifik NO",
+                "desc": "Pazifik, Nordosten"
+               },
+               {
+                "code": 36,
+                "position": 36,
+                "desc-short": "Pazifik SO",
+                "desc": "Pazifik, Südost"
                }
               ]
              }
             ],
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79476",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79952",
             "energy-outdated": "108"
            }
           },
@@ -41769,15 +41793,15 @@
            "name": "GARDEN ABEND",
            "meal": {
             "line-id": 82009,
-            "name": "Beachten sie unser Tagesangebot!",
+            "name": "GARDEN -Beachten sie unser Tagesangebot!",
             "description": "-",
-            "energy": "181",
-            "protein": "2.9",
-            "fat": "2.5",
-            "saturated-fatty-acids": "0.2",
-            "carbohydrates": "1.9",
-            "sugar": "0.1",
-            "salt": "0.81",
+            "energy": "0.0",
+            "protein": "0.0",
+            "fat": "0.0",
+            "saturated-fatty-acids": "0.0",
+            "carbohydrates": "0.0",
+            "sugar": "0.0",
+            "salt": "0.00",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -41806,29 +41830,22 @@
             ],
             "meal-class-array": [
              {
-              "code": 16,
-              "position": 16,
-              "desc-short": "Vegan",
-              "desc": "Vegan"
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
              }
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79479",
-            "energy-outdated": "43"
+            "energy-outdated": "0.0"
            }
           },
           {
            "name": "HOME ABEND",
            "meal": {
             "line-id": 82010,
-            "name": "Beachten sie unser Tagesangebot!",
+            "name": "HOME - Beachten Sie unser Tagesangebot!",
             "description": "-",
-            "energy": "179",
-            "protein": "2.9",
-            "fat": "2.5",
-            "saturated-fatty-acids": "0.2",
-            "carbohydrates": "1.9",
-            "sugar": "0.0",
-            "salt": "0.79",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -41855,16 +41872,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
-            "meal-class-array": [
-             {
-              "code": 16,
-              "position": 16,
-              "desc-short": "Vegan",
-              "desc": "Vegan"
-             }
-            ],
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79480",
-            "energy-outdated": "43"
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79480"
            }
           }
          ]
@@ -44864,6 +44872,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79941",
             "energy-outdated": "117"
            },
            "line-counter-monitor-array": [
@@ -45192,8 +45201,8 @@
            "name": "pasta della nonna",
            "meal": {
             "line-id": 82142,
-            "name": "Farfalle alla bufala",
-            "description": "Tomatensugo |  Büffel Mozzarella | Basilikumpesto | Rucola | Salat oder Lemonade",
+            "name": "Pasta Mascarpone",
+            "description": "Tomatensugo |  Mascarpone | Basilikumpesto | Rucola | Salat oder Lemonade",
             "energy": "729",
             "protein": "6.7",
             "fat": "6.0",
@@ -45266,7 +45275,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79543",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79951",
             "energy-outdated": "174"
            },
            "line-counter-monitor-array": [
@@ -50541,6 +50550,7 @@
              "desc-short": "C-",
              "desc": "ECO Score C-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79932",
             "energy-outdated": "152"
            }
           },
@@ -50633,6 +50643,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79933",
             "energy-outdated": "93"
            }
           },
@@ -50709,6 +50720,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79934",
             "energy-outdated": "139"
            }
           },
@@ -50759,6 +50771,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79935",
             "energy-outdated": "76"
            }
           },
@@ -50809,6 +50822,7 @@
              "desc-short": "A",
              "desc": "ECO Score A"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79936",
             "energy-outdated": "16"
            }
           }
@@ -74445,6 +74459,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79947",
             "energy-outdated": "146"
            }
           },
@@ -74516,6 +74531,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79948",
             "energy-outdated": "186"
            }
           },
@@ -74627,6 +74643,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79949",
             "energy-outdated": "139"
            }
           },
@@ -74704,6 +74721,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79950",
             "energy-outdated": "243"
            }
           }
@@ -76345,6 +76363,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79928",
             "energy-outdated": "89"
            }
           },
@@ -76428,6 +76447,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79929",
             "energy-outdated": "96"
            }
           },
@@ -76521,6 +76541,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79930",
             "energy-outdated": "104"
            }
           },
@@ -76608,6 +76629,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79931",
             "energy-outdated": "129"
            }
           }
@@ -85372,8 +85394,8 @@
            "name": "VEGAN",
            "meal": {
             "line-id": 82656,
-            "name": "Vegane Currywurst",
-            "description": "Pommes Frites | Salat oder Homemade-Getränk",
+            "name": "Banh Mi Süss-saures Gemüse ",
+            "description": "Gurken | Röstzwiebeln | Soja Geschnetzeltes | Limetten-Mayonnaise ",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -85432,6 +85454,12 @@
               "position": 19,
               "desc-short": "10",
               "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
              },
              {
               "code": 21,
@@ -98694,6 +98722,1255 @@
            }
           }
          ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3846,
+   "facility-id": 5,
+   "valid-from": "2026-12-14",
+   "valid-to": "2026-12-20",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 82838,
+            "name": "Kalbsfleisch Roulade",
+            "description": "Sherry Sauce | Erbsen Kartoffelstampf | Geschmorter Chicoree",
+            "energy": "362",
+            "protein": "6.5",
+            "fat": "3.3",
+            "saturated-fatty-acids": "1.1",
+            "carbohydrates": "6.2",
+            "sugar": "1.6",
+            "salt": "0.67",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 20.5,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Kalb",
+              "desc": "Kalb",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "3.00",
+            "eco-score": {
+             "code": 12,
+             "position": 12,
+             "desc-short": "D-",
+             "desc": "ECO Score D-"
+            },
+            "energy-outdated": "86"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 82839,
+            "name": "Fish`n`Chips",
+            "description": "Tartarsauce | Country cuts | Limette | Cole slaw\n\npro 100 gr.",
+            "energy": "635",
+            "protein": "5.0",
+            "fat": "9.8",
+            "saturated-fatty-acids": "1.3",
+            "carbohydrates": "10",
+            "sugar": "1.4",
+            "salt": "1.47",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Wildfang",
+              "desc": "Wildfang",
+              "origin-array": [
+               {
+                "code": 19,
+                "position": 19,
+                "desc-short": "Atl. NW",
+                "desc": "Atlantik, Nordwest"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "1.80",
+            "eco-score": {
+             "code": 8,
+             "position": 8,
+             "desc-short": "C",
+             "desc": "ECO Score C"
+            },
+            "energy-outdated": "152"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 82840,
+            "name": "Cappelletti Tomaten & Mozzarella",
+            "description": "Pesto | Ratatouille | Grana Padano | Rucola",
+            "energy": "733",
+            "protein": "6.8",
+            "fat": "6.6",
+            "saturated-fatty-acids": "1.5",
+            "carbohydrates": "21",
+            "sugar": "2.1",
+            "salt": "1.29",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             }
+            ],
+            "carbon-dioxide-eq": "1.70",
+            "eco-score": {
+             "code": 8,
+             "position": 8,
+             "desc-short": "C",
+             "desc": "ECO Score C"
+            },
+            "energy-outdated": "175"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 82841,
+            "name": "Forellenfilets Wildflower",
+            "description": "Wirz | Randen Gnocchi | Zitronen-Beurre-blanc | Haselnuss",
+            "energy": "509",
+            "protein": "8.2",
+            "fat": "4.4",
+            "saturated-fatty-acids": "1.4",
+            "carbohydrates": "12",
+            "sugar": "1.2",
+            "salt": "0.92",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 21.0,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Zucht",
+              "desc": "Zucht",
+              "origin-array": [
+               {
+                "code": 211,
+                "position": 211,
+                "desc-short": "ITA",
+                "desc": "Italien"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "0.90",
+            "eco-score": {
+             "code": 7,
+             "position": 7,
+             "desc-short": "C+",
+             "desc": "ECO Score C+"
+            },
+            "energy-outdated": "122"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 82842,
+            "name": "Tandoori Chicken",
+            "description": "Pouletoberschenkel | Duftreis | Zitronengras | Gerösteter Blumenkohl | Kokos Auberginen\n\npro 100 gr.",
+            "energy": "596",
+            "protein": "9.3",
+            "fat": "6.8",
+            "saturated-fatty-acids": "2.0",
+            "carbohydrates": "11",
+            "sugar": "0.9",
+            "salt": "0.85",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Huhn",
+              "desc": "Huhn",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "2.30",
+            "eco-score": {
+             "code": 9,
+             "position": 9,
+             "desc-short": "C-",
+             "desc": "ECO Score C-"
+            },
+            "energy-outdated": "142"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 82843,
+            "name": "Herbstliches Pilz-Ragout",
+            "description": "Kräuterseitlinge, Champignons, Cognac-Rahmsauce, Kräuter-Spätzli, Wirz",
+            "energy": "556",
+            "protein": "3.8",
+            "fat": "6.5",
+            "saturated-fatty-acids": "1.2",
+            "carbohydrates": "14",
+            "sugar": "0.3",
+            "salt": "1.01",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             }
+            ],
+            "carbon-dioxide-eq": "0.90",
+            "eco-score": {
+             "code": 5,
+             "position": 5,
+             "desc-short": "B",
+             "desc": "ECO Score B"
+            },
+            "energy-outdated": "133"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 82844,
+            "name": "Krustenbraten",
+            "description": "Serviettenknödel | Ofen Fenchel mit Kümmel | Rande | Pimentjus ",
+            "energy": "368",
+            "protein": "6.7",
+            "fat": "3.5",
+            "saturated-fatty-acids": "0.6",
+            "carbohydrates": "6.9",
+            "sugar": "2.5",
+            "salt": "0.49",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 20.5,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "Schwein",
+              "desc": "Schwein",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "2.20",
+            "eco-score": {
+             "code": 9,
+             "position": 9,
+             "desc-short": "C-",
+             "desc": "ECO Score C-"
+            },
+            "energy-outdated": "88"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 82845,
+            "name": "Fleischvogel",
+            "description": "Kartoffelstock | Rosenkohl | Pastinake | Rahmsauce | pro. 100g",
+            "energy": "480",
+            "protein": "7.9",
+            "fat": "6.2",
+            "saturated-fatty-acids": "1.6",
+            "carbohydrates": "6.5",
+            "sugar": "2.4",
+            "salt": "1.10",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Huhn",
+              "desc": "Huhn",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "3.30",
+            "eco-score": {
+             "code": 12,
+             "position": 12,
+             "desc-short": "D-",
+             "desc": "ECO Score D-"
+            },
+            "energy-outdated": "115"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 82846,
+            "name": "Scharfe Knoblauch Ramen",
+            "description": "Planted | Ei | Pak Choi | Chilli | Koriander",
+            "energy": "384",
+            "protein": "5.2",
+            "fat": "4.6",
+            "saturated-fatty-acids": "0.7",
+            "carbohydrates": "7.0",
+            "sugar": "0.3",
+            "salt": "0.81",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             }
+            ],
+            "carbon-dioxide-eq": "0.90",
+            "eco-score": {
+             "code": 4,
+             "position": 4,
+             "desc-short": "B+",
+             "desc": "ECO Score B+"
+            },
+            "energy-outdated": "92"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 82847,
+            "name": "Offenes Raviolo",
+            "description": "mit Spinat | Loup de mer | Limettenschaum | Cherry Tomaten",
+            "energy": "393",
+            "protein": "9.2",
+            "fat": "3.7",
+            "saturated-fatty-acids": "1.2",
+            "carbohydrates": "5.2",
+            "sugar": "0.5",
+            "salt": "0.61",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 21.0,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Zucht",
+              "desc": "Zucht",
+              "origin-array": [
+               {
+                "code": 328,
+                "position": 328,
+                "desc-short": "TUR",
+                "desc": "Türkiye"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "2.10",
+            "eco-score": {
+             "code": 11,
+             "position": 11,
+             "desc-short": "D",
+             "desc": "ECO Score D"
+            },
+            "energy-outdated": "94"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 82848,
+            "name": "JI WAH",
+            "description": "Rindsragout |\nMassaman Thaicurrysauce |\nJasminreis |\nPeperoni | Kartoffeln | Curry | pro 100g\n",
+            "energy": "503",
+            "protein": "7.1",
+            "fat": "1.8",
+            "saturated-fatty-acids": "0.2",
+            "carbohydrates": "18",
+            "sugar": "0.6",
+            "salt": "0.82",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "3.70",
+            "eco-score": {
+             "code": 12,
+             "position": 12,
+             "desc-short": "D-",
+             "desc": "ECO Score D-"
+            },
+            "energy-outdated": "120"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 82849,
+            "name": "Butternut Parmigiana",
+            "description": "Kürbis | Tomatensugo | Olivenbrot Crostini ",
+            "energy": "758",
+            "protein": "5.4",
+            "fat": "6.7",
+            "saturated-fatty-acids": "1.5",
+            "carbohydrates": "24",
+            "sugar": "1.0",
+            "salt": "1.79",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             }
+            ],
+            "carbon-dioxide-eq": "1.30",
+            "eco-score": {
+             "code": 4,
+             "position": 4,
+             "desc-short": "B+",
+             "desc": "ECO Score B+"
+            },
+            "energy-outdated": "181"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 82850,
+            "name": "Freechoice",
+            "description": "-",
+            "energy": "0.0",
+            "protein": "0.0",
+            "fat": "0.0",
+            "saturated-fatty-acids": "0.0",
+            "carbohydrates": "0.0",
+            "sugar": "0.0",
+            "salt": "0.00",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 0.0,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "energy-outdated": "0.0"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 82851,
+            "name": "Freechoice",
+            "description": "-",
+            "energy": "0.0",
+            "protein": "0.0",
+            "fat": "0.0",
+            "saturated-fatty-acids": "0.0",
+            "carbohydrates": "0.0",
+            "sugar": "0.0",
+            "salt": "0.00",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "energy-outdated": "0.0"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 82852,
+            "name": "Freechoice",
+            "description": "-",
+            "energy": "0.0",
+            "protein": "0.0",
+            "fat": "0.0",
+            "saturated-fatty-acids": "0.0",
+            "carbohydrates": "0.0",
+            "sugar": "0.0",
+            "salt": "0.00",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "energy-outdated": "0.0"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3847,
+   "facility-id": 15,
+   "valid-from": "2026-12-07",
+   "valid-to": "2027-01-10",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "11:15",
+       "time-to": "13:30",
+       "meal-time-array": [
+        {
+         "name": "Mittagsmenü",
+         "time-from": "11:15",
+         "time-to": "13:30",
+         "menu": {
+          "menu-url": "https://bellavista-ethz.ch/wp-content/uploads/2026/12/KW_50511_DE_EN.pdf"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "11:15",
+       "time-to": "13:30",
+       "meal-time-array": [
+        {
+         "name": "Mittagsmenü",
+         "time-from": "11:15",
+         "time-to": "13:30",
+         "menu": {
+          "menu-url": "https://bellavista-ethz.ch/wp-content/uploads/2026/12/KW_50511_DE_EN.pdf"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "11:15",
+       "time-to": "13:30",
+       "meal-time-array": [
+        {
+         "name": "Mittagsmenü",
+         "time-from": "11:15",
+         "time-to": "13:30",
+         "menu": {
+          "menu-url": "https://bellavista-ethz.ch/wp-content/uploads/2026/12/KW_50511_DE_EN.pdf"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "11:15",
+       "time-to": "13:30",
+       "meal-time-array": [
+        {
+         "name": "Mittagsmenü",
+         "time-from": "11:15",
+         "time-to": "13:30",
+         "menu": {
+          "menu-url": "https://bellavista-ethz.ch/wp-content/uploads/2026/12/KW_50511_DE_EN.pdf"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "11:15",
+       "time-to": "13:30",
+       "meal-time-array": [
+        {
+         "name": "Mittagsmenü",
+         "time-from": "11:15",
+         "time-to": "13:30",
+         "menu": {
+          "menu-url": "https://bellavista-ethz.ch/wp-content/uploads/2026/12/KW_50511_DE_EN.pdf"
+         }
         }
        ]
       }
