@@ -170,7 +170,7 @@
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Yaki Udon Noodles",
+     "menue": "Yaki Weizen Noodles",
      "beschreibung": "Smoked Tofu | Teriyaki Sauce | Karotten | Frühlingszwiebeln | Sesam | Chili",
      "klasse": [
       "Vegan"
@@ -271,22 +271,22 @@
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
      "menue": "Hirsch Ragout",
-     "beschreibung": "Spätzli | Rosenkohl | Maroni",
+     "beschreibung": "Spätzli | Rotkraut | Marroni",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 10.5
+       "preis": 12.5
       },
       {
        "gruppe": "Interne",
-       "preis": 13.5
+       "preis": 15.5
       },
       {
        "gruppe": "Extern",
-       "preis": 16.5
+       "preis": 18.5
       }
      ]
     },
