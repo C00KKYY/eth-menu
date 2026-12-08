@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-07",
- "erzeugt": "2026-12-07",
+ "datum": "2026-12-08",
+ "erzeugt": "2026-12-08",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,8 +11,8 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Schweinsgeschnetzeltes nach Zürcher Art",
-     "beschreibung": "Schweinsstreifen | Champignonsauce | Nudeln | Karotten Duo",
+     "menue": "Roasted Beef & Vegetable Moussaka",
+     "beschreibung": "Rindfleisch | Auberginen | Zucchetti | Kartoffeln | Tomaten | \nBechamel | Tzatziki Gurkensalat",
      "klasse": [
       "Fleisch"
      ],
@@ -34,10 +34,10 @@
     {
      "zeit": "Mittagessen",
      "linie": "grill",
-     "menue": "Raclette",
-     "beschreibung": "Gschwellti | Silberzwiebeln | Maiskolben | Cornichons\n\nTopping Speck + CHF 1.00",
+     "menue": "Doppeldecker",
+     "beschreibung": "Raclette | Rindsgehacktes | Hörnli | Silberzwiebeln | Maiskolben | Cornichons\n\nTopping Speck + CHF 1.00",
      "klasse": [
-      "Vegetarisch"
+      "Fleisch"
      ],
      "preise": [
       {
@@ -57,8 +57,8 @@
     {
      "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Rotes Linsen Dal",
-     "beschreibung": "Garam Masala | Feines Gemüse | Couscous | Erbsen | Koriander | Röstzwiebeln",
+     "menue": "Oriental Naan",
+     "beschreibung": "Naan Brot | Gurken Raita | Pflanzenhack | Kartoffeln | Rotkabis gepickelt",
      "klasse": [
       "Vegan"
      ],
@@ -146,34 +146,34 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "pasta classica",
-     "menue": "Pasta Plausch",
-     "beschreibung": "Teigwaren | Sauce alla carbonara oder Sauce Bolognese |\nReibkäse | Salat oder Lemonade",
+     "linie": "pasta classica vegi",
+     "menue": "Pasta con ratatouille",
+     "beschreibung": "Tomatenrahmsauce | Ratatouille | Reibkäse | Salat oder Lemonade",
      "klasse": [
-      "Fleisch"
+      "Vegetarisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 8.5
+       "preis": 7.0
       },
       {
        "gruppe": "Interne",
-       "preis": 12.5
+       "preis": 11.5
       },
       {
        "gruppe": "Extern",
-       "preis": 15.5
+       "preis": 14.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Yaki Weizen Noodles",
-     "beschreibung": "Smoked Tofu | Teriyaki Sauce | Karotten | Frühlingszwiebeln | Sesam | Chili",
+     "menue": "Tortellini alla carne",
+     "beschreibung": "Rindfleischfüllung | Kräuterrahmsauce | Reibkäse | Salat oder Lemonade",
      "klasse": [
-      "Vegan"
+      "Fleisch"
      ],
      "preise": [
       {
@@ -201,8 +201,8 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Pastetli & Poulet-Brätchügeli",
-     "beschreibung": "Pilzrahm Sauce | Reis | Salat oder Homemade-Getränk",
+     "menue": "Rindhackbraten",
+     "beschreibung": "Rotweinsauce | Kartoffelstock | Broccoli",
      "klasse": [
       "Fleisch"
      ],
@@ -224,8 +224,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Gemüse Kroketten",
-     "beschreibung": "Kräuter-Quark Dip | Ofen Gemüse",
+     "menue": "Penne al Pomodoro",
+     "beschreibung": "Reibkäse | Salat oder Homemade-Getränk",
      "klasse": [
       "Vegetarisch"
      ],
@@ -247,8 +247,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Banh Mi Süss-saures Gemüse",
-     "beschreibung": "Gurken | Röstzwiebeln | Soja Geschnetzeltes | Limetten-Mayonnaise",
+     "menue": "Red Dhofar-Geschnetzeltes",
+     "beschreibung": "Orangen-Couscous | Minze-Zucchetti",
      "klasse": [
       "Vegan"
      ],
@@ -270,31 +270,31 @@
     {
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
-     "menue": "Hirsch Ragout",
-     "beschreibung": "Spätzli | Rotkraut | Marroni",
+     "menue": "Cheeseburger",
+     "beschreibung": "Sesam-Bun | Rindfleisch | Käse | Eisberg | Essiggurken | Ketchup | Pommes Frites",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 12.5
+       "preis": 11.5
       },
       {
        "gruppe": "Interne",
-       "preis": 15.5
+       "preis": 14.5
       },
       {
        "gruppe": "Extern",
-       "preis": 18.5
+       "preis": 17.5
       }
      ]
     },
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Pork Bulgogi",
-     "beschreibung": "Jasminreis | Wok Gemüse",
+     "menue": "Lamm-Rogan Josh",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Fleisch"
      ],
@@ -316,8 +316,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Gemüse-Red Curry",
-     "beschreibung": "Jasminreis | Wok Gemüse",
+     "menue": "Bibimbap & Tofu",
+     "beschreibung": "Spiegelei | Karotten | Rettich | Baby-Spinat | Jasminreis",
      "klasse": [
       "Vegetarisch"
      ],
