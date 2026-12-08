@@ -201,7 +201,7 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Rindhackbraten",
+     "menue": "Rindshackbraten",
      "beschreibung": "Rotweinsauce | Kartoffelstock | Broccoli",
      "klasse": [
       "Fleisch"
@@ -224,7 +224,7 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Penne al Pomodoro",
+     "menue": "Spaghetti - Basilikum-Parmesan Sauce",
      "beschreibung": "Reibkäse | Salat oder Homemade-Getränk",
      "klasse": [
       "Vegetarisch"
@@ -247,7 +247,7 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Red Dhofar-Geschnetzeltes",
+     "menue": "Erbsen-Protein Red Dhofar",
      "beschreibung": "Orangen-Couscous | Minze-Zucchetti",
      "klasse": [
       "Vegan"
@@ -271,7 +271,7 @@
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
      "menue": "Cheeseburger",
-     "beschreibung": "Sesam-Bun | Rindfleisch | Käse | Eisberg | Essiggurken | Ketchup | Pommes Frites",
+     "beschreibung": "Sesam-Bun | Rindfleisch | Käse | Eisberg | Essiggurken | Cocktail Sauce | Pommes Frites",
      "klasse": [
       "Fleisch"
      ],
@@ -293,7 +293,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Lamm-Rogan Josh",
+     "menue": "Truten Curry",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Fleisch"

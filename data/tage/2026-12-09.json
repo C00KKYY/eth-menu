@@ -247,7 +247,7 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Crispy Burger",
+     "menue": "Küsten Burger",
      "beschreibung": "Red Bun | Eisberg | Tomaten | Gurken | Limetten-Mayo | Pommes Artisanales",
      "klasse": [
       "Vegan"
@@ -293,7 +293,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Truten Sha-Cha",
+     "menue": "Ente Orangen-Erdnuss Sauce",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Fleisch"
@@ -316,7 +316,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Massaman-Paneer Curry",
+     "menue": "Tofu Terjaki",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"
