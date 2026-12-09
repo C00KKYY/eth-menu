@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-09",
- "erzeugt": "2026-12-08",
+ "erzeugt": "2026-12-09",
  "mensen": [
   {
    "facility_id": 19,
@@ -35,7 +35,7 @@
      "zeit": "Mittagessen",
      "linie": "grill",
      "menue": "Black Angus Cheesy Burger",
-     "beschreibung": "Black Angus Beef | Cheddar | Tomaten | Gruken | Zwiebeln | Eisberg | Kethup | Senf | Steak House Pommes",
+     "beschreibung": "Black Angus Beef | Cheddar | Tomaten | Gurken | Zwiebeln | Eisberg | Senf | Steak House Pommes",
      "klasse": [
       "Fleisch"
      ],
@@ -202,7 +202,7 @@
      "zeit": "Mittag",
      "linie": "MEATWORKS",
      "menue": "Schweinsplätzli Cafe de Paris Sauce",
-     "beschreibung": "Teigwaren | Karotten",
+     "beschreibung": "Penne | Karotten",
      "klasse": [
       "Fleisch"
      ],
@@ -271,7 +271,7 @@
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
      "menue": "Poulet Oberschenkel Wiener Art",
-     "beschreibung": "Gemüse | Pommes Frites | Ketchup",
+     "beschreibung": "Broccoli | Pommes Frites | Ketchup",
      "klasse": [
       "Fleisch"
      ],
@@ -316,7 +316,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Tofu Terjaki",
+     "menue": "Kichererbsen Teriyaki",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"

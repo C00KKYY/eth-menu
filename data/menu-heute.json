@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-08",
- "erzeugt": "2026-12-08",
+ "datum": "2026-12-09",
+ "erzeugt": "2026-12-09",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,8 +11,8 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Roasted Beef & Vegetable Moussaka",
-     "beschreibung": "Rindfleisch | Auberginen | Zucchetti | Kartoffeln | Tomaten | \nBechamel | Tzatziki Gurkensalat",
+     "menue": "Chicken Massaman Curry",
+     "beschreibung": "Poulet | Curry -Kokos-Sauce | Lemongras | Jasminreis | Edamame | Kefen",
      "klasse": [
       "Fleisch"
      ],
@@ -34,33 +34,33 @@
     {
      "zeit": "Mittagessen",
      "linie": "grill",
-     "menue": "Doppeldecker",
-     "beschreibung": "Raclette | Rindsgehacktes | Hörnli | Silberzwiebeln | Maiskolben | Cornichons\n\nTopping Speck + CHF 1.00",
+     "menue": "Black Angus Cheesy Burger",
+     "beschreibung": "Black Angus Beef | Cheddar | Tomaten | Gurken | Zwiebeln | Eisberg | Senf | Steak House Pommes",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 10.5
-      },
-      {
-       "gruppe": "Interne",
        "preis": 13.5
       },
       {
-       "gruppe": "Extern",
+       "gruppe": "Interne",
        "preis": 16.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 19.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Oriental Naan",
-     "beschreibung": "Naan Brot | Gurken Raita | Pflanzenhack | Kartoffeln | Rotkabis gepickelt",
+     "menue": "Huevos Rancheros",
+     "beschreibung": "Tortilla | Bohnensalsa | Tomaten | Avocado | Feta | Spiegelei",
      "klasse": [
-      "Vegan"
+      "Vegetarisch"
      ],
      "preise": [
       {
@@ -124,10 +124,10 @@
     {
      "zeit": "Mittagessen",
      "linie": "pizza mamma mia",
-     "menue": "Lahmacun",
-     "beschreibung": "Rindfleisch | Paprika | Tomaten | Peterli | Cacik | Rote Zwiebeln | Salat oder Lemonade",
+     "menue": "Pizza bufala",
+     "beschreibung": "Tomatensauce | Büffel Mozzarella | Basilikum | Salat oder Lemonade",
      "klasse": [
-      "Fleisch"
+      "Vegetarisch"
      ],
      "preise": [
       {
@@ -146,34 +146,34 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "pasta classica vegi",
-     "menue": "Pasta con ratatouille",
-     "beschreibung": "Tomatenrahmsauce | Ratatouille | Reibkäse | Salat oder Lemonade",
+     "linie": "pasta classica",
+     "menue": "Älpler Maggronen",
+     "beschreibung": "Speck | Röstzwiebeln | Greyezer | Kartoffelwürfeln | Apfelmus | Salat oder Lemonade",
      "klasse": [
-      "Vegetarisch"
+      "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 7.0
+       "preis": 8.5
       },
       {
        "gruppe": "Interne",
-       "preis": 11.5
+       "preis": 12.5
       },
       {
        "gruppe": "Extern",
-       "preis": 14.5
+       "preis": 15.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Tortellini alla carne",
-     "beschreibung": "Rindfleischfüllung | Kräuterrahmsauce | Reibkäse | Salat oder Lemonade",
+     "menue": "Tagliatelle agli spinachi e salmone",
+     "beschreibung": "Vodkasauce | Lachs | Spinat | Reibkäse | Salat oder Lemonade",
      "klasse": [
-      "Fleisch"
+      "Fisch"
      ],
      "preise": [
       {
@@ -201,8 +201,8 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Rindshackbraten",
-     "beschreibung": "Rotweinsauce | Kartoffelstock | Broccoli",
+     "menue": "Schweinsplätzli Cafe de Paris Sauce",
+     "beschreibung": "Penne | Karotten",
      "klasse": [
       "Fleisch"
      ],
@@ -224,8 +224,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Spaghetti - Basilikum-Parmesan Sauce",
-     "beschreibung": "Reibkäse | Salat oder Homemade-Getränk",
+     "menue": "Winterteller",
+     "beschreibung": "Spätzli | Rosenkohl | Maroni | Rotkohl | Wacholderbeere Sauce",
      "klasse": [
       "Vegetarisch"
      ],
@@ -247,8 +247,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Erbsen-Protein Red Dhofar",
-     "beschreibung": "Orangen-Couscous | Minze-Zucchetti",
+     "menue": "Küsten Burger",
+     "beschreibung": "Red Bun | Eisberg | Tomaten | Gurken | Limetten-Mayo | Pommes Artisanales",
      "klasse": [
       "Vegan"
      ],
@@ -270,30 +270,30 @@
     {
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
-     "menue": "Cheeseburger",
-     "beschreibung": "Sesam-Bun | Rindfleisch | Käse | Eisberg | Essiggurken | Cocktail Sauce | Pommes Frites",
+     "menue": "Poulet Oberschenkel Wiener Art",
+     "beschreibung": "Broccoli | Pommes Frites | Ketchup",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 11.5
+       "preis": 12.5
       },
       {
        "gruppe": "Interne",
-       "preis": 14.5
+       "preis": 15.5
       },
       {
        "gruppe": "Extern",
-       "preis": 17.5
+       "preis": 18.5
       }
      ]
     },
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Truten Curry",
+     "menue": "Ente Orangen-Erdnuss Sauce",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Fleisch"
@@ -316,8 +316,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Bibimbap & Tofu",
-     "beschreibung": "Spiegelei | Karotten | Rettich | Baby-Spinat | Jasminreis",
+     "menue": "Kichererbsen Teriyaki",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"
      ],

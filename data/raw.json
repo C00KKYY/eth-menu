@@ -23229,7 +23229,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80099"
            }
           }
          ]
@@ -23527,7 +23528,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80110"
            }
           }
          ]
@@ -23825,7 +23827,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80111"
            }
           }
          ]
@@ -24135,7 +24138,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80112"
            }
           }
          ]
@@ -24427,7 +24431,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80113"
            }
           }
          ]
@@ -26907,7 +26912,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80101"
            }
           },
           {
@@ -27003,7 +27009,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80102"
            }
           },
           {
@@ -27045,7 +27052,8 @@
               "desc-short": "Salat",
               "desc": "Salat"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80100"
            }
           }
          ]
@@ -27267,7 +27275,8 @@
               "desc-short": "Salat",
               "desc": "Salat"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80103"
            }
           }
          ]
@@ -29898,7 +29907,7 @@
            "meal": {
             "line-id": 82160,
             "name": "Black Angus Cheesy Burger",
-            "description": "Black Angus Beef | Cheddar | Tomaten | Gruken | Zwiebeln | Eisberg | Kethup | Senf | Steak House Pommes",
+            "description": "Black Angus Beef | Cheddar | Tomaten | Gurken | Zwiebeln | Eisberg | Senf | Steak House Pommes",
             "energy": "761",
             "protein": "9.4",
             "fat": "9.2",
@@ -29995,7 +30004,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79885",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80104",
             "energy-outdated": "182"
            },
            "line-counter-monitor-array": [
@@ -30535,7 +30544,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79891",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80109",
             "energy-outdated": "139"
            },
            "line-counter-monitor-array": [
@@ -33018,6 +33027,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80086",
             "energy-outdated": "169"
            }
           },
@@ -33117,6 +33127,7 @@
              "desc-short": "C-",
              "desc": "ECO Score C-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80087",
             "energy-outdated": "134"
            }
           },
@@ -33222,6 +33233,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80088",
             "energy-outdated": "213"
            }
           },
@@ -33299,6 +33311,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80089",
             "energy-outdated": "154"
            }
           },
@@ -33374,6 +33387,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80090",
             "energy-outdated": "74"
            }
           }
@@ -35102,6 +35116,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80091",
             "energy-outdated": "125"
            }
           },
@@ -35194,6 +35209,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80092",
             "energy-outdated": "126"
            }
           },
@@ -35264,6 +35280,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80093",
             "energy-outdated": "86"
            }
           },
@@ -35314,6 +35331,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80084",
             "energy-outdated": "76"
            }
           },
@@ -35321,7 +35339,7 @@
            "name": "5uppe",
            "meal": {
             "line-id": 82271,
-            "name": "Tagessuppe",
+            "name": "Gemüsesuppe",
             "description": "Tagessuppe lt. Chef",
             "energy": "65",
             "protein": "0.5",
@@ -35359,16 +35377,16 @@
             ],
             "allergen-array": [
              {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
               "code": 18,
               "position": 18,
               "desc-short": "9",
               "desc": "Sellerie"
-             },
-             {
-              "code": 21,
-              "position": 21,
-              "desc-short": "12",
-              "desc": "Sulfite"
              }
             ],
             "carbon-dioxide-eq": "0.00",
@@ -35378,6 +35396,7 @@
              "desc-short": "A",
              "desc": "ECO Score A"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80094",
             "energy-outdated": "16"
            }
           },
@@ -35385,7 +35404,7 @@
            "name": "Kaffeebar",
            "meal": {
             "line-id": 82272,
-            "name": "Suppe@Octavo",
+            "name": "Bündner Gersten Suppe@Octavo",
             "description": "à la Chef",
             "energy": "0.0",
             "protein": "0.0",
@@ -35413,6 +35432,51 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "Schwein",
+              "desc": "Schwein",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80085",
             "energy-outdated": "0.0"
            }
           }
@@ -51697,22 +51761,16 @@
               "desc": "Erdnüsse"
              },
              {
-              "code": 15,
-              "position": 15,
-              "desc-short": "6",
-              "desc": "Soja"
-             },
-             {
-              "code": 18,
-              "position": 18,
-              "desc-short": "9",
-              "desc": "Sellerie"
-             },
-             {
               "code": 21,
               "position": 21,
               "desc-short": "12",
               "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
              }
             ],
             "meat-type-array": [
@@ -51738,6 +51796,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80095",
             "energy-outdated": "134"
            }
           },
@@ -51802,16 +51861,16 @@
               "desc": "Soja"
              },
              {
-              "code": 18,
-              "position": 18,
-              "desc-short": "9",
-              "desc": "Sellerie"
-             },
-             {
               "code": 21,
               "position": 21,
               "desc-short": "12",
               "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
              }
             ],
             "carbon-dioxide-eq": "0.40",
@@ -51821,6 +51880,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80096",
             "energy-outdated": "132"
            }
           },
@@ -51871,6 +51931,44 @@
               "desc": "Fleisch"
              }
             ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             },
+             {
+              "code": 23,
+              "position": 23,
+              "desc-short": "14",
+              "desc": "Weichtiere"
+             }
+            ],
             "meat-type-array": [
              {
               "code": 12,
@@ -51894,6 +51992,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80097",
             "energy-outdated": "168"
            }
           },
@@ -51964,12 +52063,6 @@
               "desc": "Senf"
              },
              {
-              "code": 20,
-              "position": 20,
-              "desc-short": "11",
-              "desc": "Sesam"
-             },
-             {
               "code": 21,
               "position": 21,
               "desc-short": "12",
@@ -51983,6 +52076,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80098",
             "energy-outdated": "200"
            }
           }
@@ -53400,6 +53494,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80114",
             "energy-outdated": "132"
            }
           },
@@ -53487,6 +53582,7 @@
              "desc-short": "D-",
              "desc": "ECO Score D-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80115",
             "energy-outdated": "85"
            }
           },
@@ -53568,6 +53664,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80116",
             "energy-outdated": "214"
            }
           }
@@ -55811,7 +55908,7 @@
            "meal": {
             "line-id": 82672,
             "name": "Schweinsplätzli Cafe de Paris Sauce",
-            "description": "Teigwaren | Karotten",
+            "description": "Penne | Karotten",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -55899,7 +55996,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80075"
            },
            "line-counter-monitor-array": [
             {
@@ -55984,7 +56082,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80076"
            },
            "line-counter-monitor-array": [
             {
@@ -56069,7 +56168,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80077"
            },
            "line-counter-monitor-array": [
             {
@@ -56082,7 +56182,7 @@
            "meal": {
             "line-id": 82675,
             "name": "Poulet Oberschenkel Wiener Art ",
-            "description": "Gemüse | Pommes Frites | Ketchup",
+            "description": "Broccoli | Pommes Frites | Ketchup",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -56176,7 +56276,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80078"
            },
            "line-counter-monitor-array": [
             {
@@ -56257,10 +56358,10 @@
             ],
             "allergen-array": [
              {
-              "code": 15,
-              "position": 15,
-              "desc-short": "6",
-              "desc": "Soja"
+              "code": 14,
+              "position": 14,
+              "desc-short": "5",
+              "desc": "Erdnüsse"
              },
              {
               "code": 18,
@@ -56302,7 +56403,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80079"
            },
            "line-counter-monitor-array": [
             {
@@ -56314,7 +56416,7 @@
            "name": "WORLD OF ASIA VEGI",
            "meal": {
             "line-id": 82677,
-            "name": "Tofu Terjaki",
+            "name": "Kichererbsen Teriyaki",
             "description": "Jasminreis | Wok-Gemüse",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -56383,6 +56485,12 @@
             ],
             "allergen-array": [
              {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
               "code": 18,
               "position": 18,
               "desc-short": "9",
@@ -56393,6 +56501,12 @@
               "position": 19,
               "desc-short": "10",
               "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
              },
              {
               "code": 21,
@@ -56406,7 +56520,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80080"
            },
            "line-counter-monitor-array": [
             {
@@ -56465,7 +56580,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80081"
            },
            "line-counter-monitor-array": [
             {
@@ -56524,7 +56640,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80082"
            },
            "line-counter-monitor-array": [
             {
@@ -56571,7 +56688,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80083"
            },
            "line-counter-monitor-array": [
             {
@@ -56582,7 +56700,8 @@
             }
            ]
           }
-         ]
+         ],
+         "info": "Marroni-Kaffee Suppe"
         }
        ]
       }
@@ -60079,8 +60198,8 @@
            "name": "STREET",
            "meal": {
             "line-id": 82717,
-            "name": "Pulled Pork Burger",
-            "description": "Pulled Pork oder Gemüseburger | BBQ | Rote Zwiebeln | Rüebli | Weisskabis | Lollo Rot | Golden Bun | Steak H..",
+            "name": "Street Burger",
+            "description": "Hamburger oder Gemüseburger BBQ | Rote Zwiebeln | Rüebli | Weisskabis | Lollo Rot | Golden Bun | Steak H..",
             "energy": "810",
             "protein": "8.9",
             "fat": "7.3",
@@ -60143,6 +60262,20 @@
              }
             ],
             "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             },
              {
               "code": 12,
               "position": 12,
@@ -60637,7 +60770,7 @@
            "meal": {
             "line-id": 82723,
             "name": "Paniertes Gemüseschnitzel",
-            "description": "Zitronenmayo | Kartoffelstock | Rahmspinat",
+            "description": "Zitronenmayo | Kartoffelstock oder Polenta | Rahmspinat",
             "energy": "448",
             "protein": "3.3",
             "fat": "5.4",
@@ -60721,7 +60854,7 @@
            "meal": {
             "line-id": 82724,
             "name": "Jumbo Fisch Stäbchen",
-            "description": "Zitronenmayo | Kartoffelstock | Rahmspinat",
+            "description": "Zitronenmayo | Kartoffelstock oder Polenta | Rahmspinat",
             "energy": "461",
             "protein": "4.3",
             "fat": "5.6",
@@ -61384,7 +61517,7 @@
            "name": "TAGESSUPPE",
            "meal": {
             "line-id": 82750,
-            "name": "Tagessuppe",
+            "name": "Süsskartoffel-Kokos Suppe",
             "description": "Probieren Sie unsere hausgemachte Tagessuppe!",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -61418,6 +61551,14 @@
               "position": 15,
               "desc-short": "Suppe",
               "desc": "Suppe"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
              }
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80021"
@@ -72903,6 +73044,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80117",
             "energy-outdated": "169"
            }
           },
@@ -73008,6 +73150,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80118",
             "energy-outdated": "149"
            }
           },
@@ -73107,6 +73250,7 @@
              "desc-short": "D+",
              "desc": "ECO Score D+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80119",
             "energy-outdated": "222"
            }
           }
@@ -74615,6 +74759,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80120",
             "energy-outdated": "167"
            }
           },
@@ -74698,6 +74843,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80121",
             "energy-outdated": "126"
            }
           },
@@ -74787,6 +74933,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80122",
             "energy-outdated": "233"
            }
           },
@@ -74886,6 +75033,7 @@
              "desc-short": "D-",
              "desc": "ECO Score D-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80123",
             "energy-outdated": "129"
            }
           },
@@ -74928,6 +75076,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80124",
             "energy-outdated": "0.0"
            }
           },
@@ -74970,7 +75119,8 @@
               "desc-short": "Suppe",
               "desc": "Suppe"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80125"
            }
           }
          ]
@@ -75060,6 +75210,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80126",
             "energy-outdated": "130"
            }
           },
@@ -75147,6 +75298,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80127",
             "energy-outdated": "149"
            }
           },
@@ -75252,6 +75404,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80128",
             "energy-outdated": "104"
            }
           },
@@ -75407,6 +75560,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80129",
             "energy-outdated": "144"
            }
           },
@@ -75502,6 +75656,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80130",
             "energy-outdated": "70"
            }
           },
@@ -75585,6 +75740,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80131",
             "energy-outdated": "359"
            }
           },
@@ -75674,6 +75830,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80132",
             "energy-outdated": "108"
            }
           },
@@ -75767,6 +75924,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80133",
             "energy-outdated": "234"
            }
           },
@@ -75809,6 +75967,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80134",
             "energy-outdated": "0.0"
            }
           },
@@ -75851,7 +76010,8 @@
               "desc-short": "Suppe",
               "desc": "Suppe"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80135"
            }
           },
           {
@@ -75885,7 +76045,8 @@
               "customer-group-desc": "Extern",
               "customer-group-desc-short": "Ext."
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80136"
            }
           }
          ]
@@ -76005,6 +76166,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80137",
             "energy-outdated": "155"
            }
           },
@@ -76082,6 +76244,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80138",
             "energy-outdated": "116"
            }
           },
@@ -76175,6 +76338,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80139",
             "energy-outdated": "113"
            }
           },
@@ -76330,6 +76494,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80140",
             "energy-outdated": "108"
            }
           },
@@ -76413,6 +76578,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80141",
             "energy-outdated": "168"
            }
           },
@@ -76490,6 +76656,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80142",
             "energy-outdated": "154"
            }
           },
@@ -76567,6 +76734,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80143",
             "energy-outdated": "170"
            }
           },
@@ -76666,6 +76834,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80144",
             "energy-outdated": "155"
            }
           },
@@ -76708,6 +76877,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80145",
             "energy-outdated": "0.0"
            }
           },
@@ -76750,7 +76920,8 @@
               "desc-short": "Suppe",
               "desc": "Suppe"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80146"
            }
           }
          ]
@@ -76862,6 +77033,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80147",
             "energy-outdated": "142"
            }
           },
@@ -76945,6 +77117,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80148",
             "energy-outdated": "108"
            }
           },
@@ -77044,6 +77217,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80149",
             "energy-outdated": "123"
            }
           },
@@ -77217,6 +77391,7 @@
              "desc-short": "C-",
              "desc": "ECO Score C-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80150",
             "energy-outdated": "150"
            }
           },
@@ -77294,6 +77469,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80151",
             "energy-outdated": "103"
            }
           },
@@ -77365,6 +77541,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80152",
             "energy-outdated": "131"
            }
           },
@@ -77470,6 +77647,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80153",
             "energy-outdated": "117"
            }
           },
@@ -77512,6 +77690,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80154",
             "energy-outdated": "0.0"
            }
           },
@@ -77554,7 +77733,8 @@
               "desc-short": "Suppe",
               "desc": "Suppe"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80155"
            }
           }
          ]
@@ -77618,6 +77798,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80156",
             "energy-outdated": "25"
            }
           },
@@ -77675,6 +77856,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80157",
             "energy-outdated": "25"
            }
           },
@@ -77717,7 +77899,8 @@
               "desc-short": "Salat",
               "desc": "Salat"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80158"
            }
           }
          ]
@@ -77842,6 +78025,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80159",
             "energy-outdated": "182"
            }
           },
@@ -77925,6 +78109,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80160",
             "energy-outdated": "106"
            }
           },
@@ -78026,6 +78211,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80161",
             "energy-outdated": "117"
            }
           },
@@ -78107,6 +78293,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80162",
             "energy-outdated": "153"
            }
           },
@@ -78149,6 +78336,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80163",
             "energy-outdated": "0.0"
            }
           },
@@ -78191,7 +78379,8 @@
               "desc-short": "Suppe",
               "desc": "Suppe"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80164"
            }
           }
          ]
@@ -78737,6 +78926,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80105",
             "energy-outdated": "193"
            }
           },
@@ -78814,6 +79004,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80106",
             "energy-outdated": "120"
            }
           },
@@ -78909,6 +79100,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80107",
             "energy-outdated": "143"
            }
           },
@@ -78992,6 +79184,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80108",
             "energy-outdated": "177"
            }
           }
@@ -81634,6 +81827,4057 @@
             },
             "energy-outdated": "107"
            }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3893,
+   "facility-id": 7,
+   "valid-from": "2026-12-14",
+   "valid-to": "2026-12-20",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "08:30",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag ",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "East",
+           "meal": {
+            "line-id": 83079,
+            "name": "SPAGHETTI PLANT-BASED MEATBALLS",
+            "description": "Spaghetti | Tomatensauce | Knoblauch | Kräuter ",
+            "energy": "460",
+            "protein": "6.1",
+            "fat": "2.2",
+            "saturated-fatty-acids": "0.3",
+            "carbohydrates": "15",
+            "sugar": "2.6",
+            "salt": "0.52",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 10.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             }
+            ],
+            "carbon-dioxide-eq": "0.50",
+            "eco-score": {
+             "code": 4,
+             "position": 4,
+             "desc-short": "B+",
+             "desc": "ECO Score B+"
+            },
+            "energy-outdated": "110"
+           }
+          },
+          {
+           "name": "West",
+           "meal": {
+            "line-id": 83080,
+            "name": "MURGH XACUTI",
+            "description": "Trutenragout nach Goa Art |\nTamarindenpaste - Kokosnussmilch |\nZitronenreis |\nZuccchetti | Curry \n\n",
+            "energy": "443",
+            "protein": "6.2",
+            "fat": "5.0",
+            "saturated-fatty-acids": "2.5",
+            "carbohydrates": "9.1",
+            "sugar": "1.7",
+            "salt": "1.42",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 9.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 13.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Truthahn",
+              "desc": "Truthahn",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "0.90",
+            "eco-score": {
+             "code": 5,
+             "position": 5,
+             "desc-short": "B",
+             "desc": "ECO Score B"
+            },
+            "energy-outdated": "106"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "08:30",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag ",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "East",
+           "meal": {
+            "line-id": 83081,
+            "name": "FALAFEL BURGER",
+            "description": "Sesam Bun | Falafel Patty | Tomaten | Eisbergsalat | Smoky BBQ Sauce | Pommes",
+            "energy": "917",
+            "protein": "5.8",
+            "fat": "10",
+            "saturated-fatty-acids": "1.1",
+            "carbohydrates": "23",
+            "sugar": "1.5",
+            "salt": "1.16",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 10.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 14.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             }
+            ],
+            "carbon-dioxide-eq": "0.50",
+            "eco-score": {
+             "code": 4,
+             "position": 4,
+             "desc-short": "B+",
+             "desc": "ECO Score B+"
+            },
+            "energy-outdated": "219"
+           }
+          },
+          {
+           "name": "West",
+           "meal": {
+            "line-id": 83082,
+            "name": "FOODLAB BURGER",
+            "description": "Ciabatta | Coleslaw | Poulet Schnitzel | Eisbergsalat | \nKäse | Tomaten | Cocktail Sauce | Pommes\n\n ",
+            "energy": "791",
+            "protein": "5.5",
+            "fat": "7.7",
+            "saturated-fatty-acids": "0.8",
+            "carbohydrates": "23",
+            "sugar": "3.0",
+            "salt": "1.30",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 11.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 13.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 15.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Huhn",
+              "desc": "Huhn",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "1.70",
+            "eco-score": {
+             "code": 8,
+             "position": 8,
+             "desc-short": "C",
+             "desc": "ECO Score C"
+            },
+            "energy-outdated": "189"
+           }
+          },
+          {
+           "name": "Pasta",
+           "meal": {
+            "line-id": 83083,
+            "name": "PASTA PLAUSCH",
+            "description": "Penne | Bolognese |  Tomatensauce |\nBasilikum Pesto | Reibkäse",
+            "energy": "804",
+            "protein": "9.2",
+            "fat": "9.5",
+            "saturated-fatty-acids": "4.2",
+            "carbohydrates": "17",
+            "sugar": "1.4",
+            "salt": "0.82",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 7.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 9.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 11.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "1.80",
+            "eco-score": {
+             "code": 8,
+             "position": 8,
+             "desc-short": "C",
+             "desc": "ECO Score C"
+            },
+            "energy-outdated": "192"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "08:30",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag ",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "East",
+           "meal": {
+            "line-id": 83084,
+            "name": "WESTINDISCHES VINDALOO",
+            "description": "Kartoffeln | Quorn | Ananas | Tomaten | Basmatireis",
+            "energy": "401",
+            "protein": "2.9",
+            "fat": "1.3",
+            "saturated-fatty-acids": "0.2",
+            "carbohydrates": "26",
+            "sugar": "1.3",
+            "salt": "0.76",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 10.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "carbon-dioxide-eq": "0.40",
+            "eco-score": {
+             "code": 3,
+             "position": 3,
+             "desc-short": "A-",
+             "desc": "ECO Score A-"
+            },
+            "energy-outdated": "96"
+           }
+          },
+          {
+           "name": "West",
+           "meal": {
+            "line-id": 83085,
+            "name": "DORSCH KNUSPERLI",
+            "description": "Brokkoli | Jasminreis | Remoulade | Zitrone ",
+            "energy": "675",
+            "protein": "5.2",
+            "fat": "7.5",
+            "saturated-fatty-acids": "0.8",
+            "carbohydrates": "18",
+            "sugar": "0.4",
+            "salt": "0.94",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 9.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 13.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Wildfang",
+              "desc": "Wildfang",
+              "origin-array": [
+               {
+                "code": 20,
+                "position": 20,
+                "desc-short": "Atl. NO",
+                "desc": "Atlantik, Nordost"
+               },
+               {
+                "code": 30,
+                "position": 30,
+                "desc-short": "Pazifik NW",
+                "desc": "Pazifik, Nordwesten"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "2.00",
+            "eco-score": {
+             "code": 9,
+             "position": 9,
+             "desc-short": "C-",
+             "desc": "ECO Score C-"
+            },
+            "energy-outdated": "161"
+           }
+          },
+          {
+           "name": "Pasta",
+           "meal": {
+            "line-id": 83086,
+            "name": "PASTA PLAUSCH",
+            "description": "Penne | Bolognese |  Tomatensauce |\nBasilikum Pesto | Reibkäse",
+            "energy": "804",
+            "protein": "9.2",
+            "fat": "9.5",
+            "saturated-fatty-acids": "4.2",
+            "carbohydrates": "17",
+            "sugar": "1.4",
+            "salt": "0.82",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 7.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 9.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 11.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "1.80",
+            "eco-score": {
+             "code": 8,
+             "position": 8,
+             "desc-short": "C",
+             "desc": "ECO Score C"
+            },
+            "energy-outdated": "192"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "08:30",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag ",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "East",
+           "meal": {
+            "line-id": 83087,
+            "name": "KARHI PANEER",
+            "description": "Paneer | Kartoffeln | Tomaten | gelbe Linsen | Basmatireis | Papadam",
+            "energy": "599",
+            "protein": "5.3",
+            "fat": "5.7",
+            "saturated-fatty-acids": "3.1",
+            "carbohydrates": "17",
+            "sugar": "1.0",
+            "salt": "0.65",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 10.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "carbon-dioxide-eq": "1.00",
+            "eco-score": {
+             "code": 5,
+             "position": 5,
+             "desc-short": "B",
+             "desc": "ECO Score B"
+            },
+            "energy-outdated": "143"
+           }
+          },
+          {
+           "name": "West",
+           "meal": {
+            "line-id": 83088,
+            "name": "KÖTTBULAR",
+            "description": "Rahmsauce | Kartoffelpüree | Preiselbeeren | Kürbis-Rosenkohlgemüse",
+            "energy": "533",
+            "protein": "4.6",
+            "fat": "6.6",
+            "saturated-fatty-acids": "3.3",
+            "carbohydrates": "12",
+            "sugar": "4.1",
+            "salt": "0.67",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 9.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 13.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "3.20",
+            "eco-score": {
+             "code": 11,
+             "position": 11,
+             "desc-short": "D",
+             "desc": "ECO Score D"
+            },
+            "energy-outdated": "127"
+           }
+          },
+          {
+           "name": "Pasta",
+           "meal": {
+            "line-id": 83089,
+            "name": "PASTA PLAUSCH",
+            "description": "Penne | Bolognese |  Tomatensauce |\nBasilikum Pesto | Reibkäse",
+            "energy": "804",
+            "protein": "9.2",
+            "fat": "9.5",
+            "saturated-fatty-acids": "4.2",
+            "carbohydrates": "17",
+            "sugar": "1.4",
+            "salt": "0.82",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 7.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 9.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 11.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "1.80",
+            "eco-score": {
+             "code": 8,
+             "position": 8,
+             "desc-short": "C",
+             "desc": "ECO Score C"
+            },
+            "energy-outdated": "192"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "08:30",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag ",
+         "time-from": "11:30",
+         "time-to": "13:30"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3894,
+   "facility-id": 20,
+   "valid-from": "2026-12-14",
+   "valid-to": "2026-12-20",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "11:00",
+       "time-to": "14:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag",
+         "time-from": "11:00",
+         "time-to": "14:00",
+         "line-array": [
+          {
+           "name": "MEATWORKS",
+           "meal": {
+            "line-id": 83090,
+            "name": "Cevapcici ",
+            "description": "Ajvar | Pommes Frites | Salat oder Homemade-Getränk",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 15.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             },
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "Lamm",
+              "desc": "Lamm",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 2
+            }
+           ]
+          },
+          {
+           "name": "VEGI",
+           "meal": {
+            "line-id": 83091,
+            "name": "Linguine & Pilz-Stroganoff",
+            "description": "Reibkäse | Salat oder Homemade-Getränk",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 7.0,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 14.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "Pasta",
+              "desc": "Pasta"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            }
+           ]
+          },
+          {
+           "name": "VEGAN",
+           "meal": {
+            "line-id": 83092,
+            "name": "Planted-Hacksteak",
+            "description": "Zwiebelsauce | Broccoli | Polenta",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 16.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 5
+            }
+           ]
+          },
+          {
+           "name": "SOUL FOOD",
+           "meal": {
+            "line-id": 83093,
+            "name": "Saltimbocca & Safranrisotto",
+            "description": "Braten-Jus | Wurzelgemüse",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 11.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 14.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 17.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "Schwein",
+              "desc": "Schwein",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA",
+           "meal": {
+            "line-id": 83094,
+            "name": "Crevetten & Sweet-Chilisauce",
+            "description": "Jasminreis | Wok-Gemüse",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 10.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 14.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "addon-array": [
+             {
+              "name": "Spring Rolls | Naan",
+              "price-unit-code": 10,
+              "price-unit-desc": "Portion",
+              "price-unit-desc-short": "Portion",
+              "price-array": [
+               {
+                "price": 2.5,
+                "customer-group-code": 10,
+                "customer-group-position": 10,
+                "customer-group-desc": "Studierende",
+                "customer-group-desc-short": "Stud."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 11,
+                "customer-group-position": 11,
+                "customer-group-desc": "Interne",
+                "customer-group-desc-short": "Int."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 13,
+                "customer-group-position": 13,
+                "customer-group-desc": "Extern",
+                "customer-group-desc-short": "Ext."
+               }
+              ]
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "2",
+              "desc": "Krebstiere"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "Binnenfisch.",
+              "desc": "Binnenfischerei",
+              "origin-array": [
+               {
+                "code": 206,
+                "position": 206,
+                "desc-short": "IND",
+                "desc": "Indien"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA VEGI",
+           "meal": {
+            "line-id": 83095,
+            "name": "Chana Masala ",
+            "description": "Jasminreis | Wok-Gemüse",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 10.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 12.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "addon-array": [
+             {
+              "name": "Spring Rolls | Naan",
+              "price-unit-code": 10,
+              "price-unit-desc": "Portion",
+              "price-unit-desc-short": "Portion",
+              "price-array": [
+               {
+                "price": 2.5,
+                "customer-group-code": 10,
+                "customer-group-position": 10,
+                "customer-group-desc": "Studierende",
+                "customer-group-desc-short": "Stud."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 11,
+                "customer-group-position": 11,
+                "customer-group-desc": "Interne",
+                "customer-group-desc-short": "Int."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 13,
+                "customer-group-position": 13,
+                "customer-group-desc": "Extern",
+                "customer-group-desc-short": "Ext."
+               }
+              ]
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "FRESH ISLAND",
+           "meal": {
+            "line-id": 83096,
+            "name": "Salat Buffet",
+            "description": "Frisches Salatangebot mit saisonalen und regionalen Spezialitäten",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 6
+            }
+           ]
+          },
+          {
+           "name": "POWER KITCHEN",
+           "meal": {
+            "line-id": 83097,
+            "name": "Protein Buffet",
+            "description": "Kreiere Dir Deinen eigenen Protein-Teller Frisch, ausgewogen und sättigend",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            }
+           ]
+          },
+          {
+           "name": "GLOBETROTTER",
+           "meal": {
+            "line-id": 83098,
+            "name": "Warmes Buffet",
+            "description": "Alle nationalen und internationalen Klassiker mit saisonalem Gemüse",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "11:00",
+       "time-to": "14:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag",
+         "time-from": "11:00",
+         "time-to": "14:00",
+         "line-array": [
+          {
+           "name": "MEATWORKS",
+           "meal": {
+            "line-id": 83099,
+            "name": "Pouletschenkel-Ragout Hubertus Art",
+            "description": "Spätzli | Rotkraut",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 15.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Huhn",
+              "desc": "Huhn",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 2
+            }
+           ]
+          },
+          {
+           "name": "VEGI",
+           "meal": {
+            "line-id": 83100,
+            "name": "Shashuka",
+            "description": "Kartoffeln | Spiegelei",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 7.0,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 14.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            }
+           ]
+          },
+          {
+           "name": "VEGAN",
+           "meal": {
+            "line-id": 83101,
+            "name": "Veganes Geschnetzeltes-Züri Art",
+            "description": "Teigwaren | Salat oder Homemade-Getränk",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 16.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 5
+            }
+           ]
+          },
+          {
+           "name": "SOUL FOOD",
+           "meal": {
+            "line-id": 83102,
+            "name": "Hirschkalb-Burger",
+            "description": "Bun | Raclette-Käse | Preiselbeer-Mayo | Apfel-Rotkraut | Zwiebel | Country Cuts",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 11.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 14.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 17.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Wild",
+              "desc": "Wild",
+              "origin-array": [
+               {
+                "code": 900,
+                "position": 900,
+                "desc-short": "EU",
+                "desc": "Europäische Union"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA",
+           "meal": {
+            "line-id": 83103,
+            "name": "Lammcurry Vindaloo",
+            "description": "Jasminreis | Asia Gemüse",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 10.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 14.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "addon-array": [
+             {
+              "name": "Spring Rolls | Naan",
+              "price-unit-code": 10,
+              "price-unit-desc": "Portion",
+              "price-unit-desc-short": "Portion",
+              "price-array": [
+               {
+                "price": 2.5,
+                "customer-group-code": 10,
+                "customer-group-position": 10,
+                "customer-group-desc": "Studierende",
+                "customer-group-desc-short": "Stud."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 11,
+                "customer-group-position": 11,
+                "customer-group-desc": "Interne",
+                "customer-group-desc-short": "Int."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 13,
+                "customer-group-position": 13,
+                "customer-group-desc": "Extern",
+                "customer-group-desc-short": "Ext."
+               }
+              ]
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "Lamm",
+              "desc": "Lamm",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA VEGI",
+           "meal": {
+            "line-id": 83104,
+            "name": "Fried Rice & Samosa",
+            "description": "Asia Gemüse",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 10.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 12.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "addon-array": [
+             {
+              "name": "Spring Rolls | Naan",
+              "price-unit-code": 10,
+              "price-unit-desc": "Portion",
+              "price-unit-desc-short": "Portion",
+              "price-array": [
+               {
+                "price": 2.5,
+                "customer-group-code": 10,
+                "customer-group-position": 10,
+                "customer-group-desc": "Studierende",
+                "customer-group-desc-short": "Stud."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 11,
+                "customer-group-position": 11,
+                "customer-group-desc": "Interne",
+                "customer-group-desc-short": "Int."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 13,
+                "customer-group-position": 13,
+                "customer-group-desc": "Extern",
+                "customer-group-desc-short": "Ext."
+               }
+              ]
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "FRESH ISLAND",
+           "meal": {
+            "line-id": 83105,
+            "name": "Salat Buffet",
+            "description": "Frisches Salatangebot mit saisonalen und regionalen Spezialitäten",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 6
+            }
+           ]
+          },
+          {
+           "name": "POWER KITCHEN",
+           "meal": {
+            "line-id": 83106,
+            "name": "Protein Buffet",
+            "description": "Kreiere Dir Deinen eigenen Protein-Teller Frisch, ausgewogen und sättigend",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            }
+           ]
+          },
+          {
+           "name": "GLOBETROTTER",
+           "meal": {
+            "line-id": 83107,
+            "name": "Warmes Buffet",
+            "description": "Alle nationalen und internationalen Klassiker mit saisonalem Gemüse",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "11:00",
+       "time-to": "14:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag",
+         "time-from": "11:00",
+         "time-to": "14:00",
+         "line-array": [
+          {
+           "name": "MEATWORKS",
+           "meal": {
+            "line-id": 83108,
+            "name": "Hörnli & Gehacktes ",
+            "description": "Rindshackfleisch | Apfelmus oder Salat",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 15.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 2
+            }
+           ]
+          },
+          {
+           "name": "VEGI",
+           "meal": {
+            "line-id": 83109,
+            "name": "Spätzli & Pilzrahmsauce ",
+            "description": "Salat oder Homemade-Getränke",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 7.0,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 14.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            }
+           ]
+          },
+          {
+           "name": "VEGAN",
+           "meal": {
+            "line-id": 83110,
+            "name": "Erbsenprotein Burger",
+            "description": "Sesam-Bun | Eisberg | Rotkabis | Tomaten | Apfel-BBQ Sauce | Pommes Frites",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 16.9,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 5
+            }
+           ]
+          },
+          {
+           "name": "SOUL FOOD",
+           "meal": {
+            "line-id": 83111,
+            "name": "Poulet-Cordon Bleu-Greyerzer Art",
+            "description": "Karotten | Pommes Frites | Ketchup | Zitrone",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 12.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 15.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 18.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Huhn",
+              "desc": "Huhn",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA",
+           "meal": {
+            "line-id": 83112,
+            "name": "Beef-Gyudon ",
+            "description": "Jasminreis | Wok-Gemüse ",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 10.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 12.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 14.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "addon-array": [
+             {
+              "name": "Spring Rolls | Naan",
+              "price-unit-code": 10,
+              "price-unit-desc": "Portion",
+              "price-unit-desc-short": "Portion",
+              "price-array": [
+               {
+                "price": 2.5,
+                "customer-group-code": 10,
+                "customer-group-position": 10,
+                "customer-group-desc": "Studierende",
+                "customer-group-desc-short": "Stud."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 11,
+                "customer-group-position": 11,
+                "customer-group-desc": "Interne",
+                "customer-group-desc-short": "Int."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 13,
+                "customer-group-position": 13,
+                "customer-group-desc": "Extern",
+                "customer-group-desc-short": "Ext."
+               }
+              ]
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA VEGI",
+           "meal": {
+            "line-id": 83113,
+            "name": "Palak Paneer",
+            "description": "Jasminreis | Wok-Gemüse",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 8.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 10.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 12.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "addon-array": [
+             {
+              "name": "Spring Rolls | Naan",
+              "price-unit-code": 10,
+              "price-unit-desc": "Portion",
+              "price-unit-desc-short": "Portion",
+              "price-array": [
+               {
+                "price": 2.5,
+                "customer-group-code": 10,
+                "customer-group-position": 10,
+                "customer-group-desc": "Studierende",
+                "customer-group-desc-short": "Stud."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 11,
+                "customer-group-position": 11,
+                "customer-group-desc": "Interne",
+                "customer-group-desc-short": "Int."
+               },
+               {
+                "price": 2.5,
+                "customer-group-code": 13,
+                "customer-group-position": 13,
+                "customer-group-desc": "Extern",
+                "customer-group-desc-short": "Ext."
+               }
+              ]
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "FRESH ISLAND",
+           "meal": {
+            "line-id": 83114,
+            "name": "Salat Buffet",
+            "description": "Frisches Salatangebot mit saisonalen und regionalen Spezialitäten",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 6
+            }
+           ]
+          },
+          {
+           "name": "POWER KITCHEN",
+           "meal": {
+            "line-id": 83115,
+            "name": "Protein Buffet",
+            "description": "Kreiere Dir Deinen eigenen Protein-Teller Frisch, ausgewogen und sättigend",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            }
+           ]
+          },
+          {
+           "name": "GLOBETROTTER",
+           "meal": {
+            "line-id": 83116,
+            "name": "Warmes Buffet",
+            "description": "Alle nationalen und internationalen Klassiker mit saisonalem Gemüse",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "11:00",
+       "time-to": "14:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag",
+         "time-from": "11:00",
+         "time-to": "14:00",
+         "line-array": [
+          {
+           "name": "MEATWORKS",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 2
+            }
+           ]
+          },
+          {
+           "name": "VEGI",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            }
+           ]
+          },
+          {
+           "name": "VEGAN",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 5
+            }
+           ]
+          },
+          {
+           "name": "SOUL FOOD",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA VEGI",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "FRESH ISLAND",
+           "meal": {
+            "line-id": 83123,
+            "name": "Salat Buffet",
+            "description": "Frisches Salatangebot mit saisonalen und regionalen Spezialitäten",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 6
+            }
+           ]
+          },
+          {
+           "name": "POWER KITCHEN",
+           "meal": {
+            "line-id": 83124,
+            "name": "Protein Buffet",
+            "description": "Kreiere Dir Deinen eigenen Protein-Teller Frisch, ausgewogen und sättigend",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            }
+           ]
+          },
+          {
+           "name": "GLOBETROTTER",
+           "meal": {
+            "line-id": 83125,
+            "name": "Warmes Buffet",
+            "description": "Alle nationalen und internationalen Klassiker mit saisonalem Gemüse",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "11:00",
+       "time-to": "14:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag",
+         "time-from": "11:00",
+         "time-to": "14:00",
+         "line-array": [
+          {
+           "name": "MEATWORKS",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 2
+            }
+           ]
+          },
+          {
+           "name": "VEGI",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 4
+            }
+           ]
+          },
+          {
+           "name": "VEGAN",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 5
+            }
+           ]
+          },
+          {
+           "name": "SOUL FOOD",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 1
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "WORLD OF ASIA VEGI",
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 3
+            }
+           ]
+          },
+          {
+           "name": "FRESH ISLAND",
+           "meal": {
+            "line-id": 83132,
+            "name": "Salat Buffet",
+            "description": "Frisches Salatangebot mit saisonalen und regionalen Spezialitäten",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 6
+            }
+           ]
+          },
+          {
+           "name": "POWER KITCHEN",
+           "meal": {
+            "line-id": 83133,
+            "name": "Protein Buffet",
+            "description": "Kreiere Dir Deinen eigenen Protein-Teller Frisch, ausgewogen und sättigend",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            }
+           ]
+          },
+          {
+           "name": "GLOBETROTTER",
+           "meal": {
+            "line-id": 83134,
+            "name": "Warmes Buffet",
+            "description": "Alle nationalen und internationalen Klassiker mit saisonalem Gemüse",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
           }
          ]
         }
