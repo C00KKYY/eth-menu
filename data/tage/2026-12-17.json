@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-17",
- "erzeugt": "2026-12-09",
+ "erzeugt": "2026-12-10",
  "mensen": [
   {
    "facility_id": 19,
@@ -198,6 +198,144 @@
    "status": "offen",
    "offen": true,
    "menues": [
+    {
+     "zeit": "Mittag",
+     "linie": "MEATWORKS",
+     "menue": "Poulet-Piccata",
+     "beschreibung": "Tomatensauce | Risotto | Salat oder Homemade-Getränk",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 12.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 15.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "VEGI",
+     "menue": "Ravioli alla Verdura",
+     "beschreibung": "Kürbiskernen | Federkohl | Pesto | Reibkäse | Salat oder Homemade-Getränk",
+     "klasse": [
+      "Vegetarisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 7.0
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "VEGAN",
+     "menue": "Open Shawarma & Planted Kebap",
+     "beschreibung": "Eisberg | Karotten | Rotkabis | Pommes Frites | Joghurt-Sauce",
+     "klasse": [
+      "Vegan"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.9
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 12.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 16.9
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "SOUL FOOD",
+     "menue": "Rindskopf-Bäggli",
+     "beschreibung": "Orangen-Lebkuchen Sauce | Kartoffel-Gratin | Broccoli",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 14.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 17.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "WORLD OF ASIA",
+     "menue": "Yellow-Pork Curry",
+     "beschreibung": "Jasminreis | Asia Gemüse",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 10.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 12.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "WORLD OF ASIA VEGI",
+     "menue": "Fried Noodles & Gyoza",
+     "beschreibung": "Asia-Gemüse",
+     "klasse": [
+      "Vegetarisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 10.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 12.5
+      }
+     ]
+    },
     {
      "zeit": "Mittag",
      "linie": "FRESH ISLAND",

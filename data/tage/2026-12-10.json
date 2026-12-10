@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-10",
- "erzeugt": "2026-12-09",
+ "erzeugt": "2026-12-10",
  "mensen": [
   {
    "facility_id": 19,
@@ -12,7 +12,7 @@
      "zeit": "Mittagessen",
      "linie": "fire",
      "menue": "Alpenkräuter Bratwurst",
-     "beschreibung": "Zwiebelsauce | Rösti | Mischgemüse",
+     "beschreibung": "Zwiebelsauce | Steakhouse Fries | Mischgemüse",
      "klasse": [
       "Fleisch"
      ],
@@ -102,7 +102,7 @@
      "zeit": "Mittagessen",
      "linie": "pizza classica",
      "menue": "Pizza Margherita",
-     "beschreibung": "Salat oder Lemonade",
+     "beschreibung": "Salat oder Lemonade\nTopping: Büffel Mozzarella und Rucola CHF 3.00",
      "klasse": [
       "Vegetarisch"
      ],
@@ -118,29 +118,6 @@
       {
        "gruppe": "Extern",
        "preis": 14.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
-     "linie": "pizza mamma mia",
-     "menue": "Pizza bufala",
-     "beschreibung": "Tomatensauce | Büffel Mozzarella | Basilikum | Salat oder Lemonade",
-     "klasse": [
-      "Vegetarisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 10.5
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 13.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 16.5
       }
      ]
     },
@@ -200,7 +177,7 @@
      "zeit": "Mittag",
      "linie": "MEATWORKS",
      "menue": "Poulet-Unterschenkel",
-     "beschreibung": "Pommes Frites | Ketchup | Salat oder Homemade-Getränk",
+     "beschreibung": "Bratkartoffeln | Ketchup | Salat oder Homemade-Getränk",
      "klasse": [
       "Fleisch"
      ],
@@ -222,8 +199,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Linguine mit Kürbissauce",
-     "beschreibung": "Reibkäse | Salat oder Homemade-Getränk",
+     "menue": "Älplermakkronen",
+     "beschreibung": "Röstzwiebeln | Apfelmus oder Salat",
      "klasse": [
       "Vegetarisch"
      ],
@@ -246,7 +223,7 @@
      "zeit": "Mittag",
      "linie": "VEGAN",
      "menue": "Chili sin Carne",
-     "beschreibung": "Süsskartoffeln | Nachos | Jalapeños | Sourcream",
+     "beschreibung": "Süsskartoffel | Nachos | Jalapeños | Sourcream | Salat oder Homemade-Getränk",
      "klasse": [
       "Vegan"
      ],
@@ -314,7 +291,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Fried Noodles & Spring Rolls",
+     "menue": "Fried Noodles & Spring Roll",
      "beschreibung": "Asia-Gemüse",
      "klasse": [
       "Vegetarisch"
