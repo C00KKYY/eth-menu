@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-11",
- "erzeugt": "2026-12-10",
+ "erzeugt": "2026-12-11",
  "mensen": [
   {
    "facility_id": 19,
@@ -28,29 +28,6 @@
       {
        "gruppe": "Extern",
        "preis": 15.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
-     "linie": "grill",
-     "menue": "Paniertes Truthahnschnitzel",
-     "beschreibung": "Aioli Dip | Homemade Country Cuts | Kräuter Tomate  | Zitronenschnitz",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 9.9
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 12.9
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 15.9
       }
      ]
     },
@@ -200,7 +177,7 @@
      "zeit": "Mittag",
      "linie": "VEGI",
      "menue": "Käse-Omelette",
-     "beschreibung": "Quark | Karotten | Brätler-Kartoffeln",
+     "beschreibung": "Quark |  Bratkartoffeln | Salat oder Homemade Getränk",
      "klasse": [
       "Vegetarisch"
      ],
@@ -222,8 +199,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Vegan Crispy",
-     "beschreibung": "Salzkartoffeln | Spinat | Zitronen-Dip",
+     "menue": "Vegan Knusperli",
+     "beschreibung": "Pommes Frites | Spinat | Zitronen-Dip",
      "klasse": [
       "Vegan"
      ],
@@ -245,8 +222,8 @@
     {
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
-     "menue": "Beef-Buritto",
-     "beschreibung": "Rindfleisch | Mais | Bohnen | Käse | Guacamole | Kräuterreis",
+     "menue": "Beef-Burrito",
+     "beschreibung": "Rindfleisch | Mais | Bohnen | Käse | Paprika-Dip | Kräuterreis",
      "klasse": [
       "Fleisch"
      ],
@@ -291,7 +268,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Aloo-Goobi",
+     "menue": "Aloo-Gobi",
      "beschreibung": "Jasmin Reis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"

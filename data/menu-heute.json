@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-10",
- "erzeugt": "2026-12-10",
+ "datum": "2026-12-11",
+ "erzeugt": "2026-12-11",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,10 +11,10 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Alpenkräuter Bratwurst",
-     "beschreibung": "Zwiebelsauce | Steakhouse Fries | Mischgemüse",
+     "menue": "Dorsch Loins à la Mer",
+     "beschreibung": "Safransauce | Tomaten Tagliatelle | Blattspinat",
      "klasse": [
-      "Fleisch"
+      "Fisch"
      ],
      "preise": [
       {
@@ -33,34 +33,11 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "grill",
-     "menue": "Chicken & Orzo",
-     "beschreibung": "Grillierte Pouletbrust | Teigwarenreis | Tomaten | Peperoni | Mais | Tirokafteri Dip | Feta | Petersilie",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 12.5
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 15.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 18.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Melanzane alla Ricotta",
-     "beschreibung": "Tomatensugo | Röstzwiebeln | Kräuterpolenta",
+     "menue": "Tofu Satay",
+     "beschreibung": "Räuchertofu | Sataysauce | Zucchetti | Blumenkohl | Broccoli | Peperoni | Jasminreis | Edamame | Ingwer",
      "klasse": [
-      "Vegetarisch"
+      "Vegan"
      ],
      "preise": [
       {
@@ -102,7 +79,7 @@
      "zeit": "Mittagessen",
      "linie": "pizza classica",
      "menue": "Pizza Margherita",
-     "beschreibung": "Salat oder Lemonade\nTopping: Büffel Mozzarella und Rucola CHF 3.00",
+     "beschreibung": "Salat oder Lemonade",
      "klasse": [
       "Vegetarisch"
      ],
@@ -123,33 +100,33 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "pasta classica vegi",
-     "menue": "Farfalle al pesto",
-     "beschreibung": "Reibkäse | Grillgemüse | Rucola | Salat oder Lemonade",
-     "klasse": [],
+     "linie": "pasta classica",
+     "menue": "Risoni alla greca con speck",
+     "beschreibung": "Peperoni | Zuchetti | Tomaten | Speck | Feta | Salat oder Lemonade",
+     "klasse": [
+      "Fleisch"
+     ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 7.0
+       "preis": 8.5
       },
       {
        "gruppe": "Interne",
-       "preis": 11.5
+       "preis": 12.5
       },
       {
        "gruppe": "Extern",
-       "preis": 14.5
+       "preis": 15.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Fried Mandu",
-     "beschreibung": "Sriracha Mayo | Gebratener Reis | Wok Gemüse | Sesam | Koriander",
-     "klasse": [
-      "Vegan"
-     ],
+     "menue": "Truffle Cheese Pasta",
+     "beschreibung": "Strozzapreti | Chili Cheese Sauce | Trüffelöl | Petersilie | Reibkäse | Salat oder Lemonade",
+     "klasse": [],
      "preise": [
       {
        "gruppe": "Studierende",
@@ -176,8 +153,8 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Poulet-Unterschenkel",
-     "beschreibung": "Bratkartoffeln | Ketchup | Salat oder Homemade-Getränk",
+     "menue": "Schweinsragout Wiener Art",
+     "beschreibung": "Pasta | Broccoli",
      "klasse": [
       "Fleisch"
      ],
@@ -199,8 +176,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Älplermakkronen",
-     "beschreibung": "Röstzwiebeln | Apfelmus oder Salat",
+     "menue": "Käse-Omelette",
+     "beschreibung": "Quark |  Bratkartoffeln | Salat oder Homemade Getränk",
      "klasse": [
       "Vegetarisch"
      ],
@@ -222,8 +199,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Chili sin Carne",
-     "beschreibung": "Süsskartoffel | Nachos | Jalapeños | Sourcream | Salat oder Homemade-Getränk",
+     "menue": "Vegan Knusperli",
+     "beschreibung": "Pommes Frites | Spinat | Zitronen-Dip",
      "klasse": [
       "Vegan"
      ],
@@ -245,8 +222,8 @@
     {
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
-     "menue": "Hot Dog mit Kalbsbratwurst",
-     "beschreibung": "Cole-Slaw | Röstzwiebeln | Essiggurken | Chipotle-Dip | Cheddar-Käse | Wedges Kartoffeln",
+     "menue": "Beef-Burrito",
+     "beschreibung": "Rindfleisch | Mais | Bohnen | Käse | Paprika-Dip | Kräuterreis",
      "klasse": [
       "Fleisch"
      ],
@@ -268,8 +245,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Beef-Madras",
-     "beschreibung": "Jasminreis | Asia-Gemüse",
+     "menue": "Chicken-Three Cup",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Fleisch"
      ],
@@ -291,8 +268,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Fried Noodles & Spring Roll",
-     "beschreibung": "Asia-Gemüse",
+     "menue": "Aloo-Gobi",
+     "beschreibung": "Jasmin Reis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"
      ],

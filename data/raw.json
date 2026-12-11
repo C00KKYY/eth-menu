@@ -2854,7 +2854,7 @@
      "opening-hour-array": [
       {
        "time-from": "08:00",
-       "time-to": "16:00"
+       "time-to": "15:30"
       }
      ]
     },
@@ -5769,6 +5769,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80285",
             "energy-outdated": "137"
            }
           },
@@ -5839,6 +5840,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80286",
             "energy-outdated": "119"
            }
           },
@@ -5931,6 +5933,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80287",
             "energy-outdated": "119"
            }
           }
@@ -6024,6 +6027,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80288",
             "energy-outdated": "137"
            }
           },
@@ -6094,6 +6098,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80289",
             "energy-outdated": "119"
            }
           },
@@ -6186,6 +6191,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80290",
             "energy-outdated": "119"
            }
           }
@@ -6292,6 +6298,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80291",
             "energy-outdated": "137"
            }
           },
@@ -6362,6 +6369,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80292",
             "energy-outdated": "119"
            }
           },
@@ -6454,6 +6462,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80293",
             "energy-outdated": "119"
            }
           }
@@ -6547,6 +6556,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80294",
             "energy-outdated": "137"
            }
           },
@@ -6617,6 +6627,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80295",
             "energy-outdated": "119"
            }
           },
@@ -6709,6 +6720,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80296",
             "energy-outdated": "119"
            }
           }
@@ -6815,6 +6827,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80297",
             "energy-outdated": "137"
            }
           },
@@ -6885,6 +6898,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80298",
             "energy-outdated": "119"
            }
           },
@@ -6977,6 +6991,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80299",
             "energy-outdated": "119"
            }
           }
@@ -7070,6 +7085,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80300",
             "energy-outdated": "137"
            }
           },
@@ -7140,6 +7156,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80301",
             "energy-outdated": "119"
            }
           },
@@ -7232,6 +7249,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80302",
             "energy-outdated": "119"
            }
           }
@@ -7338,6 +7356,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80303",
             "energy-outdated": "137"
            }
           },
@@ -7408,6 +7427,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80304",
             "energy-outdated": "119"
            }
           },
@@ -7500,6 +7520,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80305",
             "energy-outdated": "119"
            }
           }
@@ -7593,6 +7614,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80306",
             "energy-outdated": "137"
            }
           },
@@ -7663,6 +7685,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80307",
             "energy-outdated": "119"
            }
           },
@@ -7755,6 +7778,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80308",
             "energy-outdated": "118"
            }
           }
@@ -7861,6 +7885,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80309",
             "energy-outdated": "137"
            }
           },
@@ -7931,6 +7956,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80310",
             "energy-outdated": "119"
            }
           },
@@ -8023,6 +8049,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80311",
             "energy-outdated": "119"
            }
           }
@@ -8116,6 +8143,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80312",
             "energy-outdated": "137"
            }
           },
@@ -8186,6 +8214,7 @@
               "desc": "Sellerie"
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80313",
             "energy-outdated": "119"
            }
           },
@@ -8278,6 +8307,7 @@
               ]
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80314",
             "energy-outdated": "119"
            }
           }
@@ -31432,100 +31462,35 @@
            "name": "grill",
            "meal": {
             "line-id": 82176,
-            "name": "Paniertes Truthahnschnitzel",
-            "description": "Aioli Dip | Homemade Country Cuts | Kräuter Tomate  | Zitronenschnitz",
-            "energy": "581",
-            "protein": "6.4",
-            "fat": "6.8",
-            "saturated-fatty-acids": "0.9",
-            "carbohydrates": "12",
-            "sugar": "1.0",
-            "salt": "1.04",
+            "name": "Ausverkauft",
+            "description": "Dieses Gericht ist bereits ausverkauft",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
             "meal-price-array": [
              {
-              "price": 9.9,
+              "price": 0.0,
               "customer-group-code": 10,
               "customer-group-position": 10,
               "customer-group-desc": "Studierende",
               "customer-group-desc-short": "Stud."
              },
              {
-              "price": 12.9,
+              "price": 0.0,
               "customer-group-code": 11,
               "customer-group-position": 11,
               "customer-group-desc": "Interne",
               "customer-group-desc-short": "Int."
              },
              {
-              "price": 15.9,
+              "price": 0.0,
               "customer-group-code": 13,
               "customer-group-position": 13,
               "customer-group-desc": "Extern",
               "customer-group-desc-short": "Ext."
              }
             ],
-            "meal-class-array": [
-             {
-              "code": 11,
-              "position": 11,
-              "desc-short": "Fleisch",
-              "desc": "Fleisch"
-             }
-            ],
-            "allergen-array": [
-             {
-              "code": 10,
-              "position": 10,
-              "desc-short": "1",
-              "desc": "Gluten"
-             },
-             {
-              "code": 12,
-              "position": 12,
-              "desc-short": "3",
-              "desc": "Ei"
-             },
-             {
-              "code": 16,
-              "position": 16,
-              "desc-short": "7",
-              "desc": "Milch, Laktose"
-             },
-             {
-              "code": 21,
-              "position": 21,
-              "desc-short": "12",
-              "desc": "Sulfite"
-             }
-            ],
-            "meat-type-array": [
-             {
-              "code": 16,
-              "position": 16,
-              "desc-short": "Truthahn",
-              "desc": "Truthahn",
-              "origin-array": [
-               {
-                "code": 280,
-                "position": 280,
-                "desc-short": "POL",
-                "desc": "Polen"
-               }
-              ]
-             }
-            ],
-            "carbon-dioxide-eq": "2.50",
-            "eco-score": {
-             "code": 12,
-             "position": 12,
-             "desc-short": "D-",
-             "desc": "ECO Score D-"
-            },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79901",
-            "energy-outdated": "139"
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80247"
            },
            "line-counter-monitor-array": [
             {
@@ -31613,7 +31578,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79902",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80235",
             "energy-outdated": "134"
            },
            "line-counter-monitor-array": [
@@ -33923,6 +33888,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80222",
             "energy-outdated": "74"
            }
           },
@@ -34028,6 +33994,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80223",
             "energy-outdated": "152"
            }
           },
@@ -34133,6 +34100,7 @@
              "desc-short": "D-",
              "desc": "ECO Score D-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80224",
             "energy-outdated": "158"
            }
           }
@@ -36015,6 +35983,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80225",
             "energy-outdated": "122"
            }
           },
@@ -36107,6 +36076,7 @@
              "desc-short": "D-",
              "desc": "ECO Score D-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80226",
             "energy-outdated": "138"
            }
           },
@@ -36183,6 +36153,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80227",
             "energy-outdated": "104"
            }
           },
@@ -36233,6 +36204,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80228",
             "energy-outdated": "76"
            }
           },
@@ -36240,7 +36212,7 @@
            "name": "5uppe",
            "meal": {
             "line-id": 82283,
-            "name": "Tagessuppe",
+            "name": "Gemüsesuppe",
             "description": "Tagessuppe lt. Chef",
             "energy": "65",
             "protein": "0.5",
@@ -36278,16 +36250,16 @@
             ],
             "allergen-array": [
              {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
               "code": 18,
               "position": 18,
               "desc-short": "9",
               "desc": "Sellerie"
-             },
-             {
-              "code": 21,
-              "position": 21,
-              "desc-short": "12",
-              "desc": "Sulfite"
              }
             ],
             "carbon-dioxide-eq": "0.00",
@@ -36297,6 +36269,7 @@
              "desc-short": "A",
              "desc": "ECO Score A"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80229",
             "energy-outdated": "16"
            }
           }
@@ -52540,22 +52513,16 @@
             ],
             "allergen-array": [
              {
-              "code": 12,
-              "position": 12,
-              "desc-short": "3",
-              "desc": "Ei"
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
              },
              {
-              "code": 14,
-              "position": 14,
-              "desc-short": "5",
-              "desc": "Erdnüsse"
-             },
-             {
-              "code": 16,
-              "position": 16,
-              "desc-short": "7",
-              "desc": "Milch, Laktose"
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
              },
              {
               "code": 18,
@@ -52564,10 +52531,10 @@
               "desc": "Sellerie"
              },
              {
-              "code": 19,
-              "position": 19,
-              "desc-short": "10",
-              "desc": "Senf"
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
              }
             ],
             "meat-type-array": [
@@ -52593,6 +52560,7 @@
              "desc-short": "C-",
              "desc": "ECO Score C-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80231",
             "energy-outdated": "112"
            }
           },
@@ -52651,16 +52619,28 @@
               "desc": "Gluten"
              },
              {
-              "code": 14,
-              "position": 14,
-              "desc-short": "5",
-              "desc": "Erdnüsse"
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
              },
              {
               "code": 18,
               "position": 18,
               "desc-short": "9",
               "desc": "Sellerie"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
              }
             ],
             "carbon-dioxide-eq": "0.60",
@@ -52670,6 +52650,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80232",
             "energy-outdated": "123"
            }
           },
@@ -52738,6 +52719,18 @@
               "position": 15,
               "desc-short": "6",
               "desc": "Soja"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
              }
             ],
             "fishing-method-array": [
@@ -52763,6 +52756,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80233",
             "energy-outdated": "119"
            }
           },
@@ -52855,6 +52849,12 @@
               "position": 21,
               "desc-short": "12",
               "desc": "Sulfite"
+             },
+             {
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
              }
             ],
             "carbon-dioxide-eq": "0.70",
@@ -52864,6 +52864,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80234",
             "energy-outdated": "164"
            }
           }
@@ -54075,6 +54076,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80242",
             "energy-outdated": "86"
            }
           },
@@ -54166,6 +54168,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80243",
             "energy-outdated": "106"
            }
           },
@@ -54229,6 +54232,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80244",
             "energy-outdated": "74"
            }
           }
@@ -57675,7 +57679,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80216"
            },
            "line-counter-monitor-array": [
             {
@@ -57688,7 +57693,7 @@
            "meal": {
             "line-id": 82691,
             "name": "Käse-Omelette ",
-            "description": "Quark | Karotten | Brätler-Kartoffeln ",
+            "description": "Quark |  Bratkartoffeln | Salat oder Homemade Getränk ",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -57731,6 +57736,12 @@
               "desc": "Gluten"
              },
              {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
               "code": 16,
               "position": 16,
               "desc-short": "7",
@@ -57760,7 +57771,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80217"
            },
            "line-counter-monitor-array": [
             {
@@ -57772,8 +57784,8 @@
            "name": "VEGAN",
            "meal": {
             "line-id": 82692,
-            "name": "Vegan Crispy",
-            "description": "Salzkartoffeln | Spinat | Zitronen-Dip ",
+            "name": "Vegan Knusperli",
+            "description": "Pommes Frites | Spinat | Zitronen-Dip ",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -57845,7 +57857,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80218"
            },
            "line-counter-monitor-array": [
             {
@@ -57857,8 +57870,8 @@
            "name": "SOUL FOOD",
            "meal": {
             "line-id": 82693,
-            "name": "Beef-Buritto",
-            "description": "Rindfleisch | Mais | Bohnen | Käse | Guacamole | Kräuterreis",
+            "name": "Beef-Burrito",
+            "description": "Rindfleisch | Mais | Bohnen | Käse | Paprika-Dip | Kräuterreis",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -57946,7 +57959,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80219"
            },
            "line-counter-monitor-array": [
             {
@@ -58078,7 +58092,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80220"
            },
            "line-counter-monitor-array": [
             {
@@ -58090,7 +58105,7 @@
            "name": "WORLD OF ASIA VEGI",
            "meal": {
             "line-id": 82695,
-            "name": "Aloo-Goobi",
+            "name": "Aloo-Gobi",
             "description": "Jasmin Reis | Wok-Gemüse",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -58159,6 +58174,12 @@
             ],
             "allergen-array": [
              {
+              "code": 14,
+              "position": 14,
+              "desc-short": "5",
+              "desc": "Erdnüsse"
+             },
+             {
               "code": 18,
               "position": 18,
               "desc-short": "9",
@@ -58182,7 +58203,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80221"
            },
            "line-counter-monitor-array": [
             {
@@ -58241,7 +58263,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80213"
            },
            "line-counter-monitor-array": [
             {
@@ -58300,7 +58323,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80214"
            },
            "line-counter-monitor-array": [
             {
@@ -58347,7 +58371,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80215"
            },
            "line-counter-monitor-array": [
             {
@@ -62051,7 +62076,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/79812",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80245",
             "energy-outdated": "144"
            }
           },
@@ -62344,7 +62369,7 @@
            "name": "TAGESSUPPE",
            "meal": {
             "line-id": 82752,
-            "name": "Tagessuppe",
+            "name": "Spinatcremesuppe",
             "description": "Probieren Sie unsere hausgemachte Tagessuppe!",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -62378,6 +62403,14 @@
               "position": 15,
               "desc-short": "Suppe",
               "desc": "Suppe"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
              }
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80023"
@@ -64723,6 +64756,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80258",
             "energy-outdated": "174"
            }
           },
@@ -64822,6 +64856,7 @@
              "desc-short": "D+",
              "desc": "ECO Score D+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80259",
             "energy-outdated": "179"
            }
           },
@@ -64899,6 +64934,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80250",
             "energy-outdated": "119"
            }
           },
@@ -64941,6 +64977,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80251",
             "energy-outdated": "0.0"
            }
           },
@@ -65018,6 +65055,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80252",
             "energy-outdated": "205"
            }
           },
@@ -65125,6 +65163,7 @@
              "desc-short": "C-",
              "desc": "ECO Score C-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80253",
             "energy-outdated": "212"
            }
           },
@@ -65224,6 +65263,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80254",
             "energy-outdated": "151"
            }
           },
@@ -65307,6 +65347,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80255",
             "energy-outdated": "122"
            }
           }
@@ -65420,6 +65461,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80256",
             "energy-outdated": "131"
            }
           },
@@ -65525,6 +65567,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80257",
             "energy-outdated": "161"
            }
           },
@@ -65596,6 +65639,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80260",
             "energy-outdated": "82"
            }
           },
@@ -65638,6 +65682,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80261",
             "energy-outdated": "0.0"
            }
           },
@@ -65715,6 +65760,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80262",
             "energy-outdated": "205"
            }
           },
@@ -65822,6 +65868,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80263",
             "energy-outdated": "205"
            }
           },
@@ -65899,6 +65946,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80264",
             "energy-outdated": "181"
            }
           },
@@ -65956,6 +66004,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80265",
             "energy-outdated": "102"
            }
           }
@@ -66069,6 +66118,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80266",
             "energy-outdated": "110"
            }
           },
@@ -66182,6 +66232,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80267",
             "energy-outdated": "210"
            }
           },
@@ -66271,6 +66322,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80268",
             "energy-outdated": "151"
            }
           },
@@ -66313,6 +66365,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80269",
             "energy-outdated": "0.0"
            }
           },
@@ -66390,6 +66443,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80270",
             "energy-outdated": "205"
            }
           },
@@ -66461,6 +66515,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80271",
             "energy-outdated": "183"
            }
           },
@@ -66566,6 +66621,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80272",
             "energy-outdated": "130"
            }
           },
@@ -66742,6 +66798,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80273",
             "energy-outdated": "127"
            }
           },
@@ -66948,6 +67005,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80274",
             "energy-outdated": "0.0"
            }
           },
@@ -67025,6 +67083,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80275",
             "energy-outdated": "205"
            }
           },
@@ -67096,6 +67155,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80276",
             "energy-outdated": "183"
            }
           },
@@ -67173,6 +67233,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80277",
             "energy-outdated": "135"
            }
           },
@@ -67409,6 +67470,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80278",
             "energy-outdated": "124"
            }
           },
@@ -67514,6 +67576,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80279",
             "energy-outdated": "95"
            }
           },
@@ -67597,6 +67660,7 @@
              "desc-short": "A",
              "desc": "ECO Score A"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80280",
             "energy-outdated": "136"
            }
           },
@@ -67639,6 +67703,7 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80281",
             "energy-outdated": "0.0"
            }
           },
@@ -67716,6 +67781,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80282",
             "energy-outdated": "205"
            }
           },
@@ -67821,6 +67887,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80283",
             "energy-outdated": "174"
            }
           },
@@ -67904,6 +67971,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80284",
             "energy-outdated": "150"
            }
           }
@@ -79769,6 +79837,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80238",
             "energy-outdated": "100"
            }
           },
@@ -79846,6 +79915,7 @@
              "desc-short": "D+",
              "desc": "ECO Score D+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80239",
             "energy-outdated": "254"
            }
           },
@@ -79941,6 +80011,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80240",
             "energy-outdated": "143"
            }
           },
@@ -80024,6 +80095,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80241",
             "energy-outdated": "177"
            }
           }

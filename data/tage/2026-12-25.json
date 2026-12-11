@@ -1,0 +1,150 @@
+{
+ "datum": "2026-12-25",
+ "erzeugt": "2026-12-11",
+ "mensen": [
+  {
+   "facility_id": 19,
+   "name": "food market (HPR)",
+   "status": "unbekannt",
+   "offen": false,
+   "menues": []
+  },
+  {
+   "facility_id": 20,
+   "name": "FUSION meal (HCI)",
+   "status": "unbekannt",
+   "offen": false,
+   "menues": []
+  },
+  {
+   "facility_id": 14,
+   "name": "Alumni quattro Lounge (HIL)",
+   "status": "geschlossen",
+   "offen": false,
+   "menues": []
+  },
+  {
+   "facility_id": 22,
+   "name": "Rice Up! (HIT)",
+   "status": "offen",
+   "offen": true,
+   "menues": [
+    {
+     "zeit": "Mittag",
+     "linie": "Rice Up! Bowl",
+     "menue": "Rice Up! Bowl",
+     "beschreibung": "Jasmine Rice | Poulet-Bällchen | Broccoli | Grünes Curry | Asia Krautsalat | Kräutersalat | Saison Topping",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 8.9
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 13.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 14.9
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "Tofu Cashew Bowl",
+     "menue": "Tofu Cashew Bowl",
+     "beschreibung": "Roter Reis | Marinierter Tofu | Saison Gemüse | Satay Sauce | Asia Krautsalat | Kräutersalat | Saison Topping",
+     "klasse": [
+      "Vegan"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 9.9
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 14.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 15.9
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "Chicken Satay Bowl",
+     "menue": "Chicken Satay Bowl",
+     "beschreibung": "Reisnudeln |Gegrilltes Poulet Satay |Grüne Bohnen |Rotes Curry |Asia Krautsalat |Kräutersalat |Thai Chilli",
+     "klasse": [
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 10.9
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 15.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 16.9
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "Planted Bowl",
+     "menue": "Planted Bowl",
+     "beschreibung": "Salatmischung | Planted Chicken Teriyaki | Sweet Corn | Tamarinden Sauce| Asia Kräutersalat | Erdnüsse",
+     "klasse": [
+      "Vegan"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 10.9
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 15.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 16.9
+      }
+     ]
+    },
+    {
+     "zeit": "Mittag",
+     "linie": "Grilled Shrimps",
+     "menue": "Grilled Shrimps Bowl",
+     "beschreibung": "Jasmine Rice | Grilled Shrimps | Broccoli | rotes Curry | Asia Krautsalat | Kräutersalat | Puffed Rice",
+     "klasse": [
+      "Fisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 11.9
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 16.9
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 17.9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
