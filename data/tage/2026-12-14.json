@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-14",
- "erzeugt": "2026-12-12",
+ "erzeugt": "2026-12-13",
  "mensen": [
   {
    "facility_id": 19,
@@ -58,7 +58,7 @@
      "zeit": "Mittagessen",
      "linie": "green daily",
      "menue": "Melanzane gratinate",
-     "beschreibung": "Auberginen | Mozzarella | Tomaten | Basilikum | Fregola | Zucchetti | Cicorino Rosso | Baumnüssen | Balsamic..",
+     "beschreibung": "Auberginen | Mozzarella | Tomaten | Basilikum | Fregola | Zucchetti | Cicorino Rosso | Baumnüssen",
      "klasse": [
       "Vegetarisch"
      ],

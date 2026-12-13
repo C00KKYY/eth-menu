@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-16",
- "erzeugt": "2026-12-12",
+ "erzeugt": "2026-12-13",
  "mensen": [
   {
    "facility_id": 19,
@@ -171,7 +171,7 @@
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
      "menue": "Tteokbokki",
-     "beschreibung": "Koreanische Reiskuchen | Gochujang-Sauce | Frühlingszwiebeln | Sesam | Mariniertes Ei | Gurkensalat | Erdnüs..",
+     "beschreibung": "Koreanische Reiskuchen | Gochujang-Sauce | Frühlingszwiebeln | Sesam | Mariniertes Ei | Gurkensalat",
      "klasse": [
       "Vegetarisch"
      ],
