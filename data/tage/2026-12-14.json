@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-14",
- "erzeugt": "2026-12-13",
+ "erzeugt": "2026-12-14",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,7 +11,7 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Zaatar Pouletschenkel",
+     "menue": "Chicken Nuggets",
      "beschreibung": "Orangensauce | Gewürzreis | Ras el Hanout | Sultaninen | Mandeln",
      "klasse": [
       "Fleisch"
@@ -33,32 +33,9 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "grill",
-     "menue": "Crispy Spicy Pork",
-     "beschreibung": "Pommes frites | Kabissalat | Limettenschnitz | Onion Ring | Wasabi Mayonnaise",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 12.5
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 15.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 18.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Melanzane gratinate",
-     "beschreibung": "Auberginen | Mozzarella | Tomaten | Basilikum | Fregola | Zucchetti | Cicorino Rosso | Baumnüssen",
+     "menue": "Gemüsesticks",
+     "beschreibung": "Fregola | Zucchetti | Cicorino Rosso | Baumnüssen",
      "klasse": [
       "Vegetarisch"
      ],
@@ -171,7 +148,7 @@
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
      "menue": "Shirataki Noodless",
-     "beschreibung": "Planted Steak Cuts | Karotten | Auberginen | Bohnen | Sojasprossen",
+     "beschreibung": "Planted Steak Cuts | Karotten | Auberginen | Bohnen | Jung Spinat",
      "klasse": [
       "Vegan"
      ],
