@@ -20157,7 +20157,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80437"
            }
           },
           {
@@ -20165,7 +20166,7 @@
            "meal": {
             "line-id": 81312,
             "name": "SMASHED POTATOE",
-            "description": "Rotkabis Pickles / Austernpilze / Rosenkohl / vegan Ranch",
+            "description": "Rotkabis Pickles / Austernpilze / Rosenkohl / vegan Ranch / Haselnuss",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -20212,7 +20213,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80438"
            }
           },
           {
@@ -20283,14 +20285,15 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80439"
            }
           },
           {
            "name": "WEEKLY BOWL",
            "meal": {
             "line-id": 81314,
-            "name": "KARTOFFELCREMESUPPE",
+            "name": "KARTOFFEL-CREMESUPPE",
             "description": "Majoran / Steinpilzen / Wienerli / Brotscheibe",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -20366,7 +20369,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80431"
            }
           }
          ]
@@ -20447,7 +20451,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80440"
            }
           },
           {
@@ -20455,7 +20460,7 @@
            "meal": {
             "line-id": 82545,
             "name": "SMASHED POTATOE",
-            "description": "Rotkabis Pickles / Austernpilze / Rosenkohl / vegan Ranch",
+            "description": "Rotkabis Pickles / Austernpilze / Rosenkohl / vegan Ranch / Haselnuss",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -20502,7 +20507,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80441"
            }
           },
           {
@@ -20573,14 +20579,15 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80442"
            }
           },
           {
            "name": "WEEKLY BOWL",
            "meal": {
             "line-id": 82547,
-            "name": "KARTOFFELCREMESUPPE",
+            "name": "KARTOFFEL-CREMESUPPE",
             "description": "Majoran / Steinpilzen / Wienerli / Brotscheibe",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -20602,12 +20609,6 @@
              }
             ],
             "meal-class-array": [
-             {
-              "code": 11,
-              "position": 11,
-              "desc-short": "Fleisch",
-              "desc": "Fleisch"
-             },
              {
               "code": 15,
               "position": 15,
@@ -20641,22 +20642,7 @@
               "desc": "Sulfite"
              }
             ],
-            "meat-type-array": [
-             {
-              "code": 12,
-              "position": 12,
-              "desc-short": "Schwein",
-              "desc": "Schwein",
-              "origin-array": [
-               {
-                "code": 143,
-                "position": 1,
-                "desc-short": "CHE",
-                "desc": "Schweiz"
-               }
-              ]
-             }
-            ]
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80432"
            }
           }
          ]
@@ -20904,7 +20890,7 @@
            "name": "WEEKLY BOWL",
            "meal": {
             "line-id": 81322,
-            "name": "KARTOFFELCREMESUPPE",
+            "name": "KARTOFFEL-CREMESUPPE",
             "description": "Majoran / Steinpilzen / Wienerli / Brotscheibe",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -20980,7 +20966,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80433"
            }
           }
          ]
@@ -21322,7 +21309,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80434"
            }
           }
          ]
@@ -21640,7 +21628,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80435"
            }
           }
          ]
@@ -21958,7 +21947,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80436"
            }
           }
          ]
@@ -21970,66 +21960,12 @@
     {
      "day-of-week-code": 4,
      "day-of-week-desc": "Donnerstag",
-     "day-of-week-desc-short": "Do",
-     "opening-hour-array": [
-      {
-       "time-from": "08:30",
-       "time-to": "15:00",
-       "meal-time-array": [
-        {
-         "name": "Mittagessen",
-         "time-from": "11:30",
-         "time-to": "13:30",
-         "line-array": [
-          {
-           "name": "PASTA OF THE DAY"
-          },
-          {
-           "name": "PLANTS & MORE"
-          },
-          {
-           "name": "CLASSIC FLAVOUR"
-          },
-          {
-           "name": "WEEKLY BOWL"
-          }
-         ]
-        }
-       ]
-      }
-     ]
+     "day-of-week-desc-short": "Do"
     },
     {
      "day-of-week-code": 5,
      "day-of-week-desc": "Freitag",
-     "day-of-week-desc-short": "Fr",
-     "opening-hour-array": [
-      {
-       "time-from": "08:30",
-       "time-to": "15:00",
-       "meal-time-array": [
-        {
-         "name": "Mittagessen",
-         "time-from": "11:30",
-         "time-to": "13:30",
-         "line-array": [
-          {
-           "name": "PASTA OF THE DAY"
-          },
-          {
-           "name": "PLANTS & MORE"
-          },
-          {
-           "name": "CLASSIC FLAVOUR"
-          },
-          {
-           "name": "WEEKLY BOWL"
-          }
-         ]
-        }
-       ]
-      }
-     ]
+     "day-of-week-desc-short": "Fr"
     },
     {
      "day-of-week-code": 6,
@@ -22568,7 +22504,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80447"
            }
           },
           {
@@ -22652,7 +22589,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80448"
            }
           },
           {
@@ -22694,7 +22632,8 @@
               "desc-short": "Salat",
               "desc": "Salat"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80449"
            }
           }
          ]
@@ -33068,6 +33007,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80420",
             "energy-outdated": "145"
            }
           },
@@ -33181,6 +33121,7 @@
              "desc-short": "C-",
              "desc": "ECO Score C-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80421",
             "energy-outdated": "149"
            }
           },
@@ -33294,6 +33235,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80422",
             "energy-outdated": "186"
            }
           },
@@ -33365,6 +33307,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80423",
             "energy-outdated": "151"
            }
           },
@@ -33430,6 +33373,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80424",
             "energy-outdated": "80"
            }
           }
@@ -35138,6 +35082,7 @@
              "desc-short": "D+",
              "desc": "ECO Score D+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80425",
             "energy-outdated": "159"
            }
           },
@@ -35224,6 +35169,7 @@
              "desc-short": "D-",
              "desc": "ECO Score D-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80426",
             "energy-outdated": "131"
            }
           },
@@ -35288,6 +35234,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80427",
             "energy-outdated": "118"
            }
           },
@@ -35338,6 +35285,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80428",
             "energy-outdated": "76"
            }
           },
@@ -35345,7 +35293,7 @@
            "name": "5uppe",
            "meal": {
             "line-id": 82768,
-            "name": "Tagessuppe",
+            "name": "Gemüsesuppe",
             "description": "Tagessuppe lt. Chef",
             "energy": "65",
             "protein": "0.5",
@@ -35375,13 +35323,25 @@
             ],
             "meal-class-array": [
              {
-              "code": 16,
-              "position": 16,
-              "desc-short": "Vegan",
-              "desc": "Vegan"
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
              }
             ],
             "allergen-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             },
              {
               "code": 18,
               "position": 18,
@@ -35389,10 +35349,10 @@
               "desc": "Sellerie"
              },
              {
-              "code": 21,
-              "position": 21,
-              "desc-short": "12",
-              "desc": "Sulfite"
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
              }
             ],
             "carbon-dioxide-eq": "0.00",
@@ -35402,6 +35362,7 @@
              "desc-short": "A",
              "desc": "ECO Score A"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80429",
             "energy-outdated": "16"
            }
           },
@@ -35409,7 +35370,7 @@
            "name": "Kaffeebar",
            "meal": {
             "line-id": 82769,
-            "name": "Suppe@Octavo",
+            "name": "Gulasch Suppe@Octavo",
             "description": "à la Chef",
             "energy": "0.0",
             "protein": "0.0",
@@ -35437,6 +35398,39 @@
               "customer-group-desc-short": "Ext."
              }
             ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80430",
             "energy-outdated": "0.0"
            }
           }
@@ -37869,114 +37863,35 @@
            "name": "grill",
            "meal": {
             "line-id": 82816,
-            "name": "Bacon Cheddar King",
-            "description": "Rindsburger  | Brioche Bun | Cheddar | Bacon | Smoky Relish | Steak House Pommes",
-            "energy": "880",
-            "protein": "8.0",
-            "fat": "11",
-            "saturated-fatty-acids": "2.8",
-            "carbohydrates": "19",
-            "sugar": "1.6",
-            "salt": "1.34",
+            "name": "Ausverkauft",
+            "description": "Dieses Gericht ist bereits ausverkauft",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
             "meal-price-array": [
              {
-              "price": 12.5,
+              "price": 0.0,
               "customer-group-code": 10,
               "customer-group-position": 10,
               "customer-group-desc": "Studierende",
               "customer-group-desc-short": "Stud."
              },
              {
-              "price": 15.5,
+              "price": 0.0,
               "customer-group-code": 11,
               "customer-group-position": 11,
               "customer-group-desc": "Interne",
               "customer-group-desc-short": "Int."
              },
              {
-              "price": 18.5,
+              "price": 0.0,
               "customer-group-code": 13,
               "customer-group-position": 13,
               "customer-group-desc": "Extern",
               "customer-group-desc-short": "Ext."
              }
             ],
-            "meal-class-array": [
-             {
-              "code": 11,
-              "position": 11,
-              "desc-short": "Fleisch",
-              "desc": "Fleisch"
-             }
-            ],
-            "allergen-array": [
-             {
-              "code": 10,
-              "position": 10,
-              "desc-short": "1",
-              "desc": "Gluten"
-             },
-             {
-              "code": 12,
-              "position": 12,
-              "desc-short": "3",
-              "desc": "Ei"
-             },
-             {
-              "code": 16,
-              "position": 16,
-              "desc-short": "7",
-              "desc": "Milch, Laktose"
-             },
-             {
-              "code": 18,
-              "position": 18,
-              "desc-short": "9",
-              "desc": "Sellerie"
-             }
-            ],
-            "meat-type-array": [
-             {
-              "code": 10,
-              "position": 10,
-              "desc-short": "Rind",
-              "desc": "Rind",
-              "origin-array": [
-               {
-                "code": 143,
-                "position": 1,
-                "desc-short": "CHE",
-                "desc": "Schweiz"
-               }
-              ]
-             },
-             {
-              "code": 12,
-              "position": 12,
-              "desc-short": "Schwein",
-              "desc": "Schwein",
-              "origin-array": [
-               {
-                "code": 143,
-                "position": 1,
-                "desc-short": "CHE",
-                "desc": "Schweiz"
-               }
-              ]
-             }
-            ],
-            "carbon-dioxide-eq": "2.60",
-            "eco-score": {
-             "code": 11,
-             "position": 11,
-             "desc-short": "D",
-             "desc": "ECO Score D"
-            },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80267",
-            "energy-outdated": "210"
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80466"
            },
            "line-counter-monitor-array": [
             {
@@ -37994,7 +37909,7 @@
            "name": "green daily",
            "meal": {
             "line-id": 82817,
-            "name": "Mini Samosas",
+            "name": "Samosas oder Frühlingsrollen",
             "description": "Biryani Couscous | Karotten | Blumenkohl | Zucchetti | Broccoli | Peperoni | Gurken Raita",
             "energy": "632",
             "protein": "4.8",
@@ -38055,6 +37970,12 @@
               "position": 17,
               "desc-short": "8",
               "desc": "Schalenfrüchte"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
              },
              {
               "code": 19,
@@ -38230,7 +38151,7 @@
            "meal": {
             "line-id": 82820,
             "name": "Pizza Rusticana",
-            "description": "Tomaten | Mozzarella | Austernpilze | Ricotta | Rucola | Salat oder Lemonade",
+            "description": "Tomaten | Mozzarella | Austernpilze | Ricotta | Salat oder Lemonade",
             "energy": "767",
             "protein": "9.7",
             "fat": "6.8",
@@ -38293,7 +38214,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80271",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80461",
             "energy-outdated": "183"
            },
            "line-counter-monitor-array": [
@@ -38466,6 +38387,44 @@
               "desc": "Vegetarisch"
              }
             ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "5",
+              "desc": "Erdnüsse"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
             "carbon-dioxide-eq": "0.80",
             "eco-score": {
              "code": 5,
@@ -38473,6 +38432,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80452",
             "energy-outdated": "113"
            },
            "line-counter-monitor-array": [
@@ -39003,7 +38963,7 @@
              "desc-short": "C+",
              "desc": "ECO Score C+"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80276",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80462",
             "energy-outdated": "183"
            },
            "line-counter-monitor-array": [
@@ -40554,6 +40514,7 @@
              "desc-short": "C-",
              "desc": "ECO Score C-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80453",
             "energy-outdated": "88"
            }
           },
@@ -40633,6 +40594,7 @@
              "desc-short": "D-",
              "desc": "ECO Score D-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80450",
             "energy-outdated": "115"
            }
           },
@@ -40702,6 +40664,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80451",
             "energy-outdated": "92"
            }
           }
@@ -47509,7 +47472,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80141",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80458",
             "energy-outdated": "168"
            }
           },
@@ -47587,7 +47550,7 @@
              "desc-short": "B+",
              "desc": "ECO Score B+"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80142",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80459",
             "energy-outdated": "154"
            }
           },
@@ -47665,7 +47628,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80143",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80460",
             "energy-outdated": "170"
            }
           },
@@ -48630,7 +48593,7 @@
            "name": "TAGESSUPPE",
            "meal": {
             "line-id": 83001,
-            "name": "Tagessuppe",
+            "name": "Kartoffel-Lauch Suppe",
             "description": "Probieren Sie unsere hausgemachte Tagessuppe!",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
@@ -48664,6 +48627,20 @@
               "position": 15,
               "desc-short": "Suppe",
               "desc": "Suppe"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
              }
             ],
             "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80155"
@@ -50187,16 +50164,28 @@
               "desc": "Gluten"
              },
              {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
               "code": 15,
               "position": 15,
               "desc-short": "6",
               "desc": "Soja"
              },
              {
-              "code": 18,
-              "position": 18,
-              "desc-short": "9",
-              "desc": "Sellerie"
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
              }
             ],
             "meat-type-array": [
@@ -50222,6 +50211,7 @@
              "desc-short": "B-",
              "desc": "ECO Score B-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80443",
             "energy-outdated": "115"
            }
           },
@@ -50286,10 +50276,16 @@
               "desc": "Soja"
              },
              {
-              "code": 18,
-              "position": 18,
-              "desc-short": "9",
-              "desc": "Sellerie"
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
              }
             ],
             "carbon-dioxide-eq": "0.50",
@@ -50299,6 +50295,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80446",
             "energy-outdated": "157"
            }
           },
@@ -50351,6 +50348,12 @@
             ],
             "allergen-array": [
              {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
               "code": 21,
               "position": 21,
               "desc-short": "12",
@@ -50380,6 +50383,7 @@
              "desc-short": "D-",
              "desc": "ECO Score D-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80444",
             "energy-outdated": "118"
            }
           },
@@ -50432,16 +50436,16 @@
             ],
             "allergen-array": [
              {
-              "code": 19,
-              "position": 19,
-              "desc-short": "10",
-              "desc": "Senf"
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
              },
              {
-              "code": 20,
-              "position": 20,
-              "desc-short": "11",
-              "desc": "Sesam"
+              "code": 22,
+              "position": 22,
+              "desc-short": "13",
+              "desc": "Lupinen"
              }
             ],
             "carbon-dioxide-eq": "0.40",
@@ -50451,6 +50455,7 @@
              "desc-short": "A",
              "desc": "ECO Score A"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80445",
             "energy-outdated": "102"
            }
           }
@@ -51795,6 +51800,7 @@
              "desc-short": "A-",
              "desc": "ECO Score A-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80463",
             "energy-outdated": "96"
            }
           },
@@ -51906,6 +51912,7 @@
              "desc-short": "C-",
              "desc": "ECO Score C-"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80464",
             "energy-outdated": "161"
            }
           },
@@ -51914,7 +51921,7 @@
            "meal": {
             "line-id": 83086,
             "name": "PASTA PLAUSCH",
-            "description": "Penne | Bolognese |  Tomatensauce |\nBasilikum Pesto | Reibkäse",
+            "description": "Spagehtti | Bolognese |  Tomatensauce |\nBasilikum Pesto | Reibkäse",
             "energy": "804",
             "protein": "9.2",
             "fat": "9.5",
@@ -52005,6 +52012,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80465",
             "energy-outdated": "192"
            }
           }
@@ -52215,7 +52223,7 @@
            "meal": {
             "line-id": 83089,
             "name": "PASTA PLAUSCH",
-            "description": "Penne | Bolognese |  Tomatensauce |\nBasilikum Pesto | Reibkäse",
+            "description": "Spaghetti  | Bolognese |  Tomatensauce |\nBasilikum Pesto | Reibkäse",
             "energy": "804",
             "protein": "9.2",
             "fat": "9.5",
@@ -52318,20 +52326,7 @@
     {
      "day-of-week-code": 5,
      "day-of-week-desc": "Freitag",
-     "day-of-week-desc-short": "Fr",
-     "opening-hour-array": [
-      {
-       "time-from": "08:30",
-       "time-to": "15:00",
-       "meal-time-array": [
-        {
-         "name": "Mittag ",
-         "time-from": "11:30",
-         "time-to": "13:30"
-        }
-       ]
-      }
-     ]
+     "day-of-week-desc-short": "Fr"
     },
     {
      "day-of-week-code": 6,
@@ -54106,7 +54101,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80410"
            },
            "line-counter-monitor-array": [
             {
@@ -54197,7 +54193,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80411"
            },
            "line-counter-monitor-array": [
             {
@@ -54209,8 +54206,8 @@
            "name": "VEGAN",
            "meal": {
             "line-id": 83110,
-            "name": "Erbsenprotein Burger",
-            "description": "Sesam-Bun | Eisberg | Rotkabis | Tomaten | Apfel-BBQ Sauce | Pommes Frites",
+            "name": "Veganer Hot-Dog",
+            "description": "Eisberg | Rotkabis | Zwiebeln | Röstzwiebeln | BBQ Sauce | Wedges",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
@@ -54282,7 +54279,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80412"
            },
            "line-counter-monitor-array": [
             {
@@ -54338,6 +54336,12 @@
               "desc": "Gluten"
              },
              {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
               "code": 16,
               "position": 16,
               "desc-short": "7",
@@ -54383,7 +54387,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80413"
            },
            "line-counter-monitor-array": [
             {
@@ -54515,7 +54520,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80414"
            },
            "line-counter-monitor-array": [
             {
@@ -54625,7 +54631,8 @@
               "desc-short": "13",
               "desc": "Lupinen"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80415"
            },
            "line-counter-monitor-array": [
             {
@@ -54684,7 +54691,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80416"
            },
            "line-counter-monitor-array": [
             {
@@ -54737,7 +54745,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80419"
            },
            "line-counter-monitor-array": [
             {
@@ -54784,7 +54793,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80418"
            },
            "line-counter-monitor-array": [
             {
@@ -62552,6 +62562,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80454",
             "energy-outdated": "183"
            }
           },
@@ -62645,6 +62656,7 @@
              "desc-short": "D",
              "desc": "ECO Score D"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80455",
             "energy-outdated": "180"
            }
           },
@@ -62734,6 +62746,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80456",
             "energy-outdated": "198"
            }
           },
@@ -62817,6 +62830,7 @@
              "desc-short": "A",
              "desc": "ECO Score A"
             },
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80457",
             "energy-outdated": "61"
            }
           }
@@ -65821,6 +65835,2809 @@
             },
             "energy-outdated": "119"
            }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3903,
+   "facility-id": 28,
+   "valid-from": "2026-12-28",
+   "valid-to": "2027-01-03",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo"
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di"
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi"
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do"
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr"
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3904,
+   "facility-id": 27,
+   "valid-from": "2026-12-21",
+   "valid-to": "2026-12-27",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo"
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di"
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi"
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do"
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr"
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3905,
+   "facility-id": 27,
+   "valid-from": "2026-12-28",
+   "valid-to": "2027-01-03",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo"
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di"
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi"
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do"
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr"
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3906,
+   "facility-id": 5,
+   "valid-from": "2027-01-11",
+   "valid-to": "2027-01-17",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 83313,
+            "name": "Rinds Tafelspitz",
+            "description": "Bouillon Kartoffel | Sellerie | Rüebli | Meerrettich Sauce | Peterli",
+            "energy": "433",
+            "protein": "5.1",
+            "fat": "5.8",
+            "saturated-fatty-acids": "2.6",
+            "carbohydrates": "7.0",
+            "sugar": "1.9",
+            "salt": "0.65",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 21.5,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "3.10",
+            "eco-score": {
+             "code": 11,
+             "position": 11,
+             "desc-short": "D",
+             "desc": "ECO Score D"
+            },
+            "energy-outdated": "104"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 83314,
+            "name": "Chicken à la Coco",
+            "description": "Poulet | Paneer | Sesamreis | Sprossen | Chilli | \n\npro 100 gr.",
+            "energy": "619",
+            "protein": "7.0",
+            "fat": "7.0",
+            "saturated-fatty-acids": "4.2",
+            "carbohydrates": "14",
+            "sugar": "1.0",
+            "salt": "1.15",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Huhn",
+              "desc": "Huhn",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "1.60",
+            "eco-score": {
+             "code": 7,
+             "position": 7,
+             "desc-short": "C+",
+             "desc": "ECO Score C+"
+            },
+            "energy-outdated": "148"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 83315,
+            "name": "Ravioloni Trüffel",
+            "description": "Mascarpone | Bunte Datterini | Basilikum | Grana Padano",
+            "energy": "1196",
+            "protein": "6.1",
+            "fat": "27",
+            "saturated-fatty-acids": "16",
+            "carbohydrates": "4.4",
+            "sugar": "3.4",
+            "salt": "0.19",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             }
+            ],
+            "carbon-dioxide-eq": "1.10",
+            "eco-score": {
+             "code": 10,
+             "position": 10,
+             "desc-short": "D+",
+             "desc": "ECO Score D+"
+            },
+            "energy-outdated": "286"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 83316,
+            "name": "Goldbutt Müllerin Art",
+            "description": "Butter | Mandeln | Tomaten Concasse | Mandeln | Petersillie Kartoffeln | Spinat",
+            "energy": "487",
+            "protein": "6.4",
+            "fat": "4.9",
+            "saturated-fatty-acids": "1.1",
+            "carbohydrates": "6.8",
+            "sugar": "0.6",
+            "salt": "0.75",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 20.5,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Wildfang",
+              "desc": "Wildfang",
+              "origin-array": [
+               {
+                "code": 20,
+                "position": 20,
+                "desc-short": "Atl. NO",
+                "desc": "Atlantik, Nordost"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "2.80",
+            "eco-score": {
+             "code": 11,
+             "position": 11,
+             "desc-short": "D",
+             "desc": "ECO Score D"
+            },
+            "energy-outdated": "116"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 83317,
+            "name": "Schweinssteak \"Strindberg\"",
+            "description": "Zwiebel-Senfkruste | Kräuter-Jus | Bratkartoffeln | Broccoli | Mandeln | pro 100 gr.",
+            "energy": "455",
+            "protein": "6.8",
+            "fat": "5.7",
+            "saturated-fatty-acids": "1.6",
+            "carbohydrates": "6.3",
+            "sugar": "0.9",
+            "salt": "0.79",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "Schwein",
+              "desc": "Schwein",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "1.40",
+            "eco-score": {
+             "code": 6,
+             "position": 6,
+             "desc-short": "B-",
+             "desc": "ECO Score B-"
+            },
+            "energy-outdated": "109"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 83318,
+            "name": "Persisches Shakshuka",
+            "description": "Eier | Tomaten | Peperonistreifen | Pita-Brot | Shirazi Salat ",
+            "energy": "409",
+            "protein": "3.7",
+            "fat": "3.8",
+            "saturated-fatty-acids": "0.7",
+            "carbohydrates": "11",
+            "sugar": "2.9",
+            "salt": "0.48",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             }
+            ],
+            "carbon-dioxide-eq": "1.50",
+            "eco-score": {
+             "code": 5,
+             "position": 5,
+             "desc-short": "B",
+             "desc": "ECO Score B"
+            },
+            "energy-outdated": "98"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 83319,
+            "name": "Rindsbrasato",
+            "description": "Sauce Madère | Pommes Duchesse | Grill Tomate mit Pesto",
+            "energy": "543",
+            "protein": "9.1",
+            "fat": "6.2",
+            "saturated-fatty-acids": "1.2",
+            "carbohydrates": "8.4",
+            "sugar": "1.3",
+            "salt": "0.73",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 21.5,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Rind",
+              "desc": "Rind",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "9.60",
+            "eco-score": {
+             "code": 15,
+             "position": 15,
+             "desc-short": "E-",
+             "desc": "ECO Score E-"
+            },
+            "energy-outdated": "130"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 83320,
+            "name": "Seelachs in Knusperpanade",
+            "description": "Fregola | Mandelfrischkäse | Tomaten | Buntes Gemüse | Zitrone | pro 100 gr.",
+            "energy": "557",
+            "protein": "6.6",
+            "fat": "5.1",
+            "saturated-fatty-acids": "0.6",
+            "carbohydrates": "14",
+            "sugar": "1.9",
+            "salt": "0.66",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Wildfang",
+              "desc": "Wildfang",
+              "origin-array": [
+               {
+                "code": 31,
+                "position": 31,
+                "desc-short": "Pazifik NO",
+                "desc": "Pazifik, Nordosten"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "2.00",
+            "eco-score": {
+             "code": 12,
+             "position": 12,
+             "desc-short": "D-",
+             "desc": "ECO Score D-"
+            },
+            "energy-outdated": "133"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 83321,
+            "name": "Crispy Rice Protein Bowl",
+            "description": "Crispy Tenders, Reis, Edamame, Gurken, Chili Miso Mayo",
+            "energy": "739",
+            "protein": "5.2",
+            "fat": "7.9",
+            "saturated-fatty-acids": "0.7",
+            "carbohydrates": "20",
+            "sugar": "1.5",
+            "salt": "1.19",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "5",
+              "desc": "Erdnüsse"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "carbon-dioxide-eq": "1.10",
+            "eco-score": {
+             "code": 6,
+             "position": 6,
+             "desc-short": "B-",
+             "desc": "ECO Score B-"
+            },
+            "energy-outdated": "176"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 83322,
+            "name": "Plantbased Geschnetzeltes Zürcher Art",
+            "description": "Champignonsauce | Rösti | Rüebli",
+            "energy": "467",
+            "protein": "8.6",
+            "fat": "5.5",
+            "saturated-fatty-acids": "0.7",
+            "carbohydrates": "5.3",
+            "sugar": "0.8",
+            "salt": "0.75",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 0.0,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "carbon-dioxide-eq": "0.90",
+            "eco-score": {
+             "code": 4,
+             "position": 4,
+             "desc-short": "B+",
+             "desc": "ECO Score B+"
+            },
+            "energy-outdated": "112"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 83323,
+            "name": "Polpetta alla ticinese",
+            "description": "Kalbshacksteak | Tomaten | Oliven | Mozzarella | Gnocchi | Grillierte Zucchetti | pro 100 gr.",
+            "energy": "605",
+            "protein": "5.8",
+            "fat": "7.0",
+            "saturated-fatty-acids": "1.4",
+            "carbohydrates": "14",
+            "sugar": "1.9",
+            "salt": "0.73",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Kalb",
+              "desc": "Kalb",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "6.00",
+            "eco-score": {
+             "code": 15,
+             "position": 15,
+             "desc-short": "E-",
+             "desc": "ECO Score E-"
+            },
+            "energy-outdated": "145"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 83324,
+            "name": "Mapo Tofu",
+            "description": "Planzenhack, Tofu, Jasminreis, Chili Öl, Pak Choi",
+            "energy": "464",
+            "protein": "5.5",
+            "fat": "4.3",
+            "saturated-fatty-acids": "0.6",
+            "carbohydrates": "12",
+            "sugar": "0.5",
+            "salt": "1.22",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             }
+            ],
+            "carbon-dioxide-eq": "0.30",
+            "eco-score": {
+             "code": 2,
+             "position": 2,
+             "desc-short": "A",
+             "desc": "ECO Score A"
+            },
+            "energy-outdated": "111"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "09:00",
+       "time-to": "14:30",
+       "meal-time-array": [
+        {
+         "name": "Lunch",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "chefs world",
+           "meal": {
+            "line-id": 83325,
+            "name": "Zanderfilet aus dem Ofen",
+            "description": "Dillrahmsauce | Venere Reis | Safran Fenchel | Romanesco",
+            "energy": "395",
+            "protein": "7.9",
+            "fat": "1.6",
+            "saturated-fatty-acids": "0.7",
+            "carbohydrates": "10",
+            "sugar": "0.6",
+            "salt": "0.51",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 22.0,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 13,
+              "position": 13,
+              "desc-short": "4",
+              "desc": "Fisch"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "7",
+              "desc": "Milch, Laktose"
+             },
+             {
+              "code": 18,
+              "position": 18,
+              "desc-short": "9",
+              "desc": "Sellerie"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "Binnenfisch.",
+              "desc": "Binnenfischerei",
+              "origin-array": [
+               {
+                "code": 298,
+                "position": 298,
+                "desc-short": "SWE",
+                "desc": "Schweden"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "2.40",
+            "eco-score": {
+             "code": 11,
+             "position": 11,
+             "desc-short": "D",
+             "desc": "ECO Score D"
+            },
+            "energy-outdated": "94"
+           }
+          },
+          {
+           "name": "Favorite",
+           "meal": {
+            "line-id": 83326,
+            "name": "PAD THAI TALAY",
+            "description": "Gebratene Reisnudeln | Crevetten | Tamarindensauce | Ei |\nThai-Schnittlauch | Karottenstreifen |\nErdnüsse | ..",
+            "energy": "433",
+            "protein": "10",
+            "fat": "4.0",
+            "saturated-fatty-acids": "0.7",
+            "carbohydrates": "6.0",
+            "sugar": "2.3",
+            "salt": "0.57",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 3.2,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "Fisch",
+              "desc": "Fisch"
+             },
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Fleisch",
+              "desc": "Fleisch"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "2",
+              "desc": "Krebstiere"
+             },
+             {
+              "code": 12,
+              "position": 12,
+              "desc-short": "3",
+              "desc": "Ei"
+             },
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "5",
+              "desc": "Erdnüsse"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             }
+            ],
+            "meat-type-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Huhn",
+              "desc": "Huhn",
+              "origin-array": [
+               {
+                "code": 143,
+                "position": 1,
+                "desc-short": "CHE",
+                "desc": "Schweiz"
+               }
+              ]
+             }
+            ],
+            "fishing-method-array": [
+             {
+              "code": 11,
+              "position": 11,
+              "desc-short": "Zucht",
+              "desc": "Zucht",
+              "origin-array": [
+               {
+                "code": 347,
+                "position": 347,
+                "desc-short": "VNM",
+                "desc": "Vietnam"
+               }
+              ]
+             }
+            ],
+            "carbon-dioxide-eq": "0.80",
+            "eco-score": {
+             "code": 9,
+             "position": 9,
+             "desc-short": "C-",
+             "desc": "ECO Score C-"
+            },
+            "energy-outdated": "103"
+           }
+          },
+          {
+           "name": "vitality",
+           "meal": {
+            "line-id": 83327,
+            "name": "Falafel Bowl",
+            "description": "Mini Falafel, Limetten Dip, Quinoa, Mango, Edamame, Chili Öl, Minze",
+            "energy": "773",
+            "protein": "5.6",
+            "fat": "7.8",
+            "saturated-fatty-acids": "0.9",
+            "carbohydrates": "15",
+            "sugar": "4.6",
+            "salt": "0.42",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 14.9,
+              "customer-group-code": 14,
+              "customer-group-position": 14,
+              "customer-group-desc": "Alle Besucher",
+              "customer-group-desc-short": "Alle"
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             }
+            ],
+            "allergen-array": [
+             {
+              "code": 10,
+              "position": 10,
+              "desc-short": "1",
+              "desc": "Gluten"
+             },
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "6",
+              "desc": "Soja"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "8",
+              "desc": "Schalenfrüchte"
+             },
+             {
+              "code": 19,
+              "position": 19,
+              "desc-short": "10",
+              "desc": "Senf"
+             },
+             {
+              "code": 20,
+              "position": 20,
+              "desc-short": "11",
+              "desc": "Sesam"
+             },
+             {
+              "code": 21,
+              "position": 21,
+              "desc-short": "12",
+              "desc": "Sulfite"
+             }
+            ],
+            "carbon-dioxide-eq": "1.60",
+            "eco-score": {
+             "code": 9,
+             "position": 9,
+             "desc-short": "C-",
+             "desc": "ECO Score C-"
+            },
+            "energy-outdated": "185"
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3907,
+   "facility-id": 20,
+   "valid-from": "2026-12-21",
+   "valid-to": "2026-12-27",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "11:00",
+       "time-to": "14:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag",
+         "time-from": "11:00",
+         "time-to": "14:00",
+         "line-array": [
+          {
+           "name": "FRESH ISLAND",
+           "meal": {
+            "line-id": 83328,
+            "name": "Salat Buffet",
+            "description": "Frisches Salatangebot mit saisonalen und regionalen Spezialitäten",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 6
+            }
+           ]
+          },
+          {
+           "name": "POWER KITCHEN",
+           "meal": {
+            "line-id": 83329,
+            "name": "Protein Buffet",
+            "description": "Kreiere Dir Deinen eigenen Protein-Teller Frisch, ausgewogen und sättigend",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            }
+           ]
+          },
+          {
+           "name": "GLOBETROTTER",
+           "meal": {
+            "line-id": 83330,
+            "name": "Warmes Buffet",
+            "description": "Alle nationalen und internationalen Klassiker mit saisonalem Gemüse",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "11:00",
+       "time-to": "14:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag",
+         "time-from": "11:00",
+         "time-to": "14:00",
+         "line-array": [
+          {
+           "name": "FRESH ISLAND",
+           "meal": {
+            "line-id": 83337,
+            "name": "Salat Buffet",
+            "description": "Frisches Salatangebot mit saisonalen und regionalen Spezialitäten",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 6
+            }
+           ]
+          },
+          {
+           "name": "POWER KITCHEN",
+           "meal": {
+            "line-id": 83338,
+            "name": "Protein Buffet",
+            "description": "Kreiere Dir Deinen eigenen Protein-Teller Frisch, ausgewogen und sättigend",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            }
+           ]
+          },
+          {
+           "name": "GLOBETROTTER",
+           "meal": {
+            "line-id": 83339,
+            "name": "Warmes Buffet",
+            "description": "Alle nationalen und internationalen Klassiker mit saisonalem Gemüse",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "11:00",
+       "time-to": "14:00",
+       "meal-time-array": [
+        {
+         "name": "Mittag",
+         "time-from": "11:00",
+         "time-to": "14:00",
+         "line-array": [
+          {
+           "name": "FRESH ISLAND",
+           "meal": {
+            "line-id": 83340,
+            "name": "Salat Buffet",
+            "description": "Frisches Salatangebot mit saisonalen und regionalen Spezialitäten",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 6
+            }
+           ]
+          },
+          {
+           "name": "POWER KITCHEN",
+           "meal": {
+            "line-id": 83341,
+            "name": "Protein Buffet",
+            "description": "Kreiere Dir Deinen eigenen Protein-Teller Frisch, ausgewogen und sättigend",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             },
+             {
+              "code": 16,
+              "position": 16,
+              "desc-short": "Vegan",
+              "desc": "Vegan"
+             },
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 7
+            }
+           ]
+          },
+          {
+           "name": "GLOBETROTTER",
+           "meal": {
+            "line-id": 83342,
+            "name": "Warmes Buffet",
+            "description": "Alle nationalen und internationalen Klassiker mit saisonalem Gemüse",
+            "price-unit-code": 11,
+            "price-unit-desc": "100 g",
+            "price-unit-desc-short": "100 g",
+            "meal-price-array": [
+             {
+              "price": 2.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 2.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 3.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 17,
+              "position": 17,
+              "desc-short": "Vegetarisch",
+              "desc": "Vegetarisch"
+             }
+            ]
+           },
+           "line-counter-monitor-array": [
+            {
+             "counter-monitor-no": 8
+            },
+            {
+             "counter-monitor-no": 9
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do"
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr"
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3908,
+   "facility-id": 20,
+   "valid-from": "2026-12-28",
+   "valid-to": "2027-01-03",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo"
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di"
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi"
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do"
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr"
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3909,
+   "facility-id": 28,
+   "valid-from": "2027-01-04",
+   "valid-to": "2027-01-10",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3910,
+   "facility-id": 28,
+   "valid-from": "2027-01-11",
+   "valid-to": "2027-01-17",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3911,
+   "facility-id": 28,
+   "valid-from": "2027-01-18",
+   "valid-to": "2027-01-24",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3912,
+   "facility-id": 28,
+   "valid-from": "2027-01-25",
+   "valid-to": "2027-01-31",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "15:00",
+       "meal-time-array": [
+        {
+         "name": "Mittagessen",
+         "time-from": "11:30",
+         "time-to": "13:30",
+         "line-array": [
+          {
+           "name": "PASTA OF THE DAY"
+          },
+          {
+           "name": "PLANTS & MORE"
+          },
+          {
+           "name": "CLASSIC FLAVOUR"
+          },
+          {
+           "name": "WEEKLY BOWL"
           }
          ]
         }

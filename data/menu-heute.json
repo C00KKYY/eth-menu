@@ -33,31 +33,8 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "grill",
-     "menue": "Bacon Cheddar King",
-     "beschreibung": "Rindsburger  | Brioche Bun | Cheddar | Bacon | Smoky Relish | Steak House Pommes",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 12.5
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 15.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 18.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Mini Samosas",
+     "menue": "Samosas oder Frühlingsrollen",
      "beschreibung": "Biryani Couscous | Karotten | Blumenkohl | Zucchetti | Broccoli | Peperoni | Gurken Raita",
      "klasse": [
       "Vegan"
@@ -125,7 +102,7 @@
      "zeit": "Mittagessen",
      "linie": "pizza mamma mia",
      "menue": "Pizza Rusticana",
-     "beschreibung": "Tomaten | Mozzarella | Austernpilze | Ricotta | Rucola | Salat oder Lemonade",
+     "beschreibung": "Tomaten | Mozzarella | Austernpilze | Ricotta | Salat oder Lemonade",
      "klasse": [
       "Vegetarisch"
      ],
@@ -247,8 +224,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Erbsenprotein Burger",
-     "beschreibung": "Sesam-Bun | Eisberg | Rotkabis | Tomaten | Apfel-BBQ Sauce | Pommes Frites",
+     "menue": "Veganer Hot-Dog",
+     "beschreibung": "Eisberg | Rotkabis | Zwiebeln | Röstzwiebeln | BBQ Sauce | Wedges",
      "klasse": [
       "Vegan"
      ],
