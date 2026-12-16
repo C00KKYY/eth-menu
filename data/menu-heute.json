@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-14",
- "erzeugt": "2026-12-14",
+ "datum": "2026-12-16",
+ "erzeugt": "2026-12-16",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,8 +11,8 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Chicken Nuggets",
-     "beschreibung": "Orangensauce | Gewürzreis | Ras el Hanout | Sultaninen | Mandeln",
+     "menue": "Kreolisches Curry",
+     "beschreibung": "Poulet | Currysauce | Peperoni | Basmatireis | Kabis | Mango | Karotten",
      "klasse": [
       "Fleisch"
      ],
@@ -33,11 +33,34 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "green daily",
-     "menue": "Gemüsesticks",
-     "beschreibung": "Fregola | Zucchetti | Cicorino Rosso | Baumnüssen",
+     "linie": "grill",
+     "menue": "Bacon Cheddar King",
+     "beschreibung": "Rindsburger  | Brioche Bun | Cheddar | Bacon | Smoky Relish | Steak House Pommes",
      "klasse": [
-      "Vegetarisch"
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 12.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 15.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 18.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "green daily",
+     "menue": "Mini Samosas",
+     "beschreibung": "Biryani Couscous | Karotten | Blumenkohl | Zucchetti | Broccoli | Peperoni | Gurken Raita",
+     "klasse": [
+      "Vegan"
      ],
      "preise": [
       {
@@ -101,10 +124,10 @@
     {
      "zeit": "Mittagessen",
      "linie": "pizza mamma mia",
-     "menue": "Pizza Prosciutto e Salami",
-     "beschreibung": "Tomatensauce | Mozzarella | Prosciutto | Salami | Salat oder Lemonade",
+     "menue": "Pizza Rusticana",
+     "beschreibung": "Tomaten | Mozzarella | Austernpilze | Ricotta | Rucola | Salat oder Lemonade",
      "klasse": [
-      "Fleisch"
+      "Vegetarisch"
      ],
      "preise": [
       {
@@ -124,10 +147,10 @@
     {
      "zeit": "Mittagessen",
      "linie": "pasta classica",
-     "menue": "Gnocchetti al tonno",
-     "beschreibung": "Tomatensauce | Tuna | Kapern | Reibkäse | Salat oder Lemonade",
+     "menue": "Greek Manestra",
+     "beschreibung": "Kritharaki Teigwaren | Rindsbolognese | Reibkäse | Feta | Salat oder Lemonade",
      "klasse": [
-      "Fisch"
+      "Fleisch"
      ],
      "preise": [
       {
@@ -147,10 +170,10 @@
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Shirataki Noodless",
-     "beschreibung": "Planted Steak Cuts | Karotten | Auberginen | Bohnen | Jung Spinat",
+     "menue": "Tteokbokki",
+     "beschreibung": "Koreanische Reiskuchen | Gochujang-Sauce | Frühlingszwiebeln | Sesam | Mariniertes Ei | Gurkensalat",
      "klasse": [
-      "Vegan"
+      "Vegetarisch"
      ],
      "preise": [
       {
@@ -178,8 +201,8 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Cevapcici",
-     "beschreibung": "Ajvar | Pommes Frites | Salat oder Homemade-Getränk",
+     "menue": "Hörnli & Gehacktes",
+     "beschreibung": "Rindshackfleisch | Apfelmus oder Salat",
      "klasse": [
       "Fleisch"
      ],
@@ -201,10 +224,9 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Linguine & Pilz-Stroganoff",
-     "beschreibung": "Reibkäse | Salat oder Homemade-Getränk",
+     "menue": "Spätzli & Pilzrahmsauce",
+     "beschreibung": "Salat oder Homemade-Getränke",
      "klasse": [
-      "Pasta",
       "Vegetarisch"
      ],
      "preise": [
@@ -225,8 +247,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Planted-Hacksteak",
-     "beschreibung": "Zwiebelsauce | Broccoli | Polenta",
+     "menue": "Erbsenprotein Burger",
+     "beschreibung": "Sesam-Bun | Eisberg | Rotkabis | Tomaten | Apfel-BBQ Sauce | Pommes Frites",
      "klasse": [
       "Vegan"
      ],
@@ -248,33 +270,33 @@
     {
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
-     "menue": "Saltimbocca & Safranrisotto",
-     "beschreibung": "Braten-Jus | Wurzelgemüse",
+     "menue": "Poulet-Cordon Bleu-Greyerzer Art",
+     "beschreibung": "Karotten | Pommes Frites | Ketchup | Zitrone",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 11.5
+       "preis": 12.5
       },
       {
        "gruppe": "Interne",
-       "preis": 14.5
+       "preis": 15.5
       },
       {
        "gruppe": "Extern",
-       "preis": 17.5
+       "preis": 18.5
       }
      ]
     },
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Crevetten & Sweet-Chilisauce",
+     "menue": "Beef-Gyudon",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
-      "Fisch"
+      "Fleisch"
      ],
      "preise": [
       {
@@ -294,7 +316,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Chana Masala",
+     "menue": "Palak Paneer",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"
