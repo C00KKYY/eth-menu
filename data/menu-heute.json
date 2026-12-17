@@ -125,7 +125,7 @@
      "zeit": "Mittagessen",
      "linie": "pizza mamma mia",
      "menue": "Pizza Rusticana",
-     "beschreibung": "Tomaten | Mozzarella | Austernpilze | Ricotta | Rucola | Salat oder Lemonade",
+     "beschreibung": "Tomaten | Mozzarella | Austernpilze | Ricotta | Salat oder Lemonade",
      "klasse": [
       "Vegetarisch"
      ],
@@ -202,7 +202,7 @@
      "zeit": "Mittag",
      "linie": "MEATWORKS",
      "menue": "Poulet-Piccata",
-     "beschreibung": "Tomatensauce | Risotto | Salat oder Homemade-Getränk",
+     "beschreibung": "Tomatensauce | Risotto | Zucchetti",
      "klasse": [
       "Fleisch"
      ],
@@ -225,7 +225,7 @@
      "zeit": "Mittag",
      "linie": "VEGI",
      "menue": "Ravioli alla Verdura",
-     "beschreibung": "Kürbiskernen | Federkohl | Pesto | Reibkäse | Salat oder Homemade-Getränk",
+     "beschreibung": "Kürbiskernen-Petersilien Pesto | Reibkäse | Salat oder Homemade-Getränk",
      "klasse": [
       "Vegetarisch"
      ],
@@ -247,7 +247,7 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Open Shawarma & Planted Kebap",
+     "menue": "Open Shawarma - Planted Kebap",
      "beschreibung": "Eisberg | Karotten | Rotkabis | Pommes Frites | Joghurt-Sauce",
      "klasse": [
       "Vegan"
@@ -278,22 +278,22 @@
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 11.5
+       "preis": 12.5
       },
       {
        "gruppe": "Interne",
-       "preis": 14.5
+       "preis": 15.5
       },
       {
        "gruppe": "Extern",
-       "preis": 17.5
+       "preis": 18.5
       }
      ]
     },
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Yellow-Pork Curry",
+     "menue": "Green-Pork Curry",
      "beschreibung": "Jasminreis | Asia Gemüse",
      "klasse": [
       "Fleisch"
