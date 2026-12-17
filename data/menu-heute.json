@@ -33,29 +33,6 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "grill",
-     "menue": "Weihnachts- Special",
-     "beschreibung": "Kalbs - Schulterbraten | Rotweinjus | Wurzelgemüse | Lyoner Kartoffeln",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 13.5
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 16.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 19.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
      "linie": "green daily",
      "menue": "Blumenkohl Tempura",
      "beschreibung": "Blumenkohl | Quinoa | Kichererbsen | Kale | Curry Mango Dip | Kürbiskernen",
@@ -148,7 +125,7 @@
      "zeit": "Mittagessen",
      "linie": "pasta classica vegi",
      "menue": "Carbonara di zucchine",
-     "beschreibung": "Fusilli Integrale | Zucchini | Cremesauce | Vegane Reibkäse | geräucherter Tofu | Salat oder Lemonade",
+     "beschreibung": "Hörnli | Zucchini | Cremesauce | Vegane Reibkäse | geräucherter Tofu | Salat oder Lemonade",
      "klasse": [
       "Vegan"
      ],

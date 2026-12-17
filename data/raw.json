@@ -24692,88 +24692,35 @@
            "name": "grill",
            "meal": {
             "line-id": 82824,
-            "name": "Weihnachts- Special",
-            "description": "Kalbs - Schulterbraten | Rotweinjus | Wurzelgemüse | Lyoner Kartoffeln",
-            "energy": "370",
-            "protein": "5.9",
-            "fat": "3.5",
-            "saturated-fatty-acids": "0.5",
-            "carbohydrates": "6.7",
-            "sugar": "1.6",
-            "salt": "0.58",
+            "name": "Ausverkauft",
+            "description": "Dieses Gericht ist bereits ausverkauft",
             "price-unit-code": 10,
             "price-unit-desc": "Portion",
             "price-unit-desc-short": "Portion",
             "meal-price-array": [
              {
-              "price": 13.5,
+              "price": 0.0,
               "customer-group-code": 10,
               "customer-group-position": 10,
               "customer-group-desc": "Studierende",
               "customer-group-desc-short": "Stud."
              },
              {
-              "price": 16.5,
+              "price": 0.0,
               "customer-group-code": 11,
               "customer-group-position": 11,
               "customer-group-desc": "Interne",
               "customer-group-desc-short": "Int."
              },
              {
-              "price": 19.5,
+              "price": 0.0,
               "customer-group-code": 13,
               "customer-group-position": 13,
               "customer-group-desc": "Extern",
               "customer-group-desc-short": "Ext."
              }
             ],
-            "meal-class-array": [
-             {
-              "code": 11,
-              "position": 11,
-              "desc-short": "Fleisch",
-              "desc": "Fleisch"
-             }
-            ],
-            "allergen-array": [
-             {
-              "code": 18,
-              "position": 18,
-              "desc-short": "9",
-              "desc": "Sellerie"
-             },
-             {
-              "code": 21,
-              "position": 21,
-              "desc-short": "12",
-              "desc": "Sulfite"
-             }
-            ],
-            "meat-type-array": [
-             {
-              "code": 11,
-              "position": 11,
-              "desc-short": "Kalb",
-              "desc": "Kalb",
-              "origin-array": [
-               {
-                "code": 143,
-                "position": 1,
-                "desc-short": "CHE",
-                "desc": "Schweiz"
-               }
-              ]
-             }
-            ],
-            "carbon-dioxide-eq": "6.30",
-            "eco-score": {
-             "code": 11,
-             "position": 11,
-             "desc-short": "D",
-             "desc": "ECO Score D"
-            },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80491",
-            "energy-outdated": "88"
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80508"
            },
            "line-counter-monitor-array": [
             {
@@ -25095,7 +25042,7 @@
            "meal": {
             "line-id": 82829,
             "name": "Carbonara di zucchine",
-            "description": "Fusilli Integrale | Zucchini | Cremesauce | Vegane Reibkäse | geräucherter Tofu | Salat oder Lemonade",
+            "description": "Hörnli | Zucchini | Cremesauce | Vegane Reibkäse | geräucherter Tofu | Salat oder Lemonade",
             "energy": "565",
             "protein": "4.8",
             "fat": "3.9",
@@ -65081,6 +65028,67 @@
        ]
       }
      ]
+    },
+    {
+     "day-of-week-code": 6,
+     "day-of-week-desc": "Samstag",
+     "day-of-week-desc-short": "Sa"
+    },
+    {
+     "day-of-week-code": 7,
+     "day-of-week-desc": "Sonntag",
+     "day-of-week-desc-short": "So"
+    }
+   ]
+  },
+  {
+   "weekly-rota-id": 3930,
+   "facility-id": 12,
+   "valid-from": "2026-12-21",
+   "valid-to": "2026-12-27",
+   "day-of-week-array": [
+    {
+     "day-of-week-code": 1,
+     "day-of-week-desc": "Montag",
+     "day-of-week-desc-short": "Mo",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "14:00"
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 2,
+     "day-of-week-desc": "Dienstag",
+     "day-of-week-desc-short": "Di",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "14:00"
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 3,
+     "day-of-week-desc": "Mittwoch",
+     "day-of-week-desc-short": "Mi",
+     "opening-hour-array": [
+      {
+       "time-from": "08:00",
+       "time-to": "12:00"
+      }
+     ]
+    },
+    {
+     "day-of-week-code": 4,
+     "day-of-week-desc": "Donnerstag",
+     "day-of-week-desc-short": "Do"
+    },
+    {
+     "day-of-week-code": 5,
+     "day-of-week-desc": "Freitag",
+     "day-of-week-desc-short": "Fr"
     },
     {
      "day-of-week-code": 6,
