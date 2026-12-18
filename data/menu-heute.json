@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-17",
- "erzeugt": "2026-12-17",
+ "datum": "2026-12-18",
+ "erzeugt": "2026-12-18",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,10 +11,10 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Gyros Stifado",
-     "beschreibung": "Gyros Pork | Kartoffeln | Peperoni | Wurzelgemüse | Tzatziki | Pitabrot",
+     "menue": "Gamberoni al limone",
+     "beschreibung": "Tagliatelle | Riesencrevetten | Zitronensauce | Reibkäse | Salat",
      "klasse": [
-      "Fleisch"
+      "Fisch"
      ],
      "preise": [
       {
@@ -33,11 +33,34 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "green daily",
-     "menue": "Blumenkohl Tempura",
-     "beschreibung": "Blumenkohl | Quinoa | Kichererbsen | Kale | Curry Mango Dip | Kürbiskernen",
+     "linie": "grill",
+     "menue": "Truthahn Piccata",
+     "beschreibung": "Tomatensauce | Safran Risotto | Broccoli",
      "klasse": [
-      "Vegetarisch"
+      "Fleisch"
+     ],
+     "preise": [
+      {
+       "gruppe": "Studierende",
+       "preis": 11.5
+      },
+      {
+       "gruppe": "Interne",
+       "preis": 14.5
+      },
+      {
+       "gruppe": "Extern",
+       "preis": 17.5
+      }
+     ]
+    },
+    {
+     "zeit": "Mittagessen",
+     "linie": "green daily",
+     "menue": "Rotes Thai Curry",
+     "beschreibung": "Tofu | Karotten | Broccoli | Peperoni | Erdnüssen | Basmatireis | Linsen | Quinoa",
+     "klasse": [
+      "Vegan"
      ],
      "preise": [
       {
@@ -100,57 +123,34 @@
     },
     {
      "zeit": "Mittagessen",
-     "linie": "pizza mamma mia",
-     "menue": "Pizza Rusticana",
-     "beschreibung": "Tomaten | Mozzarella | Austernpilze | Ricotta | Salat oder Lemonade",
+     "linie": "pasta classica",
+     "menue": "Älplermagronen mit Kürbis & Speck",
+     "beschreibung": "Rahm | Kartoffeln | Röstzwiebeln | Salat oder Lemonade",
      "klasse": [
-      "Vegetarisch"
+      "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 11.5
+       "preis": 8.5
       },
       {
        "gruppe": "Interne",
-       "preis": 14.5
+       "preis": 12.5
       },
       {
        "gruppe": "Extern",
-       "preis": 17.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
-     "linie": "pasta classica vegi",
-     "menue": "Carbonara di zucchine",
-     "beschreibung": "Hörnli | Zucchini | Cremesauce | Vegane Reibkäse | geräucherter Tofu | Salat oder Lemonade",
-     "klasse": [
-      "Vegan"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 7.0
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 11.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 14.5
+       "preis": 15.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Tortelloni Quattro Formaggi",
-     "beschreibung": "Tortelloni | Käse | Bergkräutersauce | Twister- Kartoffeln | Speck Chips | Salat oder Lemonade",
+     "menue": "Casarecce bufala e pomodoro",
+     "beschreibung": "Tomatensugo | Büffelmozzarella | Bunte Sprossen | Reibkäse | Salat oder Lemonade",
      "klasse": [
-      "Fleisch"
+      "Vegetarisch"
      ],
      "preise": [
       {
@@ -178,10 +178,10 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Poulet-Piccata",
-     "beschreibung": "Tomatensauce | Risotto | Zucchetti",
+     "menue": "Kibbeling im Backteig",
+     "beschreibung": "Dill-Mayo | Brätler | Spinat",
      "klasse": [
-      "Fleisch"
+      "Fisch"
      ],
      "preise": [
       {
@@ -201,8 +201,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Ravioli alla Verdura",
-     "beschreibung": "Kürbiskernen-Petersilien Pesto | Reibkäse | Salat oder Homemade-Getränk",
+     "menue": "Vegi Nuggets",
+     "beschreibung": "Pommes Frites | Cocktail Sauce | Salat oder Homemade-Getränk",
      "klasse": [
       "Vegetarisch"
      ],
@@ -224,8 +224,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGAN",
-     "menue": "Open Shawarma - Planted Kebap",
-     "beschreibung": "Eisberg | Karotten | Rotkabis | Pommes Frites | Joghurt-Sauce",
+     "menue": "Randen-Falafel",
+     "beschreibung": "Zimt-Cashew Couscous | Blumenkohl | Hummus",
      "klasse": [
       "Vegan"
      ],
@@ -247,31 +247,31 @@
     {
      "zeit": "Mittag",
      "linie": "SOUL FOOD",
-     "menue": "Rindskopf-Bäggli",
-     "beschreibung": "Orangen-Lebkuchen Sauce | Kartoffel-Gratin | Broccoli",
+     "menue": "Pulled Pork",
+     "beschreibung": "Loaded Sweet Potatoes | Röstzwiebeln | Cranberrys | Apfel-Rotkabis Slaw",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 12.5
+       "preis": 10.5
       },
       {
        "gruppe": "Interne",
-       "preis": 15.5
+       "preis": 13.5
       },
       {
        "gruppe": "Extern",
-       "preis": 18.5
+       "preis": 16.5
       }
      ]
     },
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Green-Pork Curry",
-     "beschreibung": "Jasminreis | Asia Gemüse",
+     "menue": "Crispy Chicken",
+     "beschreibung": "Katsu-Sauce | Jasmin Reis | Wok-Gemüse",
      "klasse": [
       "Fleisch"
      ],
@@ -293,8 +293,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Fried Noodles & Gyoza",
-     "beschreibung": "Asia-Gemüse",
+     "menue": "Gemüse-Kokoscurry",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"
      ],

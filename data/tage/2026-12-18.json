@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-18",
- "erzeugt": "2026-12-17",
+ "erzeugt": "2026-12-18",
  "mensen": [
   {
    "facility_id": 19,
@@ -179,7 +179,7 @@
      "zeit": "Mittag",
      "linie": "MEATWORKS",
      "menue": "Kibbeling im Backteig",
-     "beschreibung": "Dill-Mayo | Salzkartoffeln | Spinat",
+     "beschreibung": "Dill-Mayo | Brätler | Spinat",
      "klasse": [
       "Fisch"
      ],
@@ -225,7 +225,7 @@
      "zeit": "Mittag",
      "linie": "VEGAN",
      "menue": "Randen-Falafel",
-     "beschreibung": "Zimt-Cashew | Couscous | Blumenkohl | Hummus",
+     "beschreibung": "Zimt-Cashew Couscous | Blumenkohl | Hummus",
      "klasse": [
       "Vegan"
      ],
@@ -293,7 +293,7 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Gemüse-Mango Kokoscurry",
+     "menue": "Gemüse-Kokoscurry",
      "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"
