@@ -1,11 +1,11 @@
 {
- "datum": "2026-12-12",
- "erzeugt": "2026-12-12",
+ "datum": "2027-01-03",
+ "erzeugt": "2026-12-20",
  "mensen": [
   {
    "facility_id": 19,
    "name": "food market (HPR)",
-   "status": "geschlossen",
+   "status": "unbekannt",
    "offen": false,
    "menues": []
   },
@@ -19,7 +19,7 @@
   {
    "facility_id": 14,
    "name": "Alumni quattro Lounge (HIL)",
-   "status": "geschlossen",
+   "status": "unbekannt",
    "offen": false,
    "menues": []
   },
