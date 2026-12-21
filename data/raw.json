@@ -19063,7 +19063,7 @@
              "desc-short": "B",
              "desc": "ECO Score B"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80518",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80560",
             "energy-outdated": "127"
            }
           },
@@ -19157,7 +19157,7 @@
              "desc-short": "C",
              "desc": "ECO Score C"
             },
-            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80519",
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80561",
             "energy-outdated": "119"
            }
           }
@@ -23011,7 +23011,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80551"
            },
            "line-counter-monitor-array": [
             {
@@ -23070,7 +23071,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80552"
            },
            "line-counter-monitor-array": [
             {
@@ -23117,7 +23119,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80553"
            },
            "line-counter-monitor-array": [
             {
@@ -23199,7 +23202,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80554"
            },
            "line-counter-monitor-array": [
             {
@@ -23258,7 +23262,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80555"
            },
            "line-counter-monitor-array": [
             {
@@ -23305,7 +23310,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80556"
            },
            "line-counter-monitor-array": [
             {
@@ -23387,7 +23393,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80557"
            },
            "line-counter-monitor-array": [
             {
@@ -23446,7 +23453,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80558"
            },
            "line-counter-monitor-array": [
             {
@@ -23493,7 +23501,8 @@
               "desc-short": "Vegetarisch",
               "desc": "Vegetarisch"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80559"
            },
            "line-counter-monitor-array": [
             {
@@ -34588,24 +34597,12 @@
     {
      "day-of-week-code": 2,
      "day-of-week-desc": "Dienstag",
-     "day-of-week-desc-short": "Di",
-     "opening-hour-array": [
-      {
-       "time-from": "08:00",
-       "time-to": "14:00"
-      }
-     ]
+     "day-of-week-desc-short": "Di"
     },
     {
      "day-of-week-code": 3,
      "day-of-week-desc": "Mittwoch",
-     "day-of-week-desc-short": "Mi",
-     "opening-hour-array": [
-      {
-       "time-from": "08:00",
-       "time-to": "12:00"
-      }
-     ]
+     "day-of-week-desc-short": "Mi"
     },
     {
      "day-of-week-code": 4,
