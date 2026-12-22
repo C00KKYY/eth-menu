@@ -2925,7 +2925,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80562"
            }
           },
           {
@@ -2992,7 +2993,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80563"
            }
           },
           {
@@ -3057,7 +3059,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80564"
            }
           },
           {
@@ -3244,7 +3247,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80565"
            }
           },
           {
@@ -3311,7 +3315,8 @@
               "desc-short": "12",
               "desc": "Sulfite"
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80566"
            }
           },
           {
@@ -3376,7 +3381,8 @@
                }
               ]
              }
-            ]
+            ],
+            "image-url": "https://idapps.ethz.ch/cookpit-pub-services/v1/images/80567"
            }
           },
           {
@@ -3902,6 +3908,48 @@
             ],
             "energy-outdated": "0.0"
            }
+          },
+          {
+           "name": "TAGESSUPPE",
+           "meal": {
+            "line-id": 83685,
+            "name": "Tagessuppe",
+            "description": "Probieren Sie unsere hausgemachte Tagessuppe!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 4.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 4.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 5.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Suppe",
+              "desc": "Suppe"
+             }
+            ]
+           }
           }
          ]
         },
@@ -4183,6 +4231,48 @@
              "desc": "ECO Score B"
             },
             "energy-outdated": "104"
+           }
+          },
+          {
+           "name": "POLY-BOWLS",
+           "meal": {
+            "line-id": 83686,
+            "name": "Poly-Bowls",
+            "description": "Täglich frisch zubereitet – wahlweise mit Fleisch oder vegetarisch. \nFrisch, leicht, lecker!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 9.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 13.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             }
+            ]
            }
           }
          ]
@@ -4610,6 +4700,48 @@
             ],
             "energy-outdated": "0.0"
            }
+          },
+          {
+           "name": "TAGESSUPPE",
+           "meal": {
+            "line-id": 83687,
+            "name": "Tagessuppe",
+            "description": "Probieren Sie unsere hausgemachte Tagessuppe!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 4.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 4.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 5.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Suppe",
+              "desc": "Suppe"
+             }
+            ]
+           }
           }
          ]
         },
@@ -4891,6 +5023,48 @@
              "desc": "ECO Score B-"
             },
             "energy-outdated": "130"
+           }
+          },
+          {
+           "name": "POLY-BOWLS",
+           "meal": {
+            "line-id": 83688,
+            "name": "Poly-Bowls",
+            "description": "Täglich frisch zubereitet – wahlweise mit Fleisch oder vegetarisch. \nFrisch, leicht, lecker!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 9.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 13.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             }
+            ]
            }
           }
          ]
@@ -5302,6 +5476,48 @@
             ],
             "energy-outdated": "0.0"
            }
+          },
+          {
+           "name": "TAGESSUPPE",
+           "meal": {
+            "line-id": 83689,
+            "name": "Tagessuppe",
+            "description": "Probieren Sie unsere hausgemachte Tagessuppe!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 4.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 4.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 5.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Suppe",
+              "desc": "Suppe"
+             }
+            ]
+           }
           }
          ]
         },
@@ -5585,6 +5801,48 @@
              "desc": "ECO Score C+"
             },
             "energy-outdated": "126"
+           }
+          },
+          {
+           "name": "POLY-BOWLS",
+           "meal": {
+            "line-id": 83690,
+            "name": "Poly-Bowls",
+            "description": "Täglich frisch zubereitet – wahlweise mit Fleisch oder vegetarisch. \nFrisch, leicht, lecker!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 9.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 13.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             }
+            ]
            }
           }
          ]
@@ -6018,6 +6276,48 @@
             ],
             "energy-outdated": "0.0"
            }
+          },
+          {
+           "name": "TAGESSUPPE",
+           "meal": {
+            "line-id": 83691,
+            "name": "Tagessuppe",
+            "description": "Probieren Sie unsere hausgemachte Tagessuppe!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 4.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 4.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 5.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Suppe",
+              "desc": "Suppe"
+             }
+            ]
+           }
           }
          ]
         },
@@ -6281,6 +6581,48 @@
              "desc": "ECO Score D"
             },
             "energy-outdated": "118"
+           }
+          },
+          {
+           "name": "POLY-BOWLS",
+           "meal": {
+            "line-id": 83692,
+            "name": "Poly-Bowls",
+            "description": "Täglich frisch zubereitet – wahlweise mit Fleisch oder vegetarisch. \nFrisch, leicht, lecker!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 9.5,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 11.5,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 13.5,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 14,
+              "position": 14,
+              "desc-short": "Salat",
+              "desc": "Salat"
+             }
+            ]
            }
           }
          ]
@@ -6717,6 +7059,48 @@
              }
             ],
             "energy-outdated": "0.0"
+           }
+          },
+          {
+           "name": "TAGESSUPPE",
+           "meal": {
+            "line-id": 83693,
+            "name": "Tagessuppe",
+            "description": "Probieren Sie unsere hausgemachte Tagessuppe!",
+            "price-unit-code": 10,
+            "price-unit-desc": "Portion",
+            "price-unit-desc-short": "Portion",
+            "meal-price-array": [
+             {
+              "price": 4.9,
+              "customer-group-code": 10,
+              "customer-group-position": 10,
+              "customer-group-desc": "Studierende",
+              "customer-group-desc-short": "Stud."
+             },
+             {
+              "price": 4.9,
+              "customer-group-code": 11,
+              "customer-group-position": 11,
+              "customer-group-desc": "Interne",
+              "customer-group-desc-short": "Int."
+             },
+             {
+              "price": 5.4,
+              "customer-group-code": 13,
+              "customer-group-position": 13,
+              "customer-group-desc": "Extern",
+              "customer-group-desc-short": "Ext."
+             }
+            ],
+            "meal-class-array": [
+             {
+              "code": 15,
+              "position": 15,
+              "desc-short": "Suppe",
+              "desc": "Suppe"
+             }
+            ]
            }
           }
          ]
