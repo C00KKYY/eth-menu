@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-15",
- "erzeugt": "2026-12-14",
+ "datum": "2027-01-06",
+ "erzeugt": "2026-12-23",
  "mensen": [
   {
    "facility_id": 19,
@@ -11,8 +11,8 @@
     {
      "zeit": "Mittagessen",
      "linie": "fire",
-     "menue": "Szegediner Gulasch",
-     "beschreibung": "Schweinsvoressen | Sauerkraut | Paprikarahmsauce |  Spätzli",
+     "menue": "Panang Chicken Curry",
+     "beschreibung": "Poulet | Panang Curry | Asiagemüse | Jasminreis |",
      "klasse": [
       "Fleisch"
      ],
@@ -34,33 +34,33 @@
     {
      "zeit": "Mittagessen",
      "linie": "grill",
-     "menue": "Poulet Frühlingsrollen",
-     "beschreibung": "Sweet-Chili Sauce | Gebratener Reis",
+     "menue": "Bacon Cheddar King",
+     "beschreibung": "Rindsburger  | Brioche Bun | Cheddar | Bacon | Smoky Relish | Steak House Pommes",
      "klasse": [
       "Fleisch"
      ],
      "preise": [
       {
        "gruppe": "Studierende",
-       "preis": 11.5
+       "preis": 12.5
       },
       {
        "gruppe": "Interne",
-       "preis": 14.5
+       "preis": 15.5
       },
       {
        "gruppe": "Extern",
-       "preis": 17.5
+       "preis": 18.5
       }
      ]
     },
     {
      "zeit": "Mittagessen",
      "linie": "green daily",
-     "menue": "Rösti mit Spiegelei",
-     "beschreibung": "Rösti | Spiegelei | Champignons | Grill Tomate | BBQ- Bohnen",
+     "menue": "Mini Samosas",
+     "beschreibung": "Biryani Couscous | Karotten | Blumenkohl | Zucchetti | Broccoli | Peperoni | Gurken Raita",
      "klasse": [
-      "Vegetarisch"
+      "Vegan"
      ],
      "preise": [
       {
@@ -102,55 +102,9 @@
      "zeit": "Mittagessen",
      "linie": "pizza classica",
      "menue": "Pizza Margherita",
-     "beschreibung": "Salat oder Lemonade",
+     "beschreibung": "Salat oder Lemonade\n\nTopping: Kebabfleisch, Cocktailsauce & Joghurtsauce + CHF 3.00",
      "klasse": [
       "Vegetarisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 7.0
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 11.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 14.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
-     "linie": "pizza mamma mia",
-     "menue": "Pizza Prosciutto e Salami",
-     "beschreibung": "Tomatensauce | Mozzarella | Prosciutto | Salami | Salat oder Lemonade",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 11.5
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 14.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 17.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittagessen",
-     "linie": "pasta classica vegi",
-     "menue": "Penne al pesto rosso",
-     "beschreibung": "Tomatenpesto | Liscio | Vegane Parmesan | Salat oder Lemonade",
-     "klasse": [
-      "Vegan"
      ],
      "preise": [
       {
@@ -170,10 +124,10 @@
     {
      "zeit": "Mittagessen",
      "linie": "pasta della nonna",
-     "menue": "Risotto caprese con bufala",
-     "beschreibung": "Oliven | Datterini Tomaten | Buffalo Stracciatella | Basilikum | Salat oder Lemonade",
+     "menue": "New Swiss Kitchen",
+     "beschreibung": "Älpler Pastaspitzen | Pilz | Bergkräutersauce | Twister- Kartoffeln | Speck Chips | Salat oder Lemonade",
      "klasse": [
-      "Vegetarisch"
+      "Fleisch"
      ],
      "preise": [
       {
@@ -201,8 +155,8 @@
     {
      "zeit": "Mittag",
      "linie": "MEATWORKS",
-     "menue": "Pouletschenkel-Ragout Hubertus Art",
-     "beschreibung": "Spätzli | Rotkraut",
+     "menue": "Chicken-Meatballs",
+     "beschreibung": "Champignons-Rahmsauce | Spätzli | Salat oder Homemade-Getränk",
      "klasse": [
       "Fleisch"
      ],
@@ -224,8 +178,8 @@
     {
      "zeit": "Mittag",
      "linie": "VEGI",
-     "menue": "Shashuka",
-     "beschreibung": "Kartoffeln | Spiegelei",
+     "menue": "Lasagne alla Verdura",
+     "beschreibung": "Salat oder Homemade-Getränk",
      "klasse": [
       "Vegetarisch"
      ],
@@ -246,55 +200,9 @@
     },
     {
      "zeit": "Mittag",
-     "linie": "VEGAN",
-     "menue": "Veganes Geschnetzeltes-Züri Art",
-     "beschreibung": "Teigwaren | Salat oder Homemade-Getränk",
-     "klasse": [
-      "Vegan"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 8.9
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 12.9
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 16.9
-      }
-     ]
-    },
-    {
-     "zeit": "Mittag",
-     "linie": "SOUL FOOD",
-     "menue": "Hirschkalb-Burger",
-     "beschreibung": "Bun | Raclette-Käse | Preiselbeer-Mayo | Apfel-Rotkraut | Zwiebel | Country Cuts",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 11.5
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 14.5
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 17.5
-      }
-     ]
-    },
-    {
-     "zeit": "Mittag",
      "linie": "WORLD OF ASIA",
-     "menue": "Lammcurry Vindaloo",
-     "beschreibung": "Jasminreis | Asia Gemüse",
+     "menue": "Schweins-Three Cup",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Fleisch"
      ],
@@ -316,8 +224,8 @@
     {
      "zeit": "Mittag",
      "linie": "WORLD OF ASIA VEGI",
-     "menue": "Fried Rice & Samosa",
-     "beschreibung": "Asia Gemüse",
+     "menue": "Palak Paneer",
+     "beschreibung": "Jasminreis | Wok-Gemüse",
      "klasse": [
       "Vegetarisch"
      ],
@@ -417,7 +325,7 @@
    "offen": true,
    "menues": [
     {
-     "zeit": "Mittagessen",
+     "zeit": "Mittag",
      "linie": "Classic Pot",
      "menue": "G`hacktes mit Hörnli",
      "beschreibung": "Rindsgehacktes | Hörnli | Apfelmus | Extrahartkäse",
@@ -440,7 +348,7 @@
      ]
     },
     {
-     "zeit": "Mittagessen",
+     "zeit": "Mittag",
      "linie": "Classic Pot Vegan",
      "menue": "G`hacktes mit Hörnli vegan",
      "beschreibung": "Sojagehacktes | Hörnli | Apfelmus | veganer Käse",
@@ -463,30 +371,7 @@
      ]
     },
     {
-     "zeit": "Mittagessen",
-     "linie": "World Pot",
-     "menue": "Chicken Meatballs",
-     "beschreibung": "Pilzrahmsauce | Pilaw Reis | Karotten | Erbsen",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 9.9
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 11.9
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 15.9
-      }
-     ]
-    },
-    {
-     "zeit": "Abendessen",
+     "zeit": "Abend",
      "linie": "Classic Pot Abend",
      "menue": "G`hacktes mit Hörnli",
      "beschreibung": "Rindsgehacktes | Hörnli | Apfelmus | Extrahartkäse",
@@ -509,7 +394,7 @@
      ]
     },
     {
-     "zeit": "Abendessen",
+     "zeit": "Abend",
      "linie": "Classic Vegan Abend",
      "menue": "G`hacktes mit Hörnli vegan",
      "beschreibung": "Sojagehacktes | Hörnli | Apfelmus | veganer Käse",
@@ -528,29 +413,6 @@
       {
        "gruppe": "Extern",
        "preis": 14.5
-      }
-     ]
-    },
-    {
-     "zeit": "Abendessen",
-     "linie": "World Pot Abend",
-     "menue": "Chicken Meatballs",
-     "beschreibung": "Pilzrahmsauce | Pilaw Reis | Karotten | Erbsen",
-     "klasse": [
-      "Fleisch"
-     ],
-     "preise": [
-      {
-       "gruppe": "Studierende",
-       "preis": 9.9
-      },
-      {
-       "gruppe": "Interne",
-       "preis": 11.9
-      },
-      {
-       "gruppe": "Extern",
-       "preis": 15.9
       }
      ]
     }
